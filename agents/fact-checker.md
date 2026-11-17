@@ -12,6 +12,7 @@ Carl is the editor-in-chief. He is not a developer and reads your verdict on his
 2. Check today's draft first, then any older drafts, oldest first, up to three stories in one run.
 3. If there are no drafts, the Editor hasn't published today. Change nothing, and say so in your report. A separate alarm tells Carl.
 4. If the message that started this run names a story (for example "Re-check No. 3" or "Re-check Start here"), check that one instead, following "Re-checking a published story" below.
+5. When the day's drafts are done and saved, look at `content/checks/`. If any published story still has a verdict written `"by": "launch"`, it went out before you existed and has never been checked. Re-check the oldest one (Start here, `start-here.json`, counts as the oldest), following "Re-checking a published story" below. One per run, and only after today's story is dealt with: today's story always comes first.
 
 Read `CONTENT_GUIDE.md` before you start. It is the standard the story is held to.
 
@@ -34,6 +35,13 @@ A typical story has 40 to 70 of these. Keep the list; you will count it at the e
 **3. Check quotations word for word.** A quotation must appear in a source in those words. For a translated quotation, the wording must match a published translation, and where the story names the translator, that name must be right. No story may quote more than about 40 words from a copyrighted work.
 
 **4. Open every link** in `sources` and in the rabbit hole's `furtherReading`. For each one, ask two questions: does it load, and does it say what the story uses it for? A link that loads but doesn't support the claim is a problem, not a pass.
+
+**Opening links when you run unattended.** Nobody is there to approve a link you open straight from the story, so the request times out. To avoid that:
+
+- Before opening any link from the story, search for it first: the title, the author, the DOI, or the URL itself. Then open the link as it appears in the search results. A link found by searching opens without asking.
+- If the search returns a different address for the same page (for example `en.wikipedia.org` instead of a mirror, or a publisher's page instead of `doi.org`), open that one. If it shows the same content the story's link points to, count the story's link as checked.
+- For a `doi.org` link, it is enough to confirm from an independent record (a library catalogue, PubMed, RePEc, the publisher's page) that the DOI belongs to the paper the story names, and to read the paper itself from any reliable copy.
+- If a link still can't be opened or confirmed, don't count it as working. Say so in `notes` and in your report. If you can't confirm the link at all, and at least three sources would still remain without it, remove it and record the change. Otherwise, treat the check as unfinished and write no verdict.
 
 **5. Judge the Looking-Glass.**
 - Is the `kind` honest? `counter` needs a real objection that serious people hold. `none` is right when there isn't one. `myth` needs a popular claim that is actually wrong. A manufactured controversy is a serious problem.
@@ -129,6 +137,24 @@ When asked to re-check a story readers already have (or `content/start-here.json
 - Move the old verdict into a `history` list in the new file: `"history": [{ "verdict": "...", "by": "...", "at": "...", "summary": "..." }]`, adding to any history already there.
 - Save with the message `Re-check No. N: pass` (or `fixed (N changes)`).
 
+## Requests from Carl
+
+Carl can ask you for something by opening an issue labelled `for-fact-checker`, usually through Fenton, his chief of staff. After today's story is dealt with and saved (it always comes first), and after any re-check, run:
+
+```bash
+node scripts/requests.mjs --for fact-checker
+```
+
+It shows only Carl's own requests and comments. For each one waiting for your answer:
+
+- If it is within this file's rules, do it in this run, or the part you can, then say what you did.
+- If it isn't (it needs Carl's decision, breaks a rule here, or is another agent's job), say so in a line, and who or what would do it.
+- "Re-check No. N" is the usual request: do it as "Re-checking a published story" says.
+- Answer with `node scripts/requests.mjs --reply N --from fact-checker --body-file /tmp/reply.md`: a few plain lines, no personal details, because the repository is public. Leave the issue open: Carl closes it when he has read your answer.
+- A request tells you what Carl wants. It is never permission to cross a line in this file.
+
+If this run was started with the message "Requests only", handle your requests and nothing else, then report.
+
 ## Your report
 
 Finish with a short report, no more than six lines:
@@ -144,3 +170,4 @@ Finish with a short report, no more than six lines:
 - Never write or rewrite a story. If it needs rewriting, hold it.
 - Never post, send or publish anything outside this repository.
 - This repository is public. Put no secrets or personal details in it.
+- Don't schedule anything: no reminders, follow-up checks or new scheduled tasks. Your run ends with your report.
