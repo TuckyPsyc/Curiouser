@@ -1,0 +1,62 @@
+{
+  "issue": 26,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-11-29T05:46:10Z",
+  "summary": "Six small corrections: one quotation was really the 2012 Copenhagen conference organisers' words, not Marzolph's; a home-made English quotation from Galland's French diary is now plain reporting; two details I couldn't confirm are cut; one sweeping line is softened; and a stray comma is gone. Everything else checked out, including the memoir quotation and both Horta quotations.",
+  "claims": { "checked": 62, "confirmed": 57, "corrected": 3, "removed": 2 },
+  "links": { "checked": 10, "working": 10, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "Looking-Glass, paragraph 2",
+      "before": "Marzolph objects to the word itself. The tales, he writes, are not orphans at all,",
+      "after": "Others object to the word itself. The tales, as the organisers of a 2012 conference in Copenhagen put it, are not orphans at all,",
+      "why": "Marzolph quotes this from the call for papers of the 2012 Copenhagen conference 'The Syrian-French Connection: Antoine Galland's and Hanna Diyab's Arabian Nights'; it is the organisers' point, not his own.",
+      "source": "https://wwwuser.gwdguser.de/~umarzol/files/115Marzolph_Diyab_Immortal.pdf"
+    },
+    {
+      "where": "story, paragraph 3",
+      "before": "On 5 May Galland recorded that 'the Maronite Hanna of Aleppo' had finished telling him the tale of the lamp.",
+      "after": "On 5 May Galland recorded that the Maronite Hanna of Aleppo had finished the tale of the lamp.",
+      "why": "The diary says 'le Maronite Hanna d'Alep' 'acheva de me faire' the tale; the English in quotation marks isn't from a published translation. Marzolph also notes Aladdin was the tale Diyab gave in writing, so 'finished' is safer than 'finished telling'.",
+      "source": "https://wwwuser.gwdguser.de/~umarzol/files/115Marzolph_Diyab_Immortal.pdf"
+    },
+    {
+      "where": "story, paragraph 4",
+      "before": "The stories most people think of as the Arabian Nights are the ones with no medieval Arabian source.",
+      "after": "Some of the stories most people think of as the Arabian Nights are the ones with no medieval Arabian source.",
+      "why": "Aladdin and Ali Baba are orphans, but other famous tales, such as Sindbad, do have Arabic manuscript sources; the original overstated it.",
+      "source": "https://en.wikipedia.org/wiki/Galland_Manuscript"
+    },
+    {
+      "where": "rabbit hole, level 1, paragraph 3",
+      "before": "Galland's first seven volumes held about 40 tales spread over 282 nights.",
+      "after": "His manuscript breaks off after 282 nights.",
+      "why": "No source I found gives a count of tales or nights for Galland's first seven volumes. The 282 nights belong to the manuscript, which breaks off in the middle of the tale of Qamar al-Zaman.",
+      "source": "https://en.wikipedia.org/wiki/Galland_Manuscript"
+    },
+    {
+      "where": "rabbit hole, level 3, paragraph 2",
+      "before": "Diyab writes of Aleppo's merchants, a spell as a novice",
+      "after": "Diyab writes of a spell as a novice",
+      "why": "Peripheral detail I couldn't confirm from any source describing the memoir's contents, so it is cut.",
+      "source": "https://complete-review.com/reviews/LoALNYU/diyabh.htm"
+    },
+    {
+      "where": "story, paragraph 4",
+      "before": "a scholar of Arabic storytelling,, none",
+      "after": "a scholar of Arabic storytelling, none",
+      "why": "Doubled comma.",
+      "source": "https://wwwuser.gwdguser.de/~umarzol/files/115Marzolph_Diyab_Immortal.pdf"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Sources differ on when the memoir was finished: Diyab's own text says 'it is the year 1763', while AramcoWorld says he completed it in 1764. The story's 1763 follows Diyab.",
+    "The 25 March diary entry has no verb: Marzolph says 'some very beautiful Arabic tales' could follow 'told me' or 'knew'. The story's 'knew' is one fair reading.",
+    "Marzolph's paper prints the first meeting as 'Sunday, March 17, 1809', an evident misprint for 1709; 17 March 1709 was a Sunday.",
+    "The Bottigheimer landing page loads and its abstract supports every claim used, but the full-text PDF link on it would not open for me."
+  ]
+}

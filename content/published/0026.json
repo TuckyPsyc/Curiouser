@@ -1,0 +1,143 @@
+{
+  "id": 26,
+  "date": "2026-11-29",
+  "topic": "Literature",
+  "title": "The Stories With No Manuscript",
+  "concept": "Orphan tales",
+  "teaser": "In 1709 a scholar in Paris ran out of Arabian Nights to translate. A young traveller from Aleppo told him Aladdin.",
+  "readingMinutes": 3,
+  "story": [
+    "By the spring of 1709 Antoine Galland had a problem. Since 1704 the Paris scholar had been publishing Les Mille et une nuits, a French translation of a three-volume Arabic manuscript from Syria that he had acquired in 1701. Readers loved it. But after seven volumes he had translated the whole manuscript. When the eighth appeared, his publisher had padded it with tales translated by a rival, François Pétis de la Croix, which outraged Galland.",
+    "On Sunday 17 March 1709, Galland’s diary records meeting a young Maronite Christian from Aleppo called Hanna Diyab. He was about twenty, and had come to France with the traveller Paul Lucas, who had presented him at Versailles in Aleppine dress, carrying two jerboas for Louis XIV. Galland noted that Diyab spoke Turkish, Provençal and French as well as Arabic. On 25 March, visiting Lucas again, he wrote that Hanna knew ‘some very beautiful Arabic tales’, and that the young man had promised to write them down.",
+    "Over a series of meetings that May and early June, Diyab gave Galland sixteen stories, mostly told aloud and one in writing. On 5 May Galland recorded that the Maronite Hanna of Aleppo had finished the tale of the lamp. Galland published ten of the sixteen in four more volumes, the last two appearing in 1717, after his death. Among them were Aladdin and Ali Baba. Nowhere in print did he credit Diyab.",
+    "Scholars call stories like these orphan tales. The label comes from the scholar Mia Gerhardt, for tales in Galland’s Nights for which no Arabic text has been found, or for which any Arabic text that exists may well derive from Galland himself. According to Ulrich Marzolph, a scholar of Arabic storytelling, none of Diyab’s tales is known from an Arabic manuscript older than his telling. Some of the stories most people think of as the Arabian Nights are the ones with no medieval Arabian source.",
+    "Diyab went home to Aleppo in 1710. In 1763, more than fifty years later, he wrote an Arabic account of his travels. Without naming Galland, he recalls an old man at the Arabic library in Paris who was translating the Thousand and One Nights. ‘The book was missing some “Nights,” so I told him a few stories I knew and he used them to round out his work.’ The memoir survives in a single manuscript in the Vatican Library. It was published in French in 2015 and first appeared in English in 2020.",
+    "A famous book is not always what its title page says. When a classic seems to come from nowhere, it is worth asking who told it first, and whose name was left out."
+  ],
+  "takeaway": "Orphan tales are stories in Galland’s Arabian Nights with no earlier Arabic manuscript, among them Aladdin and Ali Baba, which a young storyteller from Aleppo, Hanna Diyab, told Galland in Paris in 1709.",
+  "recall": {
+    "question": "Ibn Khaldun, who met Timur outside Damascus, argued that a particular kind of group feeling wins power and that comfort dissolves it. What did he call it?",
+    "answer": "Asabiyya: the solidarity of people who count each other as kin, which wins power and is then worn away by the comfort power brings.",
+    "fromIssue": 22
+  },
+  "rabbitHole": {
+    "title": "Who fathered Aladdin",
+    "intro": "The most famous stories in the Arabian Nights have a family tree full of gaps and forgeries. Here is how scholars traced them.",
+    "levels": [
+      {
+        "heading": "An ancient Arabic tale, or not?",
+        "body": [
+          "The popular version is that Aladdin is a medieval Arabic folk tale, one of the old stories Shahrazad tells to stay alive. The evidence says otherwise. Galland’s own source, now in the Bibliothèque nationale de France as manuscripts 3609 to 3611, contains neither Aladdin nor Ali Baba.",
+          "Even that manuscript is younger than it was once thought. The 19th-century librarian Hermann Zotenberg dated it to the second half of the 14th century. The scholar Heinz Grotzfeld later argued that it cannot have been copied before about 1450, on the evidence of a gold coin, the ashrafi, mentioned in the text.",
+          "His manuscript breaks off after 282 nights. Everything that came later had to come from somewhere else. Gerhardt’s label also covers two tales taken from Pétis de la Croix’s translations, so not every orphan is Diyab’s, but most of the famous ones are."
+        ]
+      },
+      {
+        "heading": "The parents that turned out to be copies",
+        "body": [
+          "For a while it looked as though the orphans had found their parents. Arabic manuscripts of Aladdin turned up in Paris, and in 1888 Zotenberg published the first Arabic text of the tale. One manuscript had been copied in 1787 by Dionysios Chavis, a Syrian priest living in Paris, and another between 1805 and 1808 by Mikhail Sabbagh, a Melkite Christian from Acre.",
+          "They are no longer taken at face value. Marzolph writes that the Arabic manuscripts once proposed as models for Aladdin and Ali Baba ‘have been unmasked as mystifications produced at a later date’. Other writers put it more bluntly: the copyists had back-translated Galland’s French into Arabic.",
+          "Of all Diyab’s tales, only one, The Ebony Horse, is known from a genuine Arabic manuscript tradition, and those manuscripts are later than his telling."
+        ]
+      },
+      {
+        "heading": "A memoir with its first pages missing",
+        "body": [
+          "Diyab’s own account nearly vanished. Its only known manuscript, in the Vatican Apostolic Library, has lost its first ten or so pages, so for a long time it was catalogued without an author. The linguist Jérôme Lentin came upon it in 1993. A French edition followed in 2015 and an Arabic one in 2017. Paul Lunde’s English version, The Man Who Wrote Aladdin, came out in 2020, and Elias Muhanna’s translation, edited by Johannes Stephan, in 2021.",
+          "It is a lively travel book. Diyab writes of a spell as a novice in a monastery on Mount Lebanon, and his journey with Lucas through the Mediterranean to France. The Galland episode takes up only a few lines.",
+          "The literary scholar Paulo Lemos Horta has suggested that Aladdin, the poor boy dazzled by riches, ‘might be the young Arab Maronite from Aleppo, marveling at the jewels and riches of Versailles’."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "The Book of Travels",
+        "author": "Hanna Diyab, translated by Elias Muhanna (2021)",
+        "note": "Diyab’s memoir, in the Library of Arabic Literature, with the Arabic text alongside."
+      },
+      {
+        "title": "Marvellous Thieves: Secret Authors of the Arabian Nights",
+        "author": "Paulo Lemos Horta (2017)",
+        "note": "On Diyab and the other uncredited go-betweens behind the Nights."
+      },
+      {
+        "title": "The Man Who Made the Nights Immortal",
+        "author": "Ulrich Marzolph (2018)",
+        "note": "Marvels & Tales 32.1. A scholarly account of what Diyab gave Galland.",
+        "url": "https://wwwuser.gwdguser.de/~umarzol/files/115Marzolph_Diyab_Immortal.pdf"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "Orphans, or children of two fathers?",
+    "body": [
+      "The orphan label has been challenged from two sides. Ruth Bottigheimer, a historian of fairy tales, argued in 2014 that the stories Diyab told in 1709 are heavily coloured by European fairy-tale conventions, that The Two Sisters derives from Straparola’s 16th-century Italian collection, Pleasant Nights, and that Diyab told his tales to Galland in French, not Arabic. On that view the orphans may have had European relatives all along.",
+      "Others object to the word itself. The tales, as the organisers of a 2012 conference in Copenhagen put it, are not orphans at all, because they owe their existence to two fathers, Galland and Diyab. And no one can be sure how much Diyab invented. As Horta has put it, ‘We don’t know whether Diyab created the story by combining elements that he learned from hearing other storytellers.’ What is not in doubt is the narrower point: no older Arabic manuscript of these tales has been found."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: treat Aladdin and Ali Baba as stories with no known medieval Arabic source that reached print through Diyab and Galland together, and keep an open mind about where Diyab himself got them."
+  },
+  "quiz": [
+    {
+      "question": "How did Aladdin and Ali Baba get into Antoine Galland’s Arabian Nights?",
+      "options": [
+        "Hanna Diyab, a young Maronite from Aleppo, gave them to Galland in Paris in 1709",
+        "Galland found them in the last volume of his Syrian manuscript",
+        "His publisher added them from Pétis de la Croix’s translations",
+        "Paul Lucas bought them for Galland in a market in Aleppo"
+      ],
+      "answer": 0,
+      "explain": "Galland had run out of manuscript. Over meetings in May and June 1709 Diyab gave him sixteen stories, and Galland published ten, including Aladdin and Ali Baba, without crediting him."
+    },
+    {
+      "question": "What makes a story in Galland’s Nights an ‘orphan tale’?",
+      "options": [
+        "No Arabic text of it has been found, or any that exists may derive from Galland",
+        "Its hero has lost both parents",
+        "It was left unfinished when Galland died",
+        "It was removed from later editions of the Nights"
+      ],
+      "answer": 0,
+      "explain": "Mia Gerhardt’s label covers tales with no independent Arabic source. None of Diyab’s tales is known from an Arabic manuscript older than his telling."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ulrich Marzolph, ‘The Man Who Made the Nights Immortal: The Tales of the Syrian Maronite Storyteller Ḥannā Diyāb’, Marvels & Tales 32.1, 2018",
+      "url": "https://wwwuser.gwdguser.de/~umarzol/files/115Marzolph_Diyab_Immortal.pdf"
+    },
+    {
+      "title": "Matthew Teller, ‘The 1001 Tales of Hanna Diyab’, AramcoWorld, 2021",
+      "url": "https://www.aramcoworld.com/articles/2021/the-1001-tales-of-hanna-diyab"
+    },
+    {
+      "title": "Olivia B. Waxman, ‘The True History of Aladdin’, TIME, 2019",
+      "url": "https://time.com/5592303/aladdin-true-history/"
+    },
+    {
+      "title": "M. A. Orthofer, review of Hanna Diyab, The Book of Travels, The Complete Review, 2021",
+      "url": "https://complete-review.com/reviews/LoALNYU/diyabh.htm"
+    },
+    {
+      "title": "Yasmine Seale, ‘The Travels of a Master Storyteller’, The Paris Review, 2021",
+      "url": "https://www.theparisreview.org/blog/2021/05/04/the-travels-of-a-master-storyteller/"
+    },
+    {
+      "title": "Ruth B. Bottigheimer, ‘East Meets West: Hannā Diyāb and The Thousand and One Nights’, Marvels & Tales 28.2, 2014",
+      "url": "https://digitalcommons.wayne.edu/marvels/vol28/iss2/5"
+    },
+    {
+      "title": "Heinz Grotzfeld, ‘The Age of the Galland Manuscript of the Nights’, Journal of Arabic and Islamic Studies 1",
+      "url": "https://www.lancaster.ac.uk/jais/volume/docs/vol1/V1_2_Grotzfeld.htm"
+    },
+    {
+      "title": "Arafat A. Razzaque, ‘Who “wrote” Aladdin? The Forgotten Syrian Storyteller’, Ajam Media Collective, 2017",
+      "url": "https://ajammc.com/2017/09/14/who-wrote-aladdin/"
+    },
+    {
+      "title": "Matthew Teller, ‘How the Author of Aladdin Got Erased From History’, Literary Hub",
+      "url": "https://lithub.com/how-the-author-of-aladdin-got-erased-from-history/"
+    }
+  ]
+}

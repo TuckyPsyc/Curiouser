@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-28T05:50:22.119Z",
+  "updated": "2026-11-29T05:46:10.844Z",
   "issues": [
+    {
+      "id": 26,
+      "date": "2026-11-29",
+      "topic": "Literature",
+      "title": "The Stories With No Manuscript",
+      "concept": "Orphan tales",
+      "teaser": "In 1709 a scholar in Paris ran out of Arabian Nights to translate. A young traveller from Aleppo told him Aladdin.",
+      "readingMinutes": 3
+    },
     {
       "id": 25,
       "date": "2026-11-28",
