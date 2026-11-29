@@ -4,10 +4,25 @@
   "by": "fact-checker",
   "at": "2026-11-29T05:46:10Z",
   "summary": "Six small corrections: one quotation was really the 2012 Copenhagen conference organisers' words, not Marzolph's; a home-made English quotation from Galland's French diary is now plain reporting; two details I couldn't confirm are cut; one sweeping line is softened; and a stray comma is gone. Everything else checked out, including the memoir quotation and both Horta quotations.",
-  "claims": { "checked": 62, "confirmed": 57, "corrected": 3, "removed": 2 },
-  "links": { "checked": 10, "working": 10, "replaced": 0, "removed": 0 },
-  "lookingGlass": { "rating": "Well supported", "fair": true },
-  "quiz": { "sound": true },
+  "claims": {
+    "checked": 62,
+    "confirmed": 57,
+    "corrected": 3,
+    "removed": 2
+  },
+  "links": {
+    "checked": 10,
+    "working": 10,
+    "replaced": 0,
+    "removed": 0
+  },
+  "lookingGlass": {
+    "rating": "Well supported",
+    "fair": true
+  },
+  "quiz": {
+    "sound": true
+  },
   "changes": [
     {
       "where": "Looking-Glass, paragraph 2",
@@ -27,8 +42,8 @@
       "where": "story, paragraph 4",
       "before": "The stories most people think of as the Arabian Nights are the ones with no medieval Arabian source.",
       "after": "Some of the stories most people think of as the Arabian Nights are the ones with no medieval Arabian source.",
-      "why": "Aladdin and Ali Baba are orphans, but other famous tales, such as Sindbad, do have Arabic manuscript sources; the original overstated it.",
-      "source": "https://en.wikipedia.org/wiki/Galland_Manuscript"
+      "why": "The orphan tales are Aladdin, Ali Baba and a handful of others, not every famous story in the Nights; the original overstated it.",
+      "source": "https://wwwuser.gwdguser.de/~umarzol/files/115Marzolph_Diyab_Immortal.pdf"
     },
     {
       "where": "rabbit hole, level 1, paragraph 3",
