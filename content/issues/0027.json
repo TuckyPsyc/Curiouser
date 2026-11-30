@@ -1,0 +1,151 @@
+{
+  "id": 27,
+  "date": "2026-11-30",
+  "topic": "Economics",
+  "title": "The King Who Cheapened Gold",
+  "concept": "The quantity theory of money",
+  "teaser": "In 1324 the ruler of Mali passed through Cairo on his way to Mecca, and spent so much gold that gold itself got cheaper.",
+  "readingMinutes": 3,
+  "story": [
+    "In July 1324 a caravan from West Africa reached Cairo. At its head was Mansa Musa, ruler of the empire of Mali, on his way to Mecca for the pilgrimage. Britannica puts his caravan at some 60,000 people. Mali was rich in gold, and Musa had brought a great deal of it with him.",
+    "The fullest account comes from Ibn Fadl Allah al-Umari, a Syrian-born official who settled in Cairo soon afterwards and questioned people who had been there, among them the emir who had acted as Musa's official host. Al-Umari says Musa was reluctant to meet the sultan, al-Malik al-Nasir, because he would be obliged to kiss the ground. When the moment came, he said 'I make obeisance to God who created me!', prostrated himself and went forward. The sultan half rose to greet him and sat him by his side.",
+    "Then came the gold. Musa sent many loads of unworked gold to the royal treasury and gave gold to the court's officials, and his people spent freely in the markets. 'The Cairenes made incalculable profits out of him and his suite,' al-Umari wrote. Before they came, the gold mithqal 'did not go below 25 dirhams', meaning 25 silver coins. Afterwards it did 'not exceed 22 dirhams or less'. The chronicler al-Maqrizi recorded a fall from 25 to 20.",
+    "Economists call the idea behind this the quantity theory of money. In plain words, the value of money depends on how much of it there is compared with what it can buy. Pour more of it in, and each piece buys less. In Mamluk Cairo both gold and silver were money, and when gold suddenly became plentiful, each gold coin fetched fewer silver ones. Europeans put the idea into words two centuries later, as prices rose across 16th-century Europe: the Navarrese theologian Martín de Azpilcueta in 1556, and the French jurist Jean Bodin in 1568.",
+    "The famous version of the story goes further. Al-Umari, writing in the late 1330s, said gold had stayed cheap 'for about twelve years', and modern retellings often say Musa wrecked Egypt's economy for a decade. The historian Warren Schultz compared exchange rates across the Mamluk chronicles and found the twelve years in al-Umari alone. Gold did fall in 1324, he concluded, but reading 'a long-term disruption' into that is 'simply not supportable'. The episode was one of many short swings in the price of gold in those years.",
+    "Gold, silver and paper have no fixed worth. What any money buys depends partly on how much of it is about, which is why a sudden flood of it, from a mine, a king or a central bank, is worth watching."
+  ],
+  "takeaway": "The quantity theory of money: the more money there is compared with the goods it can buy, the less each piece is worth. When Mansa Musa spent Mali's gold in Cairo in 1324, a gold coin fetched fewer silver ones.",
+  "recall": {
+    "question": "At Bangaon in 1971, families saved cholera patients by giving them a drink from cups. What was the treatment called?",
+    "answer": "Oral rehydration therapy: drinking a measured solution of water, salt and sugar to replace the fluid lost in diarrhoea.",
+    "fromIssue": 20
+  },
+  "rabbitHole": {
+    "title": "How much gold, and how much difference",
+    "intro": "Mansa Musa's journey has become one of the most retold stories in economics. Here is what the evidence supports, where the theory came from, and how it holds up across the modern world.",
+    "levels": [
+      {
+        "heading": "The richest man who ever lived?",
+        "body": [
+          "The popular version makes Musa the richest person in history, worth $400 billion in today's money, and says his spending crashed Egypt's economy. Neither claim rests on much. The fact-checker Aris Manus traced the $400 billion figure to an inflation-adjusted list published by the website Celebrity Net Worth in 2012. Al-Umari's account, the fullest from the time, speaks of many loads of gold but gives no camel counts, weights or totals.",
+          "The economic damage is also thinner than it sounds. What al-Umari describes is a change in the exchange rate between two kinds of money, gold and silver, from 25 dirhams to the mithqal to 22 or less, a fall of roughly an eighth. Schultz found that around 20 dirhams was the rate to which matters seem to return in the first half of the 14th century, and that rates of 25 or more were less common. Cairo in 1324 had too much gold for a while. It did not collapse."
+        ]
+      },
+      {
+        "heading": "From Salamanca to Yale",
+        "body": [
+          "The idea was worked out in 16th-century Europe, under pressure from a real puzzle: prices were rising across Spain and France. In 1556 Martín de Azpilcueta, a theologian at Salamanca known as Navarrus, wrote in his Comentario resolutorio de usuras that in countries where money is scarce, goods 'and even the hands and labor of men, are given for less money than where it is abundant'. Historians of economics count him as an independent discoverer of the quantity theory.",
+          "In France, the royal official Malestroit argued in 1566 that the rise in prices was an illusion caused by debased coins. Jean Bodin replied in 1568 that it was driven mainly by the flood of precious metals from the newly found American mines.",
+          "In 1911 the Yale economist Irving Fisher gave the theory its best-known form, the equation of exchange, in The Purchasing Power of Money. It ties the stock of money and how fast it circulates to the prices and quantities of the goods it buys."
+        ]
+      },
+      {
+        "heading": "One hundred and ten countries",
+        "body": [
+          "Does the theory hold in modern economies? In 1995 two economists at the Federal Reserve Bank of Minneapolis, George McCandless and Warren Weber, gathered data for 110 countries over the 30 years from 1960 to 1990, using three different measures of money.",
+          "They found what they called a high, almost unity, correlation between the rate of growth of the money supply and the rate of inflation. Countries whose money grew fast had high inflation, and countries whose money grew slowly had low inflation, roughly one for one. The pattern held for all three measures of money.",
+          "What they did not find is just as interesting. Across the whole sample, money growth showed no correlation with growth in real output. Printing more money, over the long run, seems to raise prices rather than make a country richer. For central bankers that is the practical lesson: they have more long-run control over inflation than over growth."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Corpus of Early Arabic Sources for West African History",
+        "author": "N. Levtzion and J. F. P. Hopkins, eds. (1981)",
+        "note": "The standard English translation of al-Umari's account of Mansa Musa, with other Arabic sources on medieval West Africa."
+      },
+      {
+        "title": "Mansa Musa's Gold in Mamluk Cairo: A Reappraisal of a World Civilizations Anecdote",
+        "author": "Warren C. Schultz (2006)",
+        "note": "The historian's check of the famous story against the exchange rates in the Mamluk chronicles.",
+        "url": "https://www.academia.edu/81562385"
+      },
+      {
+        "title": "Some Monetary Facts",
+        "author": "George T. McCandless and Warren E. Weber (1995)",
+        "note": "Federal Reserve Bank of Minneapolis Quarterly Review 19.3. Money and inflation across 110 countries.",
+        "url": "https://www.minneapolisfed.org/research/qr/qr1931.pdf"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "When the money sits still",
+    "body": [
+      "The strongest objection is that the theory works over decades but can fail badly over a few years, because it assumes money keeps changing hands at a steady pace. After 2008 the US Federal Reserve more than tripled the monetary base, yet inflation stayed below 2 per cent for years. In 2012 John Williams, then president of the San Francisco Fed, wrote that 'traditional textbook views of the connections between monetary policy, money, and inflation are outdated', because banks were holding the new money as reserves rather than lending it.",
+      "Economists at the St Louis Fed, Yi Wen and Maria Arias, put it in the theory's own terms: 'it is precisely the sharp decline in velocity that has offset the sharp increase in money supply.' The quantity theory survives as a long-run tendency, but it is a poor guide to next year's prices on its own."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: expect a large, lasting increase in money to raise prices in the end, but don't treat any single year's money figures as a forecast of inflation."
+  },
+  "quiz": [
+    {
+      "question": "What happened to gold in Cairo after Mansa Musa's visit in 1324, according to al-Umari?",
+      "options": [
+        "A gold mithqal fetched fewer silver dirhams: no more than 22, down from at least 25",
+        "The sultan banned gold coins from the markets",
+        "Gold became scarce because Musa bought it all up for his pilgrimage",
+        "A gold mithqal rose to more than 30 silver dirhams"
+      ],
+      "answer": 0,
+      "explain": "Musa and his people spent and gave away so much gold that it became cheaper against silver. Al-Umari says the mithqal fell from at least 25 dirhams to 22 or less."
+    },
+    {
+      "question": "What does the quantity theory of money say?",
+      "options": [
+        "The more money there is compared with what it can buy, the less each piece of it is worth",
+        "A country grows richer in proportion to how much gold it holds",
+        "The value of a coin is fixed by the weight of metal in it",
+        "Prices rise only when goods become scarce"
+      ],
+      "answer": 0,
+      "explain": "When Musa's gold became plentiful in Cairo, each gold coin bought fewer silver ones. Azpilcueta and Bodin used the same idea to explain rising prices after American silver arrived."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Al-Umari's account of Mansa Musa's visit to Cairo, from N. Levtzion and J. F. P. Hopkins, Corpus of Early Arabic Sources for West African History (1981), World History Commons",
+      "url": "https://worldhistorycommons.org/al-umaris-account-mansa-musas-visit-cairo"
+    },
+    {
+      "title": "Warren C. Schultz, 'Mansa Musa's Gold in Mamluk Cairo: A Reappraisal of a World Civilizations Anecdote', 2006",
+      "url": "https://www.academia.edu/81562385"
+    },
+    {
+      "title": "Britannica, 'What happened on Musa I's pilgrimage?'",
+      "url": "https://www.britannica.com/question/What-happened-on-Musa-Is-pilgrimage"
+    },
+    {
+      "title": "Mark Cartwright, 'Mansa Musa I', World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Mansa_Musa_I/"
+    },
+    {
+      "title": "Aris Manus, '$400 Billion Mansa Musa Fortune Traces to a 2012 Website List', Ancient Origins",
+      "url": "https://www.ancient-origins.net/news-history-archaeology/mansa-musa-400-billion-richest-man-fact-check-00103294"
+    },
+    {
+      "title": "Martín de Azpilcueta (Navarrus), History of Economic Thought website",
+      "url": "https://hetwebsite.net/het/profiles/navarrus.htm"
+    },
+    {
+      "title": "Citeco, 'Controversy between Bodin and Malestroit in France'",
+      "url": "https://www.citeco.fr/10000-years-history-economics/great-discoveries/controversy-between-bodin-and-malestroit-in-france"
+    },
+    {
+      "title": "Irving Fisher, The Purchasing Power of Money (1911), Library of Economics and Liberty",
+      "url": "https://www.econlib.org/library/YPDBooks/Fisher/fshPPM.html"
+    },
+    {
+      "title": "George T. McCandless and Warren E. Weber, 'Some Monetary Facts', Federal Reserve Bank of Minneapolis Quarterly Review, 1995",
+      "url": "https://www.minneapolisfed.org/research/qr/qr1931.pdf"
+    },
+    {
+      "title": "John C. Williams, 'Monetary Policy, Money, and Inflation', FRBSF Economic Letter 2012-21",
+      "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2012/07/monetary-policy-money-inflation/"
+    },
+    {
+      "title": "Yi Wen and Maria A. Arias, 'What Does Money Velocity Tell Us about Low Inflation in the U.S.?', Federal Reserve Bank of St. Louis, 2014",
+      "url": "https://www.stlouisfed.org/on-the-economy/2014/september/what-does-money-velocity-tell-us-about-low-inflation-in-the-us"
+    }
+  ]
+}
