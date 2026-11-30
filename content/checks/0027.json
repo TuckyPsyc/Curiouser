@@ -1,0 +1,47 @@
+{
+  "issue": 27,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-11-30T05:58:00Z",
+  "summary": "Four small corrections: two details about al-Umari and the emir he questioned were stated more firmly than the sources allow, the Fed's low-inflation figure is now as Williams gave it, and one of the two Minneapolis Fed authors wasn't on its staff. Everything else checked out, including every al-Umari, Navarrus, Williams and St Louis Fed quotation.",
+  "claims": { "checked": 56, "confirmed": 52, "corrected": 4, "removed": 0 },
+  "links": { "checked": 11, "working": 11, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 2",
+      "before": "who settled in Cairo soon afterwards",
+      "after": "who came to Cairo soon afterwards",
+      "why": "Al-Umari's biography says he visited Cairo shortly after the pilgrimage; I found nothing dating when he settled there, and one source says only that he settled 'later'.",
+      "source": "https://en.wikipedia.org/wiki/Ibn_Fadlallah_al-Umari"
+    },
+    {
+      "where": "story, paragraph 2",
+      "before": "among them the emir who had acted as Musa's official host.",
+      "after": "among them an emir who had gone out to meet Musa on the sultan's behalf.",
+      "why": "The translated account says only that the emir went out to meet Musa 'on behalf of the mighty sultan al-Malik al-Nasir'; it doesn't call him Musa's official host, and I couldn't confirm that from another source.",
+      "source": "https://worldhistorycommons.org/al-umaris-account-mansa-musas-visit-cairo"
+    },
+    {
+      "where": "Looking-Glass, paragraph 1",
+      "before": "yet inflation stayed below 2 per cent for years.",
+      "after": "yet inflation averaged less than 2 per cent over the next four years.",
+      "why": "Williams says inflation 'averaged less than 2%' over the four years; it did not stay below 2 per cent throughout (it rose above 2 per cent in 2011).",
+      "source": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2012/07/monetary-policy-money-inflation/"
+    },
+    {
+      "where": "rabbit hole, level 3, paragraph 1",
+      "before": "two economists at the Federal Reserve Bank of Minneapolis, George McCandless and Warren Weber, gathered data for 110 countries over the 30 years from 1960 to 1990,",
+      "after": "two economists writing for the Federal Reserve Bank of Minneapolis, George McCandless and Warren Weber, gathered data for 110 countries for the years 1960 to 1990,",
+      "why": "The paper lists McCandless at the Universidad de San Andrés (formerly a visitor at the Minneapolis Fed); only Weber was on its staff. It also covers countries with 10 or more years of data, with averages over 'up to 30' years, not a full 30 for every country.",
+      "source": "https://www.minneapolisfed.org/research/qr/qr1931.pdf"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Al-Maqrizi's 25-to-20 fall is in Schultz's table (from al-Maqrizi's Suluk), but Schultz also notes that al-Maqrizi gives the fall as six dirhams in two other works. The story's figure is supported as written.",
+    "Britannica's pages repeat the 'at least 12 years' and 10 to 25 per cent figures that Schultz questions. The story sides with Schultz, the more careful source, and says why.",
+    "The Schultz copy on Academia.edu is an OCR scan and only partly readable, but the phrases the story quotes ('long-term disruption', 'simply not supportable') and the 20:1 'rate to which matters seem to return' all appear in it."
+  ]
+}
