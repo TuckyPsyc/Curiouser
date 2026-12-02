@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T05:50:33.411Z",
+  "updated": "2026-12-02T05:49:03.635Z",
   "issues": [
+    {
+      "id": 28,
+      "date": "2026-12-02",
+      "topic": "Self-Improvement",
+      "title": "Sixty-Eight Repetitions or Thirty-Eight",
+      "concept": "The spacing effect",
+      "teaser": "A German scholar spent years memorising meaningless syllables on himself, and found that when you repeat matters as much as how often.",
+      "readingMinutes": 3
+    },
     {
       "id": 27,
       "date": "2026-11-30",

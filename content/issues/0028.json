@@ -27,8 +27,8 @@
       {
         "heading": "The curve that bends",
         "body": [
-          "The popular version says we forget most of what we learn within a day. Ebbinghaus's own figures are gentler and more interesting. In his tests of 1879 and 1880 he measured how many readings he saved when relearning a series after a delay. After about 20 minutes he saved 58.2 per cent of the work. After an hour, 44.2 per cent. After a day, 33.7 per cent; after six days, 25.4; after 31 days, 21.1. 'After 24 hours about one third was always remembered,' he summed up. Forgetting is steep at first, then slows sharply.",
-          "For more than a century these were the figures of one man testing himself. In 2015 the psychologists J. M. J. Murre and J. Dros repeated the work, with Dros, then 22, as the only subject. He spent about 70 hours learning and relearning lists. 'We present a successful replication of Ebbinghaus' classic forgetting curve from 1880,' they wrote, adding that the curve was probably not completely smooth but showed a jump upwards starting at the 24-hour point."
+          "The popular version says we forget most of what we learn within a day. Ebbinghaus's own figures are gentler and more interesting. In his tests of 1879 and 1880 he measured how much of the original learning time he saved when relearning a series after a delay. After about 20 minutes he saved 58.2 per cent of the work. After an hour, 44.2 per cent. After a day, 33.7 per cent; after six days, 25.4; after 31 days, 21.1. 'After 24 hours about one third was always remembered,' he summed up. Forgetting is steep at first, then slows sharply.",
+          "In 2015 the psychologists J. M. J. Murre and J. Dros repeated the work, with Dros, then 22, as the only subject. He spent about 70 hours learning and relearning lists. 'We present a successful replication of Ebbinghaus' classic forgetting curve from 1880,' they wrote, adding that the curve was not completely smooth but most probably showed a jump upwards starting at the 24-hour point."
         ]
       },
       {
@@ -65,7 +65,7 @@
         "title": "Improving Students' Learning With Effective Learning Techniques",
         "author": "J. Dunlosky, K. A. Rawson, E. J. Marsh, M. J. Nathan and D. T. Willingham (2013)",
         "note": "Psychological Science in the Public Interest. Ten study techniques rated by the evidence.",
-        "url": "https://www.pubmed.gov/26173288/"
+        "url": "https://www.psychologicalscience.org/journals/pspi/1529100612453266/"
       }
     ]
   },
@@ -118,7 +118,7 @@
     },
     {
       "title": "Dunlosky et al., 'Improving Students' Learning With Effective Learning Techniques', Psychological Science in the Public Interest, 2013",
-      "url": "https://www.pubmed.gov/26173288/"
+      "url": "https://www.psychologicalscience.org/journals/pspi/1529100612453266/"
     },
     {
       "title": "J. M. J. Murre and J. Dros, 'Replication and Analysis of Ebbinghaus' Forgetting Curve', PLOS ONE, 2015",

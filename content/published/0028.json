@@ -1,0 +1,132 @@
+{
+  "id": 28,
+  "date": "2026-12-02",
+  "topic": "Self-Improvement",
+  "title": "Sixty-Eight Repetitions or Thirty-Eight",
+  "concept": "The spacing effect",
+  "teaser": "A German scholar spent years memorising meaningless syllables on himself, and found that when you repeat matters as much as how often.",
+  "readingMinutes": 3,
+  "story": [
+    "In 1879 Hermann Ebbinghaus set himself a strange and tedious job: measuring his own memory. He was both the experimenter and the only subject. ‘The tests were all made upon myself,’ he wrote, ‘and have primarily only individual significance.’",
+    "His material was deliberately dull: series of nonsense syllables, strings of letters with no meaning. He read a series again and again, until he could recite it without a mistake, and counted how many readings it took. Then, after an interval, he learned the same series again and counted once more. The readings he saved the second time were his measure of what he had kept.",
+    "He worked through 1879 and 1880, and again in 1883 and 1884, and published the results in 1885 as Über das Gedächtnis, translated into English as Memory. One experiment in it still matters to anyone who studies for anything. If he read a series of 12 syllables 68 times in a row, he could recite it again the next day after 7 more readings. But when he spread the readings over the three days before, 38 were enough to bring him to the same point. In his words, ‘38 repetitions, distributed in a certain way over the three preceding days, had just as favorable an effect as 68 repetitions made on the day just previous.’",
+    "This is the spacing effect. In plain words, the same amount of practice sticks better when it is split into sessions with gaps between them than when it is crammed into one. Ebbinghaus was careful. He had tested it, he admitted, ‘for only very limited conditions’, and claimed only that it was probable that ‘a suitable distribution of them over a space of time is decidedly more advantageous than the massing of them at a single time’.",
+    "He was right to be cautious and right in his conclusion. In 2006 a review of the research by Nicholas Cepeda and colleagues found 839 assessments of spaced practice in 317 experiments, and confirmed the advantage of spreading practice out. In 2013 a team led by the psychologist John Dunlosky compared ten popular study techniques, and distributed practice was one of only two rated ‘high utility’.",
+    "Cramming feels efficient because it is quick and the material seems familiar by the end. But an evening of reading the same pages, or a week of revision squeezed into a night, buys less than the same hours spread out. Coming back to something, a little later each time, is how it stays."
+  ],
+  "takeaway": "The spacing effect: practice spread over several sessions sticks better than the same practice crammed into one. Ebbinghaus found that 38 readings over three days did as much as 68 in a single day.",
+  "recall": {
+    "question": "In 1963 Edmund Gettier showed in a three-page paper that a belief can be true and well justified and still not be knowledge. What is the puzzle called?",
+    "answer": "The Gettier problem: a justified true belief can be true only by luck, and then it doesn’t count as knowledge.",
+    "fromIssue": 23
+  },
+  "rabbitHole": {
+    "title": "How forgetting is measured, and how to beat it",
+    "intro": "Ebbinghaus’s syllables gave us two lasting ideas, the forgetting curve and the spacing effect. Here is what he actually found, how far the gaps should stretch, and a family who tested it for nine years.",
+    "levels": [
+      {
+        "heading": "The curve that bends",
+        "body": [
+          "The popular version says we forget most of what we learn within a day. Ebbinghaus’s own figures are gentler and more interesting. In his tests of 1879 and 1880 he measured how much of the original learning time he saved when relearning a series after a delay. After about 20 minutes he saved 58.2 per cent of the work. After an hour, 44.2 per cent. After a day, 33.7 per cent; after six days, 25.4; after 31 days, 21.1. ‘After 24 hours about one third was always remembered,’ he summed up. Forgetting is steep at first, then slows sharply.",
+          "In 2015 the psychologists J. M. J. Murre and J. Dros repeated the work, with Dros, then 22, as the only subject. He spent about 70 hours learning and relearning lists. ‘We present a successful replication of Ebbinghaus’ classic forgetting curve from 1880,’ they wrote, adding that the curve was not completely smooth but most probably showed a jump upwards starting at the 24-hour point."
+        ]
+      },
+      {
+        "heading": "How long should the gap be?",
+        "body": [
+          "If spacing helps, how far apart should the sessions be? In 2006 Nicholas Cepeda, Harold Pashler and colleagues gathered every study they could find of spaced practice in verbal learning: 839 assessments in 317 experiments, reported in 184 articles. Their review in Psychological Bulletin confirmed that spaced practice beat massed practice.",
+          "It also found something more useful. The best gap between study sessions depends on how long you need to remember the material. In their words, ‘the ISI producing maximal retention increased as retention interval increased’, where the ISI, the inter-study interval, is the gap between sessions, and the retention interval is the wait before the final test.",
+          "In practice that means there is no single right gap. To remember something next week, review it within days. To remember it next year, the reviews can, and should, be weeks or months apart. Cramming the night before is not just less efficient. It is tuned for the shortest possible retention interval, the morning after."
+        ]
+      },
+      {
+        "heading": "A family experiment",
+        "body": [
+          "The psychologist Harry Bahrick turned his own family into a long experiment. Four Bahricks, Harry, Phyllis, Lorraine and Audrey, all professional psychologists, each learned 300 English-foreign word pairs: three in French, one in German. Each split the words into six sets, relearned them in either 13 or 26 sessions, and spaced those sessions 14, 28 or 56 days apart.",
+          "The investigation ran for nine years. They tested themselves 1, 2, 3 and 5 years after training stopped, and published the results in Psychological Science in 1993.",
+          "The striking result was the trade between time and effort. ‘Thirteen retraining sessions spaced at 56 days yielded retention comparable to 26 sessions spaced at 14 days.’ Half the sessions, spread four times as widely, did as well. The longer gaps slowed the learning slightly at the time, but the words lasted much better, which is the spacing effect’s usual bargain."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Memory: A Contribution to Experimental Psychology",
+        "author": "Hermann Ebbinghaus (1885; trans. H. A. Ruger and C. E. Bussenius, 1913)",
+        "note": "The original experiments, short and surprisingly readable.",
+        "url": "https://psychclassics.yorku.ca/Ebbinghaus/memory8.htm"
+      },
+      {
+        "title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+        "author": "N. J. Cepeda, H. Pashler, E. Vul, J. T. Wixted and D. Rohrer (2006)",
+        "note": "Psychological Bulletin 132(3). The big review of spacing research.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/"
+      },
+      {
+        "title": "Improving Students’ Learning With Effective Learning Techniques",
+        "author": "J. Dunlosky, K. A. Rawson, E. J. Marsh, M. J. Nathan and D. T. Willingham (2013)",
+        "note": "Psychological Science in the Public Interest. Ten study techniques rated by the evidence.",
+        "url": "https://www.psychologicalscience.org/journals/pspi/1529100612453266/"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "none",
+    "heading": "Few findings stand on firmer ground",
+    "body": [
+      "There is no serious case against the spacing effect. It has been found again and again for more than a century, in many kinds of learners and tasks. When Dunlosky’s team weighed ten study techniques, they rated distributed practice ‘high utility’ because it benefits ‘learners of different ages and abilities’ and has worked ‘even in educational contexts’, not only in the laboratory.",
+      "The thing to watch is how far it is stretched. Spacing is about when you study, not how. The same review found that the habits students use most, rereading and highlighting, ‘do not consistently boost students’ performance’. Spacing out a weak method helps less than spacing out a strong one, such as testing yourself."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: spread your practice out and come back to things after a gap, but pair it with testing yourself rather than simply rereading."
+  },
+  "quiz": [
+    {
+      "question": "In Ebbinghaus’s experiment, how many readings spread over three days matched the effect of 68 readings in a single day?",
+      "options": [
+        "38",
+        "7",
+        "68, the same number",
+        "120"
+      ],
+      "answer": 0,
+      "explain": "Ebbinghaus found that 38 repetitions ‘distributed in a certain way over the three preceding days’ did as much as 68 made the day before."
+    },
+    {
+      "question": "What does the spacing effect say?",
+      "options": [
+        "Practice spread over several sessions sticks better than the same practice crammed into one",
+        "Meaningless material is easier to remember than meaningful material",
+        "The more often you reread something in one sitting, the longer you keep it",
+        "Memory fades at a steady rate, the same each day"
+      ],
+      "answer": 0,
+      "explain": "Spreading the readings over three days let Ebbinghaus get the same result with far fewer, which is why cramming buys less than the same hours spread out."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hermann Ebbinghaus, Memory: A Contribution to Experimental Psychology (1885), trans. Ruger and Bussenius (1913), chapter VIII, Classics in the History of Psychology",
+      "url": "https://psychclassics.yorku.ca/Ebbinghaus/memory8.htm"
+    },
+    {
+      "title": "Hermann Ebbinghaus, Memory (1885), trans. Ruger and Bussenius (1913), full text, Internet Archive",
+      "url": "https://archive.org/stream/memorycontributi00ebbiuoft/memorycontributi00ebbiuoft_djvu.txt"
+    },
+    {
+      "title": "Cepeda et al., ‘Distributed practice in verbal recall tasks: A review and quantitative synthesis’, Psychological Bulletin, 2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/"
+    },
+    {
+      "title": "Dunlosky et al., ‘Improving Students’ Learning With Effective Learning Techniques’, Psychological Science in the Public Interest, 2013",
+      "url": "https://www.psychologicalscience.org/journals/pspi/1529100612453266/"
+    },
+    {
+      "title": "J. M. J. Murre and J. Dros, ‘Replication and Analysis of Ebbinghaus’ Forgetting Curve’, PLOS ONE, 2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928"
+    },
+    {
+      "title": "Harry P. Bahrick, Lorraine E. Bahrick, Audrey S. Bahrick and Phyllis E. Bahrick, ‘Maintenance of Foreign Language Vocabulary and the Spacing Effect’, Psychological Science, 1993",
+      "url": "https://digitalcommons.fiu.edu/psychology_fac/50"
+    }
+  ]
+}

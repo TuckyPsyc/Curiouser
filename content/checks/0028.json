@@ -1,0 +1,47 @@
+{
+  "issue": 28,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-02T05:49:00Z",
+  "summary": "Three small corrections in the rabbit hole and one link replaced. Ebbinghaus's forgetting figures measured time saved, not readings saved; his curve had been replicated before 2015, so that line is cut; and Murre and Dros's 'jump' at 24 hours is now hedged as they hedged it. The core story, all quotations and the quiz checked out.",
+  "claims": { "checked": 70, "confirmed": 67, "corrected": 2, "removed": 1 },
+  "links": { "checked": 9, "working": 7, "replaced": 2, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "rabbit hole, level 1, paragraph 1",
+      "before": "he measured how many readings he saved when relearning",
+      "after": "he measured how much of the original learning time he saved when relearning",
+      "why": "The Chapter VII percentages (58.2, 44.2, 33.7, 25.4, 21.1) are the percentage of the first learning time saved on relearning, measured in seconds, not a count of readings.",
+      "source": "https://archive.org/stream/memorycontributi00ebbiuoft/memorycontributi00ebbiuoft_djvu.txt"
+    },
+    {
+      "where": "rabbit hole, level 1, paragraph 2",
+      "before": "For more than a century these were the figures of one man testing himself. In 2015",
+      "after": "In 2015",
+      "why": "Not true: Murre and Dros themselves describe earlier replications of the forgetting curve, by Radossawljewitsch, Finkenbinder, and Heller, Mack and Seitz.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928"
+    },
+    {
+      "where": "rabbit hole, level 1, paragraph 2",
+      "before": "the curve was probably not completely smooth but showed a jump upwards",
+      "after": "the curve was not completely smooth but most probably showed a jump upwards",
+      "why": "The paper says the curve 'is not completely smooth but most probably shows a jump upwards starting at the 24 hour data point': the hedge is on the jump, not on the smoothness.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928"
+    },
+    {
+      "where": "sources and rabbit hole further reading (Dunlosky et al., 2013)",
+      "before": "https://www.pubmed.gov/26173288/",
+      "after": "https://www.psychologicalscience.org/journals/pspi/1529100612453266/",
+      "why": "The PubMed link could not be opened or confirmed from an independent record. The publisher's page for the same paper loads and its abstract carries every phrase the story quotes.",
+      "source": "https://www.psychologicalscience.org/journals/pspi/1529100612453266/"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "The 68 and 38 figures are averages Ebbinghaus worked out from several tests on 12-syllable series (410 readings for six series; 342 for nine), and the 38-vs-68 sentence is his own. He called the evidence limited, which the story says.",
+    "Story paragraph 2 says he 'counted' readings; in most of his tests he timed the learning in seconds and counted repetitions only in some. A fair simplification, left as it is.",
+    "Ebbinghaus's own wording is 'upon myself and have primarily' with no comma; the split quotation keeps his words."
+  ]
+}
