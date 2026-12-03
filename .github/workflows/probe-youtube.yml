@@ -1,0 +1,18 @@
+name: Probe YouTube
+on:
+  push:
+    branches: [probe-youtube]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: pip install -q yt-dlp && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - name: Metadata and captions
+        run: |
+          yt-dlp --skip-download --write-subs --write-auto-subs --sub-langs "en.*,en" --sub-format vtt -o "v.%(ext)s" "https://www.youtube.com/watch?v=jNQXAC9IVRw" 2>&1 | tail -20; ls -la
+      - name: Low-res video
+        run: |
+          yt-dlp -f "worst[ext=mp4]/worst" -o "v.mp4" "https://www.youtube.com/watch?v=jNQXAC9IVRw" 2>&1 | tail -10; ls -la
