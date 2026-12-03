@@ -5,8 +5,8 @@ import { fonts, hole, labelSpacing, usePalette } from '../lib/theme';
 /**
  * The Telescope: text size. Alice opens out like a telescope; so does the
  * story. Two buttons, one smaller and one larger, remembered on the phone.
- * Pinching the story does the same (lib/textSize.ts). The hint "or pinch the
- * page" waits until the pinch has been tried on a real phone.
+ * Pinching the story does the same (lib/textSize.ts); Carl tried it on his
+ * phone on 3 December 2026.
  */
 export function Telescope({ onDark }: { onDark?: boolean }) {
   const p = usePalette();
@@ -20,7 +20,7 @@ export function Telescope({ onDark }: { onDark?: boolean }) {
       <View style={{ flex: 1 }}>
         <Text style={[styles.kicker, { color: muted }]}>THE TELESCOPE</Text>
         <Text style={[styles.sub, { color: muted }]}>
-          Text size {step + 1} of {TEXT_SIZES.length}
+          Text size {step + 1} of {TEXT_SIZES.length} · or pinch the page
         </Text>
       </View>
       <SizeButton
