@@ -3,8 +3,10 @@ import { StatusBar } from 'expo-status-bar';
 import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
 import { Plate } from '../../components/Plate';
 import { Screen } from '../../components/Screen';
+import { Telescope } from '../../components/Telescope';
 import { TextButton } from '../../components/bits';
 import { useIssue } from '../../lib/feed';
+import { usePinchTextSize, useScaled } from '../../lib/textSize';
 import { goBack } from '../../lib/nav';
 import { labelSpacing, fonts, hole } from '../../lib/theme';
 
@@ -30,79 +32,90 @@ export default function RabbitHole() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const { issue, failed } = useIssue(Number(id));
   const rh = issue?.rabbitHole;
+  const r = useScaled(reading);
+  const pinch = usePinchTextSize();
 
   return (
     <Screen background={hole.bg}>
       <StatusBar style="light" />
       <TextButton title="↑ Drink Me: back to the story" colour={hole.muted} onPress={goBack} />
 
-      {!rh ? (
-        <Text style={styles.body}>{failed ? 'Couldn’t load this rabbit hole.' : 'Down, down, down…'}</Text>
-      ) : (
-        <>
-          <Plate name="white-rabbit-watch" width={92} onDark style={styles.rabbit} />
-          <Text style={styles.epigraph}>
-            “Down, down, down. Would the fall never come to an end!”
-          </Text>
-          <Text style={styles.attribution}>Lewis Carroll, Alice’s Adventures in Wonderland</Text>
+      <View {...pinch}>
+        {!rh ? (
+          <Text style={r.body}>{failed ? 'Couldn’t load this rabbit hole.' : 'Down, down, down…'}</Text>
+        ) : (
+          <>
+            <Plate name="white-rabbit-watch" width={92} onDark style={styles.rabbit} />
+            <Text style={styles.epigraph}>
+              “Down, down, down. Would the fall never come to an end!”
+            </Text>
+            <Text style={styles.attribution}>Lewis Carroll, Alice’s Adventures in Wonderland</Text>
+            <Telescope onDark />
 
-          <Text style={styles.kicker}>DOWN THE RABBIT HOLE · {issue.concept.toUpperCase()}</Text>
-          <Text style={styles.title}>{rh.title}</Text>
-          <Text style={styles.intro}>{rh.intro}</Text>
+            <Text style={styles.kicker}>DOWN THE RABBIT HOLE · {issue.concept.toUpperCase()}</Text>
+            <Text style={styles.title}>{rh.title}</Text>
+            <Text style={r.intro}>{rh.intro}</Text>
 
-          {rh.levels.map((level, i) => (
-            <View key={i}>
-              <Thread />
-              <View
-                style={[
-                  styles.level,
-                  { backgroundColor: hole.levels[Math.min(i, hole.levels.length - 1)] },
-                ]}
-              >
-                <Text style={styles.depth}>
-                  LEVEL {i + 1} · {(DEPTHS[i] ?? 'Deeper').toUpperCase()}
-                </Text>
-                <Text style={styles.heading}>{level.heading}</Text>
-                {level.body.map((para, j) => (
-                  <Text key={j} style={styles.body}>
-                    {para}
+            {rh.levels.map((level, i) => (
+              <View key={i}>
+                <Thread />
+                <View
+                  style={[
+                    styles.level,
+                    { backgroundColor: hole.levels[Math.min(i, hole.levels.length - 1)] },
+                  ]}
+                >
+                  <Text style={styles.depth}>
+                    LEVEL {i + 1} · {(DEPTHS[i] ?? 'Deeper').toUpperCase()}
                   </Text>
-                ))}
+                  <Text style={styles.heading}>{level.heading}</Text>
+                  {level.body.map((para, j) => (
+                    <Text key={j} style={r.body}>
+                      {para}
+                    </Text>
+                  ))}
+                </View>
               </View>
-            </View>
-          ))}
-
-          <Thread />
-          <View style={styles.reading}>
-            <Text style={styles.depth}>IF YOU WANT TO KEEP FALLING</Text>
-            {rh.furtherReading.map((r, i) => (
-              <Pressable
-                key={i}
-                disabled={!r.url}
-                onPress={() => r.url && Linking.openURL(r.url)}
-                style={({ pressed }) => [styles.readingItem, { opacity: pressed ? 0.6 : 1 }]}
-              >
-                <Text style={[styles.readingTitle, r.url ? { color: hole.gold } : null]}>
-                  {r.title}
-                </Text>
-                {r.author ? <Text style={styles.readingAuthor}>{r.author}</Text> : null}
-                {r.note ? <Text style={styles.readingNote}>{r.note}</Text> : null}
-              </Pressable>
             ))}
-          </View>
 
-          <Pressable
-            accessibilityRole="button"
-            onPress={goBack}
-            style={({ pressed }) => [styles.climb, { opacity: pressed ? 0.7 : 1 }]}
-          >
-            <Text style={styles.climbText}>↑ Climb back out</Text>
-          </Pressable>
-        </>
-      )}
+            <Thread />
+            <View style={styles.reading}>
+              <Text style={styles.depth}>IF YOU WANT TO KEEP FALLING</Text>
+              {rh.furtherReading.map((r, i) => (
+                <Pressable
+                  key={i}
+                  disabled={!r.url}
+                  onPress={() => r.url && Linking.openURL(r.url)}
+                  style={({ pressed }) => [styles.readingItem, { opacity: pressed ? 0.6 : 1 }]}
+                >
+                  <Text style={[styles.readingTitle, r.url ? { color: hole.gold } : null]}>
+                    {r.title}
+                  </Text>
+                  {r.author ? <Text style={styles.readingAuthor}>{r.author}</Text> : null}
+                  {r.note ? <Text style={styles.readingNote}>{r.note}</Text> : null}
+                </Pressable>
+              ))}
+            </View>
+
+            <Pressable
+              accessibilityRole="button"
+              onPress={goBack}
+              style={({ pressed }) => [styles.climb, { opacity: pressed ? 0.7 : 1 }]}
+            >
+              <Text style={styles.climbText}>↑ Climb back out</Text>
+            </Pressable>
+          </>
+        )}
+      </View>
     </Screen>
   );
 }
+
+/** The text the Telescope grows (lib/textSize.ts). */
+const reading = StyleSheet.create({
+  intro: { fontFamily: fonts.bodyItalic, fontSize: 17, lineHeight: 27, color: hole.ink, marginTop: 14 },
+  body: { fontFamily: fonts.body, fontSize: 16, lineHeight: 26, color: hole.ink, marginBottom: 12 },
+});
 
 const styles = StyleSheet.create({
   rabbit: { alignSelf: 'center', marginTop: 20 },
@@ -133,13 +146,6 @@ const styles = StyleSheet.create({
     lineHeight: 36,
     color: hole.ink,
   },
-  intro: {
-    fontFamily: fonts.bodyItalic,
-    fontSize: 17,
-    lineHeight: 27,
-    color: hole.ink,
-    marginTop: 14,
-  },
   thread: {
     alignItems: 'center',
     gap: 6,
@@ -166,13 +172,6 @@ const styles = StyleSheet.create({
     fontFamily: fonts.display,
     fontSize: 21,
     lineHeight: 27,
-    color: hole.ink,
-    marginBottom: 12,
-  },
-  body: {
-    fontFamily: fonts.body,
-    fontSize: 16,
-    lineHeight: 26,
     color: hole.ink,
     marginBottom: 12,
   },

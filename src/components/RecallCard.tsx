@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { useScaled } from '../lib/textSize';
 import { fonts, usePalette } from '../lib/theme';
 import type { RecallPrompt } from '../lib/types';
 import { Label, TextButton } from './bits';
@@ -14,6 +15,7 @@ import { Plate } from './Plate';
 export function RecallCard({ recall }: { recall: RecallPrompt }) {
   const p = usePalette();
   const [open, setOpen] = useState(false);
+  const r = useScaled(reading);
 
   return (
     <View style={[styles.card, { backgroundColor: p.surface, borderColor: p.rule }]}>
@@ -24,10 +26,10 @@ export function RecallCard({ recall }: { recall: RecallPrompt }) {
         </View>
         <Plate name="red-queen-race" width={92} />
       </View>
-      <Text style={[styles.question, { color: p.ink }]}>{recall.question}</Text>
+      <Text style={[r.question, { color: p.ink }]}>{recall.question}</Text>
       {open ? (
         <>
-          <Text style={[styles.answer, { color: p.ink }]}>{recall.answer}</Text>
+          <Text style={[r.answer, { color: p.ink }]}>{recall.answer}</Text>
           {recall.fromIssue != null ? (
             <TextButton
               title="Re-read that story →"
@@ -53,6 +55,12 @@ export function RecallCard({ recall }: { recall: RecallPrompt }) {
   );
 }
 
+/** The text the Telescope grows (lib/textSize.ts). */
+const reading = StyleSheet.create({
+  question: { fontFamily: fonts.display, fontSize: 18, lineHeight: 25 },
+  answer: { fontFamily: fonts.body, fontSize: 16, lineHeight: 25 },
+});
+
 const styles = StyleSheet.create({
   card: {
     borderWidth: 1,
@@ -63,16 +71,6 @@ const styles = StyleSheet.create({
   },
   head: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   sub: { fontFamily: fonts.displayItalic, fontSize: 14, marginTop: -2 },
-  question: {
-    fontFamily: fonts.display,
-    fontSize: 18,
-    lineHeight: 25,
-  },
-  answer: {
-    fontFamily: fonts.body,
-    fontSize: 16,
-    lineHeight: 25,
-  },
   reveal: {
     borderWidth: 1,
     borderRadius: 999,

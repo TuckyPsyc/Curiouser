@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Platform, Pressable, Share, StyleSheet, Text, View } from 'react-native';
+import { useScaled } from '../lib/textSize';
 import { DOWNLOAD_URL, fonts, labelSpacing, usePalette } from '../lib/theme';
 import type { Issue } from '../lib/types';
 import { Plate } from './Plate';
@@ -68,6 +69,7 @@ function teaPartyMessage(issue: Issue): string {
 export function TeaParty({ issue }: { issue: Issue }) {
   const p = usePalette();
   const [note, setNote] = useState<string | null>(null);
+  const r = useScaled(reading);
   const share = async () => setNote(await shareText(issue.title, teaPartyMessage(issue)));
 
   return (
@@ -79,7 +81,7 @@ export function TeaParty({ issue }: { issue: Issue }) {
         </View>
         <Plate name="mad-tea-party" width={76} />
       </View>
-      <Text style={[styles.point, { color: p.ink }]}>{talkingPoint(issue)}</Text>
+      <Text style={[r.point, { color: p.ink }]}>{talkingPoint(issue)}</Text>
       <Pressable
         accessibilityRole="button"
         accessibilityLabel="The Tea Party: send today's talking point to friends"
@@ -98,6 +100,11 @@ export function TeaParty({ issue }: { issue: Issue }) {
   );
 }
 
+/** The text the Telescope grows (lib/textSize.ts). */
+const reading = StyleSheet.create({
+  point: { fontFamily: fonts.bodyItalic, fontSize: 16, lineHeight: 25 },
+});
+
 const styles = StyleSheet.create({
   card: {
     borderWidth: 1,
@@ -110,7 +117,6 @@ const styles = StyleSheet.create({
   head: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   kicker: { fontFamily: fonts.label, fontSize: 11.5, letterSpacing: labelSpacing, marginBottom: 4 },
   title: { fontFamily: fonts.display, fontSize: 18, lineHeight: 23 },
-  point: { fontFamily: fonts.bodyItalic, fontSize: 16, lineHeight: 25 },
   button: { alignSelf: 'flex-start', borderRadius: 999, paddingHorizontal: 18, paddingVertical: 10 },
   buttonText: { fontFamily: fonts.label, fontSize: 15 },
   hint: { fontFamily: fonts.body, fontSize: 13 },
