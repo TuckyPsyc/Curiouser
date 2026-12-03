@@ -1,0 +1,48 @@
+{
+  "issue": 29,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-03T05:50:00Z",
+  "summary": "Three small corrections and one source relabelled. The claim that the Huainanzi had calculated the Pythagorean comma by 122 BC is cut (the scholarly source credits Jing Fang, later); the 1584 date is now given for the treatise, as Rehding gives it; and Kuttner's view is no longer in quotation marks, because those words are Wikipedia's summary, not his. The core story, Rehding's quotations, the numbers and the quiz checked out.",
+  "claims": { "checked": 58, "confirmed": 55, "corrected": 2, "removed": 1 },
+  "links": { "checked": 11, "working": 11, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 2",
+      "before": "This gap is the Pythagorean comma, and Chinese mathematicians had calculated it by 122 BC, in the Huainanzi.",
+      "after": "This gap is the Pythagorean comma.",
+      "why": "Only Wikipedia makes this claim, without a specific citation. Hui Yu's scholarly survey says the Huainanzi gave the number 177,147 for huangzhong, but that it was Jing Fang (77-37 BC) who first discovered the cycle of fifths did not return to its starting pitch. Peripheral detail, cut cleanly.",
+      "source": "https://www.euro-acad.eu/CMS/tinymce/js/tinymce/plugins/filemanager/source/Dateien/The%20Ancient%20Chinese%20Scholarship%20on%20Musical%20Pitches.pdf"
+    },
+    {
+      "where": "story, paragraph 3",
+      "before": "Lü xue xin shuo, whose introduction dates to 1584.",
+      "after": "Lü xue xin shuo, dated 1584.",
+      "why": "No source found that dates an introduction; Rehding dates the treatise itself: '1584, the year of Zhu Zaiyu's treatise Lü xue xin shuo'.",
+      "source": "https://music.arts.uci.edu/abauer/6.2/readings/Rehding_global_tuning_mtac004.pdf"
+    },
+    {
+      "where": "rabbit hole, level 1, paragraph 2",
+      "before": "argued that 'neither Zhu Zaiyu or Simon Stevin achieved equal temperament'.",
+      "after": "argued that neither Zhu Zaiyu nor Simon Stevin achieved equal temperament.",
+      "why": "The quoted words are Wikipedia's paraphrase of Kuttner (1975, p. 200), not his own words, and Rehding quotes Kuttner differently. The view itself is supported, so it stays as reported speech.",
+      "source": "https://en.wikipedia.org/wiki/12_equal_temperament"
+    },
+    {
+      "where": "sources, item 10",
+      "before": "How Equal Temperament Ruined Harmony (and Why You Should Care), Ross W. Duffin, 2007, Faculty of Music, University of Cambridge",
+      "after": "Ross W. Duffin, 'How Equal Temperament Ruined Harmony (and why you should care)', talk abstract, Faculty of Music, University of Cambridge, 2014",
+      "why": "The link is the abstract of a 2014 talk by Duffin at Cambridge, not a page about the 2007 book. It still supports the Looking-Glass's description of his argument.",
+      "source": "https://www.mus.cam.ac.uk/node/1274"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Duffin's book is dated 2007 (W. W. Norton, ©2007, per WorldCat), though Kirkus gives a publication date of November 2006.",
+    "The 24-decimal-place figure for Zhu's result comes from Wikipedia and the standard literature; Rehding himself stresses Zhu's nine-digit abacus product and does not give a decimal-place count.",
+    "Rabbit hole level 1 says Zhu gave each step 'as 100 cents precisely'. Cents were invented in the 1880s, so this is a modern restatement of his equal steps, not his own unit.",
+    "Sources disagree on when Stevin worked on equal temperament: c. 1605 (Wikipedia), possibly as early as 1585 (Rehding, note 6). The story's 'around 1605' and 'about two decades' follow the commoner dating."
+  ]
+}

@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T05:49:03.635Z",
+  "updated": "2026-12-03T05:50:47.037Z",
   "issues": [
+    {
+      "id": 29,
+      "date": "2026-12-03",
+      "topic": "Art & Music",
+      "title": "The Prince Who Split the Octave",
+      "concept": "Equal temperament",
+      "teaser": "A Ming prince who lost his place at court worked out, on an abacus, the tuning that almost every piano now uses.",
+      "readingMinutes": 3
+    },
     {
       "id": 28,
       "date": "2026-12-02",
