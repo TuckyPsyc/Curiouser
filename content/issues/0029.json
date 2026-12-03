@@ -1,0 +1,146 @@
+{
+  "id": 29,
+  "date": "2026-12-03",
+  "topic": "Art & Music",
+  "title": "The Prince Who Split the Octave",
+  "concept": "Equal temperament",
+  "teaser": "A Ming prince who lost his place at court worked out, on an abacus, the tuning that almost every piano now uses.",
+  "readingMinutes": 3,
+  "story": [
+    "In 1550 a Ming prince, Zhu Houwan, was accused on false charges and reduced to the status of a commoner. His son Zhu Zaiyu, born in 1536 and heir to the title, had to leave the palace. One account says he spent the next nineteen years studying in a simple room. He went on to write on music, dance, astronomy, calendars and mathematics.",
+    "The problem he solved is older than any dynasty. In China, as in ancient Greece, musicians built their scales by stacking one interval, the fifth, a ratio of 3 to 2. It almost works. Twelve fifths stacked up nearly land on a note seven octaves higher, but overshoot it by a ratio of 531,441 to 524,288, about a quarter of a semitone. This gap is the Pythagorean comma, and Chinese mathematicians had calculated it by 122 BC, in the Huainanzi. Because the circle never quite closes, a scale tuned this way sounds sweet in some keys and sour in others.",
+    "Zhu's answer appeared in a treatise, Lü xue xin shuo, whose introduction dates to 1584. He made all twelve steps of the octave exactly equal. Each step multiplies the pitch by the twelfth root of two, about 1.059463, so that twelve steps make precisely one octave. Working out that number by hand was formidable. The musicologist Alexander Rehding describes Zhu using 'an enormous 81-bead abacus', and he is credited with a result accurate to 24 decimal places. He also had a set of 36 bamboo tuning pipes made, covering three octaves.",
+    "This is equal temperament. In plain words, it divides the octave into twelve identical steps, so that every key is tuned exactly like every other. The price is that no interval except the octave is quite pure. A fifth becomes 700 cents instead of about 701.96, a difference few ears notice. In return, music can move freely from any key to any other.",
+    "In Europe, the Flemish mathematician Simon Stevin reached the same idea around 1605, in a treatise not published until 1884. Rehding calls Zhu's priority 'unassailable, based on what we know at present'. Yet at home his work won no official recognition, in his lifetime or under the Qing, and the earliest clear European mention of it came only in 1779.",
+    "Twelve-tone equal temperament is now the standard tuning of Western music, built into the frets of a guitar and the keys of a piano. Every time a song changes key without sounding out of tune, it is using the sum a Ming prince did on his abacus."
+  ],
+  "takeaway": "Equal temperament: dividing the octave into twelve exactly equal steps, each the twelfth root of two, so every key sounds alike. Zhu Zaiyu worked it out in China in 1584, about two decades before Simon Stevin in Europe.",
+  "recall": {
+    "question": "James Flynn showed in the 1980s that average IQ scores in many countries had been climbing for decades. What is this rise called?",
+    "answer": "The Flynn effect: average IQ test scores rose by around three points a decade through the twentieth century.",
+    "fromIssue": 24
+  },
+  "rabbitHole": {
+    "title": "Who split the octave first, and how the West found out",
+    "intro": "Zhu Zaiyu's place in musical history has been argued over for a century. Here is what 'first' really means, a rumour that won't die, and how a Ming treatise reached European scholars.",
+    "levels": [
+      {
+        "heading": "What counts as first?",
+        "body": [
+          "The popular version says Zhu invented equal temperament. The evidence is more careful. Others had come close by approximation. Around the year 400 the Chinese astronomer He Chengtian proposed a tuning that came close to equal steps. In 1581 Vincenzo Galilei, the father of Galileo, suggested fretting the lute with a ratio of 18 to 17 for each semitone, close to an equal semitone, though some adjustment was needed to keep the octaves pure.",
+          "What Zhu did differently was calculate the exact ratio, the twelfth root of two, and give each step as 100 cents precisely. Not everyone accepts even that. The scholar Fritz Kuttner argued that 'neither Zhu Zaiyu or Simon Stevin achieved equal temperament'. Rehding notes that Kuttner was himself criticised for representing Zhu's calculations inaccurately. He judges Zhu's precedence secure on present knowledge, while calling the question of 'ownership' not particularly interesting."
+        ]
+      },
+      {
+        "heading": "The Jesuit rumour",
+        "body": [
+          "A neat story links Zhu to Europe. The Jesuit Matteo Ricci was in China in Zhu's lifetime, so perhaps he read the treatise and sent the idea home, where Stevin and others took it up. At least one researcher has proposed it, and it has circulated widely online.",
+          "Rehding calls the claim 'wildly inaccurate'. Ricci died in China in 1610 and never returned to Europe. His journals were carried back by Nicolas Trigault in 1613, and they contain several short mentions of music, but in Rehding's words 'nothing that bears on tuning'. Even Joseph Needham and Kenneth Robinson, who admired Zhu greatly, conceded that it cannot be proved that a copy of his work reached Europe.",
+          "The earliest documented European awareness of Zhu's music theory, Rehding finds, is in the Mémoire on Chinese music by another Jesuit, Joseph-Marie Amiot, published in 1779. By then equal temperament was long established in European theory."
+        ]
+      },
+      {
+        "heading": "Rediscovering a prince",
+        "body": [
+          "Amiot made Zhu known in Europe, but he also misunderstood parts of his theory. The physicist Hermann von Helmholtz admired Zhu, yet was misled into crediting him with inventing the seven-note scale, which is far older.",
+          "Others went back to the pipes. The Belgian instrument scholar Victor-Charles Mahillon had copies of Zhu's tuning pipes made in 1890.",
+          "The serious modern study began with Kenneth Robinson, whose Oxford dissertation of 1948 examined Zhu's work. Robinson then contributed to Joseph Needham's Science and Civilisation in China in 1962, and published his full study in 1980. Kuttner's critical account of Zhu's life and work followed in 1975. A recent survey of this long reception calls Zhu's achievements in music theory 'nothing short of groundbreaking', while showing how often Europeans got him wrong."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "A Critical Study of Chu Tsai-yü's Contribution to the Theory of Equal Temperament in Chinese Music",
+        "author": "Kenneth Robinson (1980)",
+        "note": "The classic study, with a preface by Joseph Needham."
+      },
+      {
+        "title": "Fine-Tuning a Global History of Music Theory: Divergences, Zhu Zaiyu, and Music-Theoretical Instruments",
+        "author": "Alexander Rehding (2022)",
+        "note": "Music Theory Spectrum 44(2). A careful look at what Zhu did and how.",
+        "url": "https://dash.harvard.edu/entities/publication/9c907455-d97b-461d-862e-94bad7b6dd15"
+      },
+      {
+        "title": "How Equal Temperament Ruined Harmony (and Why You Should Care)",
+        "author": "Ross W. Duffin (2007)",
+        "note": "A lively case against the tuning everyone now uses."
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "The thirds pay the price",
+    "body": [
+      "Equal temperament solves the comma by spreading the error around, and not everyone thinks the bargain was a good one. The fifths barely suffer, but the major third, the interval at the heart of a major chord, becomes 400 cents instead of the pure 386.31, nearly 14 cents wide. Every major chord on a modern piano is slightly rough. Before equal temperament became standard, many keyboard players used unequal tunings that kept some keys sweeter at the cost of others.",
+      "The musicologist Ross W. Duffin made this case in a 2007 book with the blunt title How Equal Temperament Ruined Harmony (and Why You Should Care). His argument is about taste and sound, not arithmetic: nobody disputes that equal temperament does what Zhu said it would."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: equal temperament is a brilliant compromise, not a perfect tuning, and both its freedom and its slightly rough thirds are real."
+  },
+  "quiz": [
+    {
+      "question": "What did Zhu Zaiyu use to work out the twelfth root of two by hand?",
+      "options": [
+        "An enormous abacus",
+        "A set of logarithm tables",
+        "A mechanical calculator sent by Jesuits",
+        "A water clock"
+      ],
+      "answer": 0,
+      "explain": "Rehding describes Zhu using 'an enormous 81-bead abacus' to reach a result credited as accurate to 24 decimal places."
+    },
+    {
+      "question": "What is equal temperament?",
+      "options": [
+        "Dividing the octave into twelve exactly equal steps, so every key sounds alike",
+        "Tuning every interval to a pure whole-number ratio",
+        "Building a scale by stacking pure fifths of 3 to 2",
+        "Tuning each key differently so some sound sweeter than others"
+      ],
+      "answer": 0,
+      "explain": "Each step multiplies the pitch by the twelfth root of two, so twelve steps make exactly an octave and music can move freely between keys."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alexander Rehding, 'Fine-Tuning a Global History of Music Theory: Divergences, Zhu Zaiyu, and Music-Theoretical Instruments', Music Theory Spectrum 44(2), 2022 (Harvard DASH record)",
+      "url": "https://dash.harvard.edu/entities/publication/9c907455-d97b-461d-862e-94bad7b6dd15"
+    },
+    {
+      "title": "Alexander Rehding, 'Fine-Tuning a Global History of Music Theory', full text (PDF)",
+      "url": "https://music.arts.uci.edu/abauer/6.2/readings/Rehding_global_tuning_mtac004.pdf"
+    },
+    {
+      "title": "Article on the European reception of Zhu Zaiyu's music theory, Springer, 2023 (DOI 10.1007/s40636-023-00272-w)",
+      "url": "https://link.springer.com/article/10.1007/s40636-023-00272-w"
+    },
+    {
+      "title": "Zhu Zaiyu (Chu Tsai-yü) 1536–1612, Renditions, Chinese University of Hong Kong",
+      "url": "https://www.cuhk.edu.hk/renditions/authors/zhuzy.html"
+    },
+    {
+      "title": "Zhu Zaiyu, World Eras, Encyclopedia.com",
+      "url": "https://encyclopedia.com/history/news-wires-white-papers-and-books/zhu-zaiyu"
+    },
+    {
+      "title": "Zhu Zaiyu, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Zhu_Zaiyu"
+    },
+    {
+      "title": "Equal temperament, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Equal_temperament"
+    },
+    {
+      "title": "Twelfth root of two, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Twelfth_root_of_two"
+    },
+    {
+      "title": "Pythagorean comma, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pythagorean_comma"
+    },
+    {
+      "title": "How Equal Temperament Ruined Harmony (and Why You Should Care), Ross W. Duffin, 2007, Faculty of Music, University of Cambridge",
+      "url": "https://www.mus.cam.ac.uk/node/1274"
+    }
+  ]
+}
