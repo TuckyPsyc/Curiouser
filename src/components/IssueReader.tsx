@@ -4,6 +4,7 @@ import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
 import { formatDate } from '../lib/feed';
 import { markRead } from '../lib/progress';
 import { labelSpacing, DOWNLOAD_URL, fonts, useConceptColour, usePalette, useTopicColour } from '../lib/theme';
+import { usePinchTextSize, useScaled } from '../lib/textSize';
 import type { Issue } from '../lib/types';
 import { Label, Rule, TextButton, TopicChip } from './bits';
 import { LookingGlassPanel } from './LookingGlassPanel';
@@ -15,6 +16,7 @@ import { RabbitHoleButton } from './RabbitHoleButton';
 import { RecallCard } from './RecallCard';
 import { SeenMarker } from './Screen';
 import { SizeShifter, type Size } from './SizeShifter';
+import { Telescope } from './Telescope';
 import { shareText, TeaParty } from './TeaParty';
 
 function shareIssue(issue: Issue): Promise<string | null> {
@@ -24,12 +26,13 @@ function shareIssue(issue: Issue): Promise<string | null> {
 
 /** The opening words in small capitals, as at the start of a chapter. */
 function LeadParagraph({ text, colour }: { text: string; colour: string }) {
+  const r = useScaled(reading);
   const words = text.split(' ');
   const lead = words.slice(0, 3).join(' ');
   const rest = words.slice(3).join(' ');
   return (
-    <Text style={[styles.para, { color: colour }]}>
-      <Text style={styles.lead}>{lead.toUpperCase()}</Text> {rest}
+    <Text style={[r.para, { color: colour }]}>
+      <Text style={r.lead}>{lead.toUpperCase()}</Text> {rest}
     </Text>
   );
 }
@@ -42,12 +45,14 @@ export function IssueReader({ issue, kicker }: { issue: Issue; kicker: string })
   const [showSources, setShowSources] = useState(false);
   const [shareNote, setShareNote] = useState<string | null>(null);
   const g = issue.guide;
+  const r = useScaled(reading);
+  const pinch = usePinchTextSize();
 
   const share = async () => setShareNote(await shareIssue(issue));
   const goDeeper = () => router.push(`/rabbit-hole/${issue.id}`);
 
   return (
-    <View>
+    <View {...pinch}>
       <View style={styles.metaRow}>
         <TopicChip topic={issue.topic} />
         <Text style={[styles.meta, { color: p.muted }]}>No. {issue.id}</Text>
@@ -70,12 +75,13 @@ export function IssueReader({ issue, kicker }: { issue: Issue; kicker: string })
         }}
         onEat={() => (size === 'idea' ? setSize('story') : goDeeper())}
       />
+      <Telescope />
 
       {size === 'idea' ? (
         <View style={[styles.idea, { borderColor: topicColour, backgroundColor: p.surface }]}>
           <Plate name="drink-me" width={96} style={styles.ideaPlate} />
           <Label colour={topicColour}>The idea, in a sip</Label>
-          <Text style={[styles.ideaText, { color: p.ink }]}>{issue.takeaway}</Text>
+          <Text style={[r.ideaText, { color: p.ink }]}>{issue.takeaway}</Text>
           <Text style={[styles.ideaNote, { color: p.muted }]}>
             Shrunk to ten inches high. Eat Me to grow back to the full story.
           </Text>
@@ -94,7 +100,7 @@ export function IssueReader({ issue, kicker }: { issue: Issue; kicker: string })
             i === 0 ? (
               <LeadParagraph key={i} text={para} colour={p.ink} />
             ) : (
-              <Text key={i} style={[styles.para, { color: p.ink }]}>
+              <Text key={i} style={[r.para, { color: p.ink }]}>
                 {para}
               </Text>
             ),
@@ -109,7 +115,7 @@ export function IssueReader({ issue, kicker }: { issue: Issue; kicker: string })
             style={[styles.takeaway, { borderLeftColor: topicColour, backgroundColor: p.surface }]}
           >
             <Label colour={topicColour}>The idea</Label>
-            <Text style={[styles.takeawayText, { color: p.ink }]}>{issue.takeaway}</Text>
+            <Text style={[r.takeawayText, { color: p.ink }]}>{issue.takeaway}</Text>
           </View>
 
           <MarginNote note={g?.lookingGlass} />
@@ -160,6 +166,14 @@ export function IssueReader({ issue, kicker }: { issue: Issue; kicker: string })
   );
 }
 
+/** The text the Telescope grows (lib/textSize.ts). */
+const reading = StyleSheet.create({
+  para: { fontFamily: fonts.body, fontSize: 17, lineHeight: 28, marginBottom: 16 },
+  lead: { fontFamily: fonts.label, fontSize: 14, letterSpacing: labelSpacing },
+  takeawayText: { fontFamily: fonts.bodyItalic, fontSize: 17, lineHeight: 27 },
+  ideaText: { fontFamily: fonts.displayItalic, fontSize: 22, lineHeight: 31 },
+});
+
 const styles = StyleSheet.create({
   metaRow: {
     flexDirection: 'row',
@@ -171,8 +185,6 @@ const styles = StyleSheet.create({
   kicker: { fontFamily: fonts.label, fontSize: 13, marginBottom: 6 },
   title: { fontFamily: fonts.display, fontSize: 32, lineHeight: 38 },
   concept: { fontFamily: fonts.displayItalic, fontSize: 18, marginTop: 6 },
-  para: { fontFamily: fonts.body, fontSize: 17, lineHeight: 28, marginBottom: 16 },
-  lead: { fontFamily: fonts.label, fontSize: 14, letterSpacing: labelSpacing },
   takeaway: {
     borderLeftWidth: 3,
     borderRadius: 6,
@@ -180,7 +192,6 @@ const styles = StyleSheet.create({
     marginBottom: 24,
     gap: 8,
   },
-  takeawayText: { fontFamily: fonts.bodyItalic, fontSize: 17, lineHeight: 27 },
   idea: {
     borderWidth: 1,
     borderRadius: 14,
@@ -188,7 +199,6 @@ const styles = StyleSheet.create({
     gap: 12,
   },
   ideaPlate: { alignSelf: 'center', marginBottom: 4 },
-  ideaText: { fontFamily: fonts.displayItalic, fontSize: 22, lineHeight: 31 },
   ideaNote: { fontFamily: fonts.body, fontSize: 13 },
   actions: {
     flexDirection: 'row',

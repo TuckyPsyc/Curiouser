@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
 import { Animated, Easing, Pressable, StyleSheet, Text, View } from 'react-native';
+import { useScaled } from '../lib/textSize';
 import { fonts, labelSpacing, useIsDark } from '../lib/theme';
 import { CONFIDENCE, type LookingGlass } from '../lib/types';
 import { Plate } from './Plate';
@@ -25,6 +26,7 @@ export function LookingGlassPanel({ glass }: { glass: LookingGlass }) {
   const g = useGlass();
   const [open, setOpen] = useState(false);
   const flip = useRef(new Animated.Value(-1)).current;
+  const r = useScaled(reading);
 
   const openGlass = () => {
     setOpen(true);
@@ -71,7 +73,7 @@ export function LookingGlassPanel({ glass }: { glass: LookingGlass }) {
       <Text style={[styles.kind, { color: g.muted }]}>{KIND_LABEL[glass.kind]}</Text>
       <Text style={[styles.heading, { color: g.ink }]}>{glass.heading}</Text>
       {glass.body.map((p, i) => (
-        <Text key={i} style={[styles.body, { color: g.ink }]}>
+        <Text key={i} style={[r.body, { color: g.ink }]}>
           {p}
         </Text>
       ))}
@@ -93,7 +95,7 @@ export function LookingGlassPanel({ glass }: { glass: LookingGlass }) {
       <Text style={[styles.confidence, { color: g.ink }]}>{glass.confidence}</Text>
 
       <Text style={[styles.kicker, { color: g.muted, marginTop: 14 }]}>WHERE THAT LEAVES YOU</Text>
-      <Text style={[styles.verdict, { color: g.ink }]}>{glass.verdict}</Text>
+      <Text style={[r.verdict, { color: g.ink }]}>{glass.verdict}</Text>
 
       <Pressable
         accessibilityRole="button"
@@ -106,6 +108,12 @@ export function LookingGlassPanel({ glass }: { glass: LookingGlass }) {
     </Animated.View>
   );
 }
+
+/** The text the Telescope grows (lib/textSize.ts). */
+const reading = StyleSheet.create({
+  body: { fontFamily: fonts.body, fontSize: 16, lineHeight: 26, marginBottom: 12 },
+  verdict: { fontFamily: fonts.bodyItalic, fontSize: 16, lineHeight: 25 },
+});
 
 const styles = StyleSheet.create({
   closed: {
@@ -128,12 +136,10 @@ const styles = StyleSheet.create({
   kind: { fontFamily: fonts.displayItalic, fontSize: 14, marginTop: -2, marginBottom: 8 },
   plate: { alignSelf: 'center', marginBottom: 12 },
   heading: { fontFamily: fonts.display, fontSize: 21, lineHeight: 27, marginBottom: 10 },
-  body: { fontFamily: fonts.body, fontSize: 16, lineHeight: 26, marginBottom: 12 },
   rule: { height: StyleSheet.hairlineWidth, marginVertical: 12 },
   meter: { flexDirection: 'row', gap: 6, marginTop: 2 },
   segment: { flex: 1, height: 6, borderRadius: 3 },
   confidence: { fontFamily: fonts.displayItalic, fontSize: 15, marginTop: 6 },
-  verdict: { fontFamily: fonts.bodyItalic, fontSize: 16, lineHeight: 25 },
   back: { alignSelf: 'flex-end', marginTop: 12 },
   backText: { fontFamily: fonts.label, fontSize: 14 },
 });
