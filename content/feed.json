@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T05:50:47.037Z",
+  "updated": "2026-12-04T05:49:23.628Z",
   "issues": [
+    {
+      "id": 30,
+      "date": "2026-12-04",
+      "topic": "Mathematics",
+      "title": "The Gap That Split Apart",
+      "concept": "Simpson’s paradox",
+      "teaser": "Berkeley seemed to turn women away in 1973. Department by department, the bias all but vanished, and the reason is a quirk of averages.",
+      "readingMinutes": 3
+    },
     {
       "id": 29,
       "date": "2026-12-03",

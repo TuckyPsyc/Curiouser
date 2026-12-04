@@ -1,0 +1,39 @@
+{
+  "issue": 30,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-04T05:49:00Z",
+  "summary": "Two small corrections and one link replaced. The Berkeley figures, the six-department table, the kidney-stone numbers and every quotation checked out; Simpson's card example was misdescribed, and the lettered departments come from a textbook, not the Science paper.",
+  "claims": { "checked": 69, "confirmed": 67, "corrected": 2, "removed": 0 },
+  "links": { "checked": 7, "working": 6, "replaced": 1, "removed": 0 },
+  "lookingGlass": { "rating": "Settled", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 3",
+      "before": "In the one the authors called A,",
+      "after": "In the one known as department A,",
+      "why": "The Science paper analyses 85 unlabelled departments; the six-department table lettered A to F is the one in Freedman, Pisani and Purves's Statistics, drawn from Bickel's data. The figures themselves are right.",
+      "source": "https://www2.math.upenn.edu/~kazdan/210/notes-misc/gradadmit2.html"
+    },
+    {
+      "where": "rabbit hole, level 2, paragraph 1",
+      "before": "red cards were more likely to be plain than court cards.",
+      "after": "red cards were more likely than black ones to be plain.",
+      "why": "Simpson's Table 2 compares colours: among dirty cards and among clean ones, red cards were more often plain than black cards were ('a positive association between redness and plainness').",
+      "source": "https://math.bme.hu/~marib/bsmeur/simpson.pdf"
+    },
+    {
+      "where": "sources, item 2",
+      "before": "https://www2.math.upenn.edu/~kazdan/210/notes-misc/gradadmit.html",
+      "after": "https://www2.math.upenn.edu/~kazdan/210/notes-misc/gradadmit2.html",
+      "why": "The original link could not be opened or confirmed. The replacement, on the same site, is the Freedman, Pisani and Purves excerpt the source title describes, with the same six-department table.",
+      "source": "https://www2.math.upenn.edu/~kazdan/210/notes-misc/gradadmit2.html"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "The 'about half the men applied to the two easiest' and 'more than nine in ten' women figures are my own arithmetic from the six-department table (51% and 93%); both are correct.",
+    "The Stanford Encyclopedia sentence quoted in the Looking-Glass is the entry's own wording (Weinberger), not a quotation of someone else."
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": 30,
+  "date": "2026-12-04",
+  "topic": "Mathematics",
+  "title": "The Gap That Split Apart",
+  "concept": "Simpson’s paradox",
+  "teaser": "Berkeley seemed to turn women away in 1973. Department by department, the bias all but vanished, and the reason is a quirk of averages.",
+  "readingMinutes": 3,
+  "story": [
+    "In the autumn of 1973 the graduate division of the University of California, Berkeley, received applications from 8,442 men and 4,321 women. It admitted about 44 per cent of the men and 35 per cent of the women. Across more than twelve thousand applicants, a gap of nine points looked like plain evidence that someone was turning women away. The statistician Peter Bickel later recalled that an associate dean feared the university might be sued.",
+    "Bickel, working with Eugene Hammel and J. W. O’Connell, looked again. Each department chose its own students, so they examined the departments one by one. Their paper, published in Science in February 1975, found few departments that departed significantly from the admission rate you would expect for women, and about as many seemed to favour women as favoured men. When they pooled the data department by department, a small but statistically significant bias appeared in favour of women.",
+    "The six largest departments show how. In the one known as department A, 62 per cent of 825 men were admitted, and 82 per cent of 108 women. In four of the six, women did better than men. Yet the women had mostly applied to the hard ones. In department F, only 6 per cent of men and 7 per cent of women got in. Of the 1,835 women who applied to these six departments, more than nine in ten chose the four most selective. About half the men applied to the two easiest. Add the six together and the men’s admission rate is 45 per cent, the women’s 30.",
+    "This is Simpson’s paradox. In plain words, a pattern that holds in every group can weaken, vanish or even reverse when the groups are combined. Karl Pearson and Udny Yule had pointed it out around 1900, but it took its name from a short paper by Edward Simpson in 1951. The trick is that an overall rate is a weighted average of the group rates, and the weights can differ. Women’s applications were weighted heavily towards departments where almost everyone was refused.",
+    "Bickel and his colleagues did not conclude that all was fair. They argued that the aggregate gap came from earlier in women’s lives: education and socialisation steered them towards fields that were more crowded, less well funded and had poorer job prospects. The admissions committees were not the problem. The pipeline might be.",
+    "Whenever two overall rates are compared, whether hospitals, schools or treatments, it is worth asking what is in the mix before deciding what the gap means."
+  ],
+  "takeaway": "Simpson’s paradox: a trend that holds within every group can vanish or reverse when the groups are added together, because the overall figure is an average weighted by how the groups are made up. Berkeley’s 1973 admissions looked biased against women overall, but not department by department.",
+  "recall": {
+    "question": "In 1938 a fisherman’s catch off South Africa included a fish thought to have died out some 66 million years earlier. What is a group that vanishes from the fossil record and then reappears called?",
+    "answer": "A Lazarus taxon, like the coelacanth brought into East London on the trawler Nerine in December 1938.",
+    "fromIssue": 25
+  },
+  "rabbitHole": {
+    "title": "Dirty cards, a lawsuit that never was, and kidney stones",
+    "intro": "The Berkeley case is the most famous example of Simpson’s paradox, and it has gathered a legend of its own. Here is what really happened, where the idea came from, and why it matters in medicine.",
+    "levels": [
+      {
+        "heading": "The lawsuit that never was",
+        "body": [
+          "The popular version, repeated in textbooks, says that Berkeley was sued for sex discrimination and that statistics cleared it. The statistician Alex Reinhart went looking for the court case in 2016 and could not find one. In an interview with the Wall Street Journal, Bickel described the university as worried that it might be sued, not as a defendant. Reinhart concluded that there never was a lawsuit.",
+          "The real story is more interesting than the legend. The worry came from inside the university, and the answer came from a careful look at the data rather than a courtroom. In the Wall Street Journal’s account, more women had applied to departments that admitted a small share of applicants, such as English, than to departments that admitted a large share, such as mechanical engineering. The Science paper went further, asking why the women’s applications fell that way, and finding the answer before they ever reached Berkeley."
+        ]
+      },
+      {
+        "heading": "A baby and a pack of cards",
+        "body": [
+          "Edward Simpson’s paper, ‘The Interpretation of Interaction in Contingency Tables’, ran to four pages in the Journal of the Royal Statistical Society, Series B, in 1951. His first example was a pack of cards that a baby had been playing with, so that some cards were dirty. Within the dirty cards, and within the clean ones, red cards were more likely than black ones to be plain. Put the pack back together and there was no link between colour and court cards at all. Simpson called the combined table ‘the sensible answer’.",
+          "Then he relabelled the same numbers: male and female, treated and untreated, alive and dead. Now the treatment helped men and helped women, yet the combined table showed no benefit. Here the split tables gave the sensible reading. A treatment, he wrote, ‘can hardly be rejected as valueless to the race when it is beneficial when applied to males and to females.’ Identical numbers, opposite conclusions. What decided it was what the categories meant."
+        ]
+      },
+      {
+        "heading": "The kidney stones",
+        "body": [
+          "In 1986 C. R. Charig and colleagues published a comparison of treatments for kidney stones in the British Medical Journal. It has since become a classic example of the paradox. Across 350 patients each, open surgery succeeded in 273 cases, 78 per cent, and the less invasive percutaneous nephrolithotomy in 289, about 83 per cent. The keyhole method looked better.",
+          "Split by stone size and it reverses. For small stones, open surgery worked in 93 per cent of cases against 87 per cent. For large stones, 73 per cent against 69 per cent. Doctors had tended to give the keyhole method to easier, smaller stones: 270 of the 357 small-stone patients had it, while 263 of the 343 large-stone patients had open surgery. A 2023 review by Stefanos Bonovas and Daniele Piovani gives a modern parallel. Early in the Covid-19 pandemic, crude figures showed a higher case fatality rate in Italy than in China, yet in every age group the rate was higher in China. The difference lay in the age mix of the cases."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Sex Bias in Graduate Admissions: Data from Berkeley",
+        "author": "P. J. Bickel, E. A. Hammel and J. W. O’Connell (1975)",
+        "note": "Science 187(4175): 398–404. The original analysis."
+      },
+      {
+        "title": "The Interpretation of Interaction in Contingency Tables",
+        "author": "E. H. Simpson (1951)",
+        "note": "Journal of the Royal Statistical Society, Series B, 13(2): 238–241. Short, and readable."
+      },
+      {
+        "title": "The Book of Why: The New Science of Cause and Effect",
+        "author": "Judea Pearl and Dana Mackenzie (2018)",
+        "note": "Argues that the paradox can only be resolved with a causal story."
+      },
+      {
+        "title": "Simpson’s Paradox in Clinical Research: A Cautionary Tale",
+        "author": "Stefanos Bonovas and Daniele Piovani (2023)",
+        "note": "Journal of Clinical Medicine. Worked medical examples.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9960320/"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "none",
+    "heading": "The arithmetic is settled. The reading is not automatic",
+    "body": [
+      "There is no serious case against Simpson’s paradox. It is not an empirical finding that could fail to replicate but a consequence of how averages work. An overall rate is a weighted average of the group rates, so if the groups are mixed in different proportions, the totals can point the other way. Statisticians have shown that if the grouping is unrelated to the treatment, the reversal cannot happen.",
+      "The warning is against stretching it into a rule that the split-up figures are always the truth. They are not. Whether to combine or divide depends on what causes what. If a drug works by changing some chemical in the blood, splitting patients by that chemical hides the very effect you want to measure. As the Stanford Encyclopedia of Philosophy puts it, ‘Only causal knowledge enables us to decide how we shall deal with the association reversal.’"
+    ],
+    "confidence": "Settled",
+    "verdict": "Where that leaves you: when an overall comparison and a group-by-group one disagree, neither wins by default; ask how the groups came to be mixed, and choose the table that matches the question you are really asking."
+  },
+  "quiz": [
+    {
+      "question": "What did Bickel and his colleagues find when they looked at Berkeley’s 1973 admissions department by department?",
+      "options": [
+        "Few departments showed significant bias, and pooled carefully the data slightly favoured women",
+        "Every department admitted a smaller share of women than of men",
+        "The admissions figures had been added up wrongly",
+        "Women had applied mainly to the easiest departments"
+      ],
+      "answer": 0,
+      "explain": "Department by department, about as many seemed to favour women as men. Women had mostly applied to the hardest departments, such as F, which admitted 6 per cent of men and 7 per cent of women."
+    },
+    {
+      "question": "Which of these is an example of Simpson’s paradox?",
+      "options": [
+        "A treatment works better for men and for women, but looks worse when everyone is counted together",
+        "A treatment works well in a small trial but fails in a larger one",
+        "A survey gives a different answer when the question is reworded",
+        "A school’s results rise every year because the tests get easier"
+      ],
+      "answer": 0,
+      "explain": "Simpson’s paradox is a pattern that holds in every group but vanishes or reverses when the groups are combined, because the overall rate is a weighted average."
+    }
+  ],
+  "sources": [
+    {
+      "title": "P. J. Bickel, E. A. Hammel and J. W. O’Connell, ‘Sex Bias in Graduate Admissions: Data from Berkeley’, Science 187(4175): 398–404, 7 February 1975 (record and abstract)",
+      "url": "https://scilit.com/publications/020e9d9ce080cfa5e1e878d84bf6811a"
+    },
+    {
+      "title": "‘Sex Bias in Graduate Admissions?’, excerpt from Freedman, Pisani and Purves, Statistics, with the six-department table",
+      "url": "https://www2.math.upenn.edu/~kazdan/210/notes-misc/gradadmit2.html"
+    },
+    {
+      "title": "Alex Reinhart, ‘Simpson’s Paradox and Statistical Urban Legends: Gender Bias at Berkeley’, 2016",
+      "url": "https://www.refsmmat.com/posts/2016-05-08-simpsons-paradox-berkeley.html"
+    },
+    {
+      "title": "E. H. Simpson, ‘The Interpretation of Interaction in Contingency Tables’, Journal of the Royal Statistical Society, Series B, 13(2): 238–241, 1951 (PDF)",
+      "url": "https://math.bme.hu/~marib/bsmeur/simpson.pdf"
+    },
+    {
+      "title": "Naftali Weinberger, ‘Simpson’s Paradox’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/paradox-simpson/"
+    },
+    {
+      "title": "Stefanos Bonovas and Daniele Piovani, ‘Simpson’s Paradox in Clinical Research: A Cautionary Tale’, Journal of Clinical Medicine, 2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9960320/"
+    }
+  ]
+}
