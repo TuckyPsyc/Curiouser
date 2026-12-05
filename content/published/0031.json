@@ -1,0 +1,128 @@
+{
+  "id": 31,
+  "date": "2026-12-05",
+  "topic": "Gentleman's Pursuits",
+  "title": "The Black Crust That Drank the Whisky",
+  "concept": "The angels’ share",
+  "teaser": "Ontario homeowners blamed the distillery for the black crust on their houses. The answer led back to Cognac, and to spirit lost from the cask.",
+  "readingMinutes": 3,
+  "story": [
+    "In 2002 James Scott, a fungus researcher at the University of Toronto, took a sample of black crust from the bark of a spruce near Pike Creek, in Lakeshore, Ontario, just east of Windsor. People in Lakeshore found the same sooty growth caking their houses, and they blamed the local distillery. Scott later summed up what it does: ‘It wrecks patio furniture, house siding, almost any outdoor surface.’",
+    "The trail led back more than a century, to Cognac in France. In the 1870s a pharmacist there, Antonin Baudoin, reported a black, soot-like growth on buildings near the warehouses where spirits were left to mature. In 1872, at his instigation, Michel Charles Durieu de Maisonneuve and Casimir Roumeguère examined the growth on walls and roof tiles. In February 1881 Richon and Petit recognised that a single fungus was responsible, and named it Torula compniacensis. Then, in the words of a later paper by Scott and his colleagues, it ‘remained nearly forgotten by science for 80 years’.",
+    "What links Cognac and Ontario is the angels’ share. Spirits mature for years in wooden casks, and the wood is not watertight. Some of the alcohol and water escapes through it and drifts off as vapour. On average, the loss is around 2 per cent of the volume each year. Maturation warehouses are not air-conditioned in summer, so it can be much higher: in Kentucky, an 18-year-old barrel may hold only around a third of what was first put in. Distillers call this loss the angels’ share.",
+    "The angels, it turned out, have company. Scott and his colleagues found that the black fungus can use the ethanol escaping from maturation warehouses as a source of carbon. The vapour also prompts its spores to germinate and sets off changes that help it withstand heat. In 2007 they moved it into a new genus, Baudoinia, in recognition of the Cognac pharmacist’s early work, and it is now nicknamed the whiskey fungus. A later study drew on samples from distillery warehouses in eight countries, and one from a commercial bakery.",
+    "It seems to be a nuisance rather than a danger. When Indiana’s health department reviewed the fungus in 2019, it found no reports of health risks from short- or long-term exposure.",
+    "The angels’ share is usually told as a romantic loss to the sky. The black crust is a reminder that nothing simply vanishes: what leaves a cask goes somewhere, and something may be waiting to feed on it."
+  ],
+  "takeaway": "The angels’ share: the spirit that escapes through the wood of a cask as it matures, around 2 per cent of the volume a year on average. Near maturation warehouses, a black fungus, Baudoinia, feeds on the escaping alcohol.",
+  "recall": {
+    "question": "In 1963 a young American academic moved to New Zealand and later showed that scores on IQ tests had been rising for decades. What is that rise called?",
+    "answer": "The Flynn effect: average IQ test scores rose by around three points a decade through the twentieth century, as James Flynn showed.",
+    "fromIssue": 24
+  },
+  "rabbitHole": {
+    "title": "A pharmacist’s footnote, a fungus that drinks, and a modelled warehouse",
+    "intro": "The whiskey fungus has been noticed, named, forgotten and rediscovered. Here is who really saw it first, how it lives on vapour, and how regulators now try to measure what the angels take.",
+    "levels": [
+      {
+        "heading": "Who saw it first",
+        "body": [
+          "The genus is named after Antonin Baudoin, so it is easy to assume he discovered and named the fungus. The record is more crowded. Baudoin published reports in the 1870s on the black growth on buildings near Cognac’s maturation warehouses, and in 1872 two other investigators, Durieu de Maisonneuve and Roumeguère, examined it at his instigation. The formal name came from Richon and Petit, in the journal Brébissonia in February 1881, and their description was reprinted by Roumeguère later the same year.",
+          "Scott and his colleagues note that even modern writers have tangled this up: one 2013 account credited Baudoin with the reprint. After 1881 the fungus was studied only briefly, by Scandinavian and French investigators in the 1960s. Interest returned in the early 2000s, when concerns about its possible effects on health prompted a fresh look. That re-examination led to the 2007 paper that moved it into the new genus Baudoinia, honouring Baudoin’s early contribution."
+        ]
+      },
+      {
+        "heading": "How a fungus drinks",
+        "body": [
+          "Baudoinia grows on all kinds of outdoor surfaces: concrete, PVC plastic, galvanised roofing, masonry, stone and tree bark. It is also found on used whisky barrels. What lets it survive there is ethanol. Work by Ewaze and colleagues in 2007 and 2008 reported several effects of the vapour: it helps the fungus’s nutrition, promotes the start of germination and induces changes that protect it from stress, including heat. Scott’s team is candid that ‘the underlying mechanisms responsible for these effects are unknown.’",
+          "The team later published a DNA study of the fungus, sequencing several genes from samples gathered around the world. Their collection included a fallen branch at a commercial bakery in Olean, New York, a concrete wall in Loretto, Kentucky, and a bung cloth from a whisky barrel in Beith, Scotland. The paper’s title sums up its finding: a pattern of speciation on a continental scale."
+        ]
+      },
+      {
+        "heading": "Counting the vapour",
+        "body": [
+          "If the fungus follows the vapour, the vapour can be measured. In 2019 the Indiana State Department of Health published a fact sheet on the fungus, which it says is found throughout North America, Europe and Asia. It found no reports of health risks from exposure, but recommended N95 masks, goggles and gloves for anyone removing it.",
+          "The fact sheet also looked at the alcohol in the air. It cited a threshold of 2,200 micrograms of ethanol per cubic metre, at or above which long-term exposure has been linked to effects other than cancer. For a proposed maturation warehouse at Suman, Indiana, the modelled peak concentration was almost 1,300 micrograms per cubic metre. The angels’ share, in other words, has become something planners estimate before a single cask is filled."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Baudoinia, a new genus to accommodate Torula compniacensis",
+        "author": "J. A. Scott, W. A. Untereiner, J. O. Ewaze, B. Wong and D. Doyle (2007)",
+        "note": "Mycologia 99(4): 592–601. The paper that renamed the fungus."
+      },
+      {
+        "title": "Multilocus DNA sequencing of the whiskey fungus reveals a continental-scale speciation pattern",
+        "author": "J. A. Scott and colleagues (2016)",
+        "note": "Persoonia 37: 13–20. Includes a careful history of the fungus.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5315285/"
+      },
+      {
+        "title": "Proof: The Science of Booze",
+        "author": "Adam Rogers (2014)",
+        "note": "A science writer’s tour of drink, by the journalist who followed Scott’s fungus hunt."
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "none",
+    "heading": "A real loss, but not a fixed rate",
+    "body": [
+      "There is no serious case against the angels’ share. Casks are made of wood, wood lets vapour through, and every maturing spirit loses some volume. The black crust around their warehouses is visible evidence of where some of it goes.",
+      "The warning is against treating ‘about 2 per cent a year’ as a law. It is a cool-climate average. Producers in India report losses of around 8 to 12 per cent a year. Climate also changes what leaves: in dry conditions more water than alcohol escapes, so the spirit gets stronger, while in humid Goa one distiller reports a drop from 63 per cent alcohol to 58 per cent after five years. These figures come mostly from producers, and one researcher quoted on the subject says that ‘there’s not a lot of research been done of late’."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: the angels’ share is real everywhere a spirit sits in wood, but how much it takes, and whether it takes more water or more alcohol, depends on the warehouse and the weather, so treat any single figure as a rough guide."
+  },
+  "quiz": [
+    {
+      "question": "Where was the black growth first reported, in the 1870s?",
+      "options": [
+        "On buildings near spirit warehouses in Cognac, France",
+        "On houses near a bakery in Windsor, Ontario",
+        "On barrels in a bourbon warehouse in Kentucky",
+        "On roof tiles near a brewery in Edinburgh"
+      ],
+      "answer": 0,
+      "explain": "Antonin Baudoin, a pharmacist in Cognac, reported the soot-like growth near maturation warehouses there, and the fungus was later named after him."
+    },
+    {
+      "question": "What is the angels’ share?",
+      "options": [
+        "Spirit lost by evaporation through the cask as it matures",
+        "The first spirit from the still, which is thrown away",
+        "Whisky set aside each year for the distillery’s workers",
+        "The duty paid on spirits before they leave the warehouse"
+      ],
+      "answer": 0,
+      "explain": "Wooden casks let alcohol and water escape as vapour, around 2 per cent of the volume a year on average, and the black fungus feeds on the escaping ethanol."
+    }
+  ],
+  "sources": [
+    {
+      "title": "J. A. Scott and colleagues, ‘Multilocus DNA sequencing of the whiskey fungus reveals a continental-scale speciation pattern’, Persoonia 37 (PMC full text)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5315285/"
+    },
+    {
+      "title": "Joe Boggs, ‘Black Fungal Growth and Distilleries’, Buckeye Yard & Garden onLine, Ohio State University, 2016",
+      "url": "https://bygl.osu.edu/node/599"
+    },
+    {
+      "title": "Indiana State Department of Health, ‘Whiskey Fungus’ fact sheet, March 2019 (PDF)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Air/Documents/Whiskey%20Fungus%20Fact%20Sheet.pdf"
+    },
+    {
+      "title": "‘Baudoinia’, Wikipedia (history, habitats and James Scott quotation)",
+      "url": "https://en.wikipedia.org/wiki/Baudoinia"
+    },
+    {
+      "title": "Ed Yong, ‘Adam Rogers Shadows a Fungus Detective’, The Open Notebook, 2011",
+      "url": "https://www.theopennotebook.com/2011/10/19/adam-rogers-whiskey-fungus"
+    },
+    {
+      "title": "Beth Squires, ‘Why Does Indian Whisky Mature So Fast? The Science of Tropical Aging’, The Whiskey Wash",
+      "url": "https://thewhiskeywash.com/whiskey-articles/why-does-indian-whisky-mature-so-fast-the-science-of-tropical-aging/"
+    }
+  ]
+}

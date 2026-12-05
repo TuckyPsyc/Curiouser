@@ -1,0 +1,19 @@
+{
+  "issue": 31,
+  "verdict": "pass",
+  "by": "fact-checker",
+  "at": "2026-12-05T05:49:00Z",
+  "summary": "Everything checked out. Scott's 2002 Pike Creek sample, the Cognac history (1872 examination, Richon and Petit in February 1881), every quotation, the 2 per cent and one-third figures, the Indiana 2019 fact-sheet numbers and the Indian and Goa figures all match their sources.",
+  "claims": { "checked": 58, "confirmed": 58, "corrected": 0, "removed": 0 },
+  "links": { "checked": 7, "working": 7, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [],
+  "problems": [],
+  "notes": [
+    "The 'around 8 to 12 per cent' for India combines several figures in the Whiskey Wash article: Paul John gives 8 to 10 per cent, Indri about 10 per cent, and the article itself says 10 to 12 per cent. The range is fair, though the 12 is the article's figure rather than a named producer's.",
+    "Scott's patio-furniture quotation comes from a 2023 New York Times interview, as reported by Wikipedia and The Week; 'later' in the story is right.",
+    "PubMed Central dates the Persoonia paper's online release to September 2015; the printed volume 37 is 2016, which is the year the story gives.",
+    "Only the March 2019 Indiana fact sheet has the ethanol threshold and the Suman modelling; the 2023 revision drops them. The story's link is to the 2019 version."
+  ]
+}
