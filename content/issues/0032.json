@@ -9,7 +9,7 @@
   "story": [
     "Between December 1901 and January 1902, French excavators working at Susa, in what is now south-western Iran, under the direction of Jacques de Morgan, found three large pieces of black basalt on the city's acropolis. Fitted together, they made a stele more than two metres tall. At the top, in low relief, a king stands before Shamash, the god of justice. Below him run about four thousand lines of cuneiform.",
     "The king was Hammurabi of Babylon, who reigned from around 1792 to 1750 BC. The stone was not Elamite at all. An Elamite king had carried it off to Susa as plunder in the twelfth century BC, and seven columns of its laws had been polished away in antiquity. Father Jean-Vincent Scheil published the text in 1902, and translations into German, English and Italian followed within a year.",
-    "Two of its laws became the most quoted lines of ancient law. In L. W. King's 1910 translation, law 196 reads: 'If a man put out the eye of another man, his eye shall be put out.' Law 200 does the same for teeth. The principle has a Latin name, lex talionis, the law of retaliation: the punishment should match the injury, no more and no less. The same formula, 'eye for eye, tooth for tooth', appears in the Book of Exodus.",
+    "Two of its laws became the most quoted lines of ancient law. In L. W. King's translation, law 196 reads: 'If a man put out the eye of another man, his eye shall be put out.' Law 200 does the same for teeth. The principle has a Latin name, lex talionis, the law of retaliation: the punishment should match the injury, no more and no less. The same formula, 'eye for eye, tooth for tooth', appears in the Book of Exodus.",
     "Read on, and the picture changes. The matching applied between equals. If the injured man was a muškēnum, usually taken to mean a commoner, the stone set a fine in silver instead. If he was a slave, the offender paid half the slave's value. Laws 229 and 230 go the other way: if a badly built house collapsed and killed the owner, the builder was put to death, and if it killed the owner's son, the builder's son was to die.",
     "Nor was Hammurabi's stone the start of the story. The Code of Ur-Nammu, from the Sumerian city of Ur, is some three centuries older. Translated by Samuel Noah Kramer in 1952, it set silver fines for injuries: half a mina for an eye, two shekels for a tooth. Law did not march in a straight line from blood vengeance to compensation.",
     "Lex talionis is usually remembered as a licence for revenge. It is better read as a measure: whatever the harm, the answer must be proportionate to it. That idea, stripped of its harsher letter, still sits at the heart of how courts think about sentencing."
@@ -41,7 +41,7 @@
       {
         "heading": "Did Exodus borrow it?",
         "body": [
-          "The Covenant Code in Exodus shares much with Hammurabi's laws: the 'if a man does this' form, laws on goring oxen, and talion itself. How close is the link? David P. Wright of Brandeis University argues that the Covenant Code is directly dependent on Hammurabi's laws, and that its authors revised them to fit Israelite law and ethics, adjusting the social ranks in particular around social rank. Exodus also runs its talion list further: eye, tooth, hand, foot, burning, wound and stripe.",
+          "The Covenant Code in Exodus shares much with Hammurabi's laws: the 'if a man does this' form, laws on goring oxen, and talion itself. How close is the link? David P. Wright of Brandeis University argues that the Covenant Code is directly dependent on Hammurabi's laws, and that its authors revised them to fit Israelite law and ethics, in particular around social rank. Exodus also runs its talion list further: eye, tooth, hand, foot, burning, wound and stripe.",
           "Others disagree. The older scholar David Thomas saw no ground for assuming direct borrowing, and many specialists explain the likenesses as a shared legal tradition across the ancient Near East. The argument began early: in 1902, the year the stele was published, Friedrich Delitzsch's lecture comparing Babylon and the Bible met resistance."
         ]
       }
@@ -58,8 +58,8 @@
         "note": "The full case for direct borrowing."
       },
       {
-        "title": "The Code of Hammurabi (L. W. King translation, 1910)",
-        "author": "L. W. King (1910)",
+        "title": "The Code of Hammurabi (L. W. King translation)",
+        "author": "L. W. King",
         "note": "An older public-domain translation, online at the Avalon Project.",
         "url": "https://avalon.law.yale.edu/ancient/hamcode.asp"
       }

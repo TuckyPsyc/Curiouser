@@ -1,0 +1,40 @@
+{
+  "issue": 32,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-06T05:51:00Z",
+  "summary": "Three small changes: I couldn't confirm that L. W. King's translation dates from 1910, so the year is cut in the story and in further reading, and a garbled phrase about David Wright's argument is put right. Everything else checked out: the Susa discovery, the laws, Ur-Nammu's fines, the replicas, Exodus 21 and the court debate.",
+  "claims": { "checked": 56, "confirmed": 53, "corrected": 1, "removed": 2 },
+  "links": { "checked": 6, "working": 6, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 3",
+      "before": "In L. W. King's 1910 translation, law 196 reads",
+      "after": "In L. W. King's translation, law 196 reads",
+      "why": "The Avalon Project and sacred-texts copies give no date for King's translation, and one ebook listing dates the book to 1915. The year can't be confirmed, so it is cut; the quoted wording of law 196 is confirmed.",
+      "source": "https://avalon.law.yale.edu/ancient/hamcode.asp"
+    },
+    {
+      "where": "rabbit hole, further reading 3",
+      "before": "The Code of Hammurabi (L. W. King translation, 1910) / L. W. King (1910)",
+      "after": "The Code of Hammurabi (L. W. King translation) / L. W. King",
+      "why": "Same unconfirmed 1910 date, cut from the title and author lines.",
+      "source": "https://archive.sacred-texts.com/ane/ham/ham00.htm"
+    },
+    {
+      "where": "rabbit hole, level 3, paragraph 1",
+      "before": "revised them to fit Israelite law and ethics, adjusting the social ranks in particular around social rank.",
+      "after": "revised them to fit Israelite law and ethics, in particular around social rank.",
+      "why": "The phrase repeated itself and didn't make sense. Wright's article says the Covenant Code revised Hammurabi's laws 'to fit with Israelite legal and ethical conceptions' and altered its social gradations (footnote 15).",
+      "source": "https://www.thetorah.com/article/how-exodus-revises-the-laws-of-hammurabi"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Martha Roth's 'only one case out of thousands' quotation and Kraus's comparison with omen collections are confirmed through Wikipedia's 'Code of Hammurabi' article, which attributes both; I couldn't open Roth's own text to see the sentence there.",
+    "King's translation renders the fines in laws 198 and 201 as gold minas; modern translations, and the story, give silver. The story is right.",
+    "The French Ministry of Culture page supports the stele's height, Shamash, the 12th-century Elamite theft and Hammurabi's dates, but not the 1901-02 discovery months; those come from Wikipedia, citing Scheil."
+  ]
+}

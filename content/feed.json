@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-05T05:48:39.454Z",
+  "updated": "2026-12-06T05:51:27.506Z",
   "issues": [
+    {
+      "id": 32,
+      "date": "2026-12-06",
+      "topic": "Society",
+      "title": "The Stone That Said an Eye",
+      "concept": "Lex talionis",
+      "teaser": "A black stone dug up at Susa made ‘an eye for an eye’ famous. Read closely, it was a rule about limits, and about rank.",
+      "readingMinutes": 3
+    },
     {
       "id": 31,
       "date": "2026-12-05",

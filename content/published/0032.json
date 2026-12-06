@@ -1,0 +1,124 @@
+{
+  "id": 32,
+  "date": "2026-12-06",
+  "topic": "Society",
+  "title": "The Stone That Said an Eye",
+  "concept": "Lex talionis",
+  "teaser": "A black stone dug up at Susa made ‘an eye for an eye’ famous. Read closely, it was a rule about limits, and about rank.",
+  "readingMinutes": 3,
+  "story": [
+    "Between December 1901 and January 1902, French excavators working at Susa, in what is now south-western Iran, under the direction of Jacques de Morgan, found three large pieces of black basalt on the city’s acropolis. Fitted together, they made a stele more than two metres tall. At the top, in low relief, a king stands before Shamash, the god of justice. Below him run about four thousand lines of cuneiform.",
+    "The king was Hammurabi of Babylon, who reigned from around 1792 to 1750 BC. The stone was not Elamite at all. An Elamite king had carried it off to Susa as plunder in the twelfth century BC, and seven columns of its laws had been polished away in antiquity. Father Jean-Vincent Scheil published the text in 1902, and translations into German, English and Italian followed within a year.",
+    "Two of its laws became the most quoted lines of ancient law. In L. W. King’s translation, law 196 reads: ‘If a man put out the eye of another man, his eye shall be put out.’ Law 200 does the same for teeth. The principle has a Latin name, lex talionis, the law of retaliation: the punishment should match the injury, no more and no less. The same formula, ‘eye for eye, tooth for tooth’, appears in the Book of Exodus.",
+    "Read on, and the picture changes. The matching applied between equals. If the injured man was a muškēnum, usually taken to mean a commoner, the stone set a fine in silver instead. If he was a slave, the offender paid half the slave’s value. Laws 229 and 230 go the other way: if a badly built house collapsed and killed the owner, the builder was put to death, and if it killed the owner’s son, the builder’s son was to die.",
+    "Nor was Hammurabi’s stone the start of the story. The Code of Ur-Nammu, from the Sumerian city of Ur, is some three centuries older. Translated by Samuel Noah Kramer in 1952, it set silver fines for injuries: half a mina for an eye, two shekels for a tooth. Law did not march in a straight line from blood vengeance to compensation.",
+    "Lex talionis is usually remembered as a licence for revenge. It is better read as a measure: whatever the harm, the answer must be proportionate to it. That idea, stripped of its harsher letter, still sits at the heart of how courts think about sentencing."
+  ],
+  "takeaway": "Lex talionis, ‘an eye for an eye’, is the principle that a punishment should match the injury, no more and no less. In Hammurabi’s laws it applied between equals, while injuries to commoners and slaves were settled with payments.",
+  "recall": {
+    "question": "In 1324 a ruler of Mali spent so much gold in Cairo that a gold coin bought fewer silver ones. What idea explains why?",
+    "answer": "The quantity theory of money: the more money there is compared with the goods it can buy, the less each piece is worth.",
+    "fromIssue": 27
+  },
+  "rabbitHole": {
+    "title": "A stele, its readers, and the law that borrowed from it",
+    "intro": "Hammurabi’s stone has been read as a law code, a royal boast and a model for scripture. Here is what it actually says about rank, what the stone itself tells us, and how it may have shaped Exodus.",
+    "levels": [
+      {
+        "heading": "Three kinds of person",
+        "body": [
+          "The popular version is simple: Babylon punished like with like. The text is more careful. Three main kinds of person appear throughout it: the awīlum, the muškēnum and the slave. Scholars think the first two were social classes, with awīlum meaning something like ‘gentleman’ and muškēnum something like ‘commoner’. Talion, eye for eye and tooth for tooth, is set out in laws 196 and 200 for injuries between awīlum. Laws 198, 199 and 201 replace it with payments when the victim ranks lower.",
+          "It would be easy to read this as harshness reserved for the poor, but the pattern is not that neat. As one summary of the scholarship puts it, a muškēnum’s life may have been cheaper, but so were some of his fines. And rank did not stop at three tiers: other laws show that one awīlum could outrank another."
+        ]
+      },
+      {
+        "heading": "What the stone says about itself",
+        "body": [
+          "The stele is a public object as much as a legal one. Its prologue says Hammurabi was called to rule ‘so that the strong should not harm the weak’. Its epilogue invites anyone with a grievance to stand before the image of the king of righteousness and read the inscription.",
+          "The stone has also been edited by its enemies. Seven columns of laws, each of more than eighty lines, were polished and erased in antiquity; Scheil thought the Elamite king who took it had ordered this. Other copies of the laws fill in some of the gap. It is now in the Louvre, in Paris, and replicas stand at the United Nations headquarters in New York and in Berlin’s Pergamon Museum. Its first editor, Scheil, published it in 1902 in the reports of the French delegation to Persia, only months after the fragments came out of the ground."
+        ]
+      },
+      {
+        "heading": "Did Exodus borrow it?",
+        "body": [
+          "The Covenant Code in Exodus shares much with Hammurabi’s laws: the ‘if a man does this’ form, laws on goring oxen, and talion itself. How close is the link? David P. Wright of Brandeis University argues that the Covenant Code is directly dependent on Hammurabi’s laws, and that its authors revised them to fit Israelite law and ethics, in particular around social rank. Exodus also runs its talion list further: eye, tooth, hand, foot, burning, wound and stripe.",
+          "Others disagree. The older scholar David Thomas saw no ground for assuming direct borrowing, and many specialists explain the likenesses as a shared legal tradition across the ancient Near East. The argument began early: in 1902, the year the stele was published, Friedrich Delitzsch’s lecture comparing Babylon and the Bible met resistance."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Law Collections from Mesopotamia and Asia Minor",
+        "author": "Martha T. Roth (1995, 2nd edn 1997)",
+        "note": "Standard modern translations of Ur-Nammu, Hammurabi and other collections."
+      },
+      {
+        "title": "Inventing God’s Law: How the Covenant Code of the Bible Used and Revised the Laws of Hammurabi",
+        "author": "David P. Wright (2009)",
+        "note": "The full case for direct borrowing."
+      },
+      {
+        "title": "The Code of Hammurabi (L. W. King translation)",
+        "author": "L. W. King",
+        "note": "An older public-domain translation, online at the Avalon Project.",
+        "url": "https://avalon.law.yale.edu/ancient/hamcode.asp"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "A law code no judge quoted",
+    "body": [
+      "There is a serious objection, though it is about Babylon rather than the idea. We call the stone a code, but it may not have been law that courts applied. Thousands of Mesopotamian legal documents survive, and none of them explicitly cites it. Martha Roth, a leading translator, wrote: ‘I know of only one case out of thousands extant that might be said to revolve around a point of law’. Fritz Rudolf Kraus argued it was jurisprudence, a work of scholarship akin to the Babylonian collections of omens, and Reuven Yaron called the word ‘Code’ a ‘persistent misnomer’.",
+      "So the stone shows that lex talionis was a principle Babylonian kings wished to be seen upholding. Whether Babylonian judges ever put out an eye for an eye is much less clear."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: trust the stone as evidence of what Hammurabi’s laws said and what justice was meant to look like, but be wary of anyone who describes everyday Babylonian punishment from it alone."
+  },
+  "quiz": [
+    {
+      "question": "What happened under Hammurabi’s laws if a man put out the eye of a commoner rather than of his equal?",
+      "options": [
+        "He paid a fine in silver",
+        "His own eye was put out",
+        "He was put to death",
+        "He became the commoner’s slave"
+      ],
+      "answer": 0,
+      "explain": "Eye for eye applied between equals. For a muškēnum, usually taken to mean a commoner, the stone set a silver fine instead, and for a slave, half the slave’s value."
+    },
+    {
+      "question": "What does lex talionis mean?",
+      "options": [
+        "A punishment should match the injury, no more and no less",
+        "Every crime should be punished by a fine",
+        "A king is above the laws he makes",
+        "A son can be punished in place of his father"
+      ],
+      "answer": 0,
+      "explain": "Lex talionis, the law of retaliation, is the principle behind Hammurabi’s laws 196 and 200: an eye for an eye and a tooth for a tooth."
+    }
+  ],
+  "sources": [
+    {
+      "title": "‘Code of Hammurabi’, Wikipedia (discovery, classes, scholarly debate over its use in courts, Exodus comparisons)",
+      "url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+    },
+    {
+      "title": "The Code of Hammurabi, translated by L. W. King (1910), The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp"
+    },
+    {
+      "title": "‘Law Code of Hammurabi’, Jacques de Morgan collection, French Ministry of Culture (archeologie.culture.gouv.fr)",
+      "url": "https://archeologie.culture.gouv.fr/jacques-morgan/en/media/view/6477"
+    },
+    {
+      "title": "Joshua J. Mark, ‘Code of Ur-Nammu’, World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Code_of_Ur-Nammu/"
+    },
+    {
+      "title": "David P. Wright, ‘How Exodus Revises the Laws of Hammurabi’, TheTorah.com, 2019",
+      "url": "https://www.thetorah.com/article/how-exodus-revises-the-laws-of-hammurabi"
+    }
+  ]
+}
