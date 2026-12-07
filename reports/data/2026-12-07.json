@@ -1,0 +1,387 @@
+{
+  "made": "2026-12-07T06:23:39.890Z",
+  "from": "2026-11-30",
+  "to": "2026-12-06",
+  "stories": {
+    "written": 6,
+    "daysExpected": 7,
+    "daysWithNoStory": [
+      "2026-12-01"
+    ],
+    "released": 6,
+    "held": 0,
+    "stillDrafts": 0,
+    "releasedUnchecked": 0,
+    "list": [
+      {
+        "id": 27,
+        "date": "2026-11-30",
+        "title": "The King Who Cheapened Gold",
+        "topic": "Economics",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 4,
+        "problems": 0,
+        "claimsChecked": 56,
+        "linksChecked": 11
+      },
+      {
+        "id": 28,
+        "date": "2026-12-02",
+        "title": "Sixty-Eight Repetitions or Thirty-Eight",
+        "topic": "Self-Improvement",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 4,
+        "problems": 0,
+        "claimsChecked": 70,
+        "linksChecked": 9
+      },
+      {
+        "id": 29,
+        "date": "2026-12-03",
+        "title": "The Prince Who Split the Octave",
+        "topic": "Art & Music",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 4,
+        "problems": 0,
+        "claimsChecked": 58,
+        "linksChecked": 11
+      },
+      {
+        "id": 30,
+        "date": "2026-12-04",
+        "title": "The Gap That Split Apart",
+        "topic": "Mathematics",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 69,
+        "linksChecked": 7
+      },
+      {
+        "id": 31,
+        "date": "2026-12-05",
+        "title": "The Black Crust That Drank the Whisky",
+        "topic": "Gentleman's Pursuits",
+        "status": "released",
+        "verdict": "pass",
+        "by": "fact-checker",
+        "changes": 0,
+        "problems": 0,
+        "claimsChecked": 58,
+        "linksChecked": 7
+      },
+      {
+        "id": 32,
+        "date": "2026-12-06",
+        "title": "The Stone That Said an Eye",
+        "topic": "Society",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 56,
+        "linksChecked": 6
+      }
+    ]
+  },
+  "checks": {
+    "done": 6,
+    "pass": 1,
+    "fixed": 5,
+    "held": 0,
+    "corrections": 18,
+    "claimsChecked": 367,
+    "linksChecked": 51,
+    "openProblems": [],
+    "neverChecked": [],
+    "list": [
+      {
+        "id": 27,
+        "date": "2026-11-30",
+        "title": "The King Who Cheapened Gold",
+        "topic": "Economics",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 4,
+        "problems": 0,
+        "claimsChecked": 56,
+        "linksChecked": 11
+      },
+      {
+        "id": 28,
+        "date": "2026-12-02",
+        "title": "Sixty-Eight Repetitions or Thirty-Eight",
+        "topic": "Self-Improvement",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 4,
+        "problems": 0,
+        "claimsChecked": 70,
+        "linksChecked": 9
+      },
+      {
+        "id": 29,
+        "date": "2026-12-03",
+        "title": "The Prince Who Split the Octave",
+        "topic": "Art & Music",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 4,
+        "problems": 0,
+        "claimsChecked": 58,
+        "linksChecked": 11
+      },
+      {
+        "id": 30,
+        "date": "2026-12-04",
+        "title": "The Gap That Split Apart",
+        "topic": "Mathematics",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 69,
+        "linksChecked": 7
+      },
+      {
+        "id": 31,
+        "date": "2026-12-05",
+        "title": "The Black Crust That Drank the Whisky",
+        "topic": "Gentleman's Pursuits",
+        "status": "released",
+        "verdict": "pass",
+        "by": "fact-checker",
+        "changes": 0,
+        "problems": 0,
+        "claimsChecked": 58,
+        "linksChecked": 7
+      },
+      {
+        "id": 32,
+        "date": "2026-12-06",
+        "title": "The Stone That Said an Eye",
+        "topic": "Society",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 56,
+        "linksChecked": 6
+      }
+    ]
+  },
+  "videos": {
+    "checkedStoriesThisWeek": 6,
+    "ofThoseWithAScript": 0,
+    "scriptsInAll": 6
+  },
+  "downloads": {
+    "total": 12,
+    "sinceLastReport": 0,
+    "lastReport": "2026-11-30",
+    "perRelease": [
+      {
+        "tag": "v1.0.6",
+        "published": "2026-11-09",
+        "downloads": 3,
+        "sinceLastReport": 0
+      },
+      {
+        "tag": "v1.0.5",
+        "published": "2026-11-08",
+        "downloads": 1,
+        "sinceLastReport": 0
+      },
+      {
+        "tag": "v1.0.4",
+        "published": "2026-11-08",
+        "downloads": 5,
+        "sinceLastReport": 0
+      },
+      {
+        "tag": "v1.0.3",
+        "published": "2026-11-08",
+        "downloads": 3,
+        "sinceLastReport": 0
+      }
+    ]
+  },
+  "automation": {
+    "runs": 91,
+    "failed": [
+      {
+        "workflow": "Checks",
+        "when": "2026-12-06T05:51:32Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/47615069171"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-06T04:55:58Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/47610586673"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-05T05:48:44Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/47485711770"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-05T04:57:27Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/47481312839"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-04T05:49:28Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/47276690741"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-04T04:56:34Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/47270197801"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-03T21:23:42Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/47206148019"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-03T21:17:11Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/47204986173"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-03T05:50:52Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/47045568616"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-03T04:58:33Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/47039162391"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-02T05:49:08Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/46819893922"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-02T04:57:31Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/46813579365"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-11-30T05:50:37Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/46362286650"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-11-30T04:56:31Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/46356370488"
+      }
+    ],
+    "byWorkflow": {
+      "Editor's desk": {
+        "runs": 73,
+        "failed": 0
+      },
+      "Checks": {
+        "runs": 15,
+        "failed": 14
+      },
+      "Publish app update": {
+        "runs": 2,
+        "failed": 0
+      },
+      "Probe YouTube": {
+        "runs": 1,
+        "failed": 0
+      }
+    },
+    "truncated": false
+  },
+  "pulls": {
+    "opened": [
+      {
+        "number": 44,
+        "title": "Fix Checks: the save tests tripped over the real spare's verdict"
+      },
+      {
+        "number": 42,
+        "title": "The Telescope: \"or pinch the page\""
+      },
+      {
+        "number": 41,
+        "title": "The Telescope: larger story text, with buttons and a pinch"
+      }
+    ],
+    "merged": [
+      {
+        "number": 42,
+        "title": "The Telescope: \"or pinch the page\""
+      },
+      {
+        "number": 41,
+        "title": "The Telescope: larger story text, with buttons and a pinch"
+      }
+    ],
+    "closedUnmerged": [],
+    "openNow": [
+      {
+        "number": 44,
+        "title": "Fix Checks: the save tests tripped over the real spare's verdict",
+        "openedDaysAgo": 2
+      },
+      {
+        "number": 22,
+        "title": "A 7:00 reminder that's true on every morning",
+        "openedDaysAgo": 22
+      }
+    ]
+  },
+  "tickets": {
+    "unchecked": 0,
+    "held": 0,
+    "noStory": 1,
+    "releasedByCarl": 0,
+    "list": [
+      {
+        "number": 39,
+        "kind": "missing",
+        "title": "No story for Tuesday 1 December",
+        "state": "closed",
+        "closedAs": "not_planned"
+      }
+    ]
+  },
+  "traffic": {
+    "views14Days": 6,
+    "visitors14Days": 2,
+    "clones14Days": 1283,
+    "cloners14Days": 378
+  },
+  "support": {
+    "waiting": 0,
+    "checked": "2026-12-07T06:16:02Z"
+  },
+  "allTime": {
+    "stories": 33,
+    "released": 33,
+    "checkedByFactChecker": 33
+  },
+  "unavailable": []
+}
