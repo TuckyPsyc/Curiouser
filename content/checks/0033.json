@@ -1,0 +1,47 @@
+{
+  "issue": 33,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-07T05:45:00Z",
+  "summary": "Four small corrections: the slum's name is Mathare, the airtime dealers supplied the pilot's agents (no source says they all became the first agents), Mary Mwangi's payment is now described as Hughes and Lonie tell it, and the critics' displacement point no longer says 'mostly' or 'crowded markets'. The core story, the Science figures and the critique all checked out.",
+  "claims": { "checked": 58, "confirmed": 54, "corrected": 4, "removed": 0 },
+  "links": { "checked": 7, "working": 7, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 1",
+      "before": "in Mathari, a slum",
+      "after": "in Mathare, a slum",
+      "why": "Hughes and Lonie spell it 'Mathari', but the Nairobi settlement's standard name is Mathare.",
+      "source": "https://unhabitat.org/sites/default/files/2021/08/the_case_of_mathare_final.pdf"
+    },
+    {
+      "where": "story, paragraph 4",
+      "before": "airtime dealer outlets across the country, and they became the first agents.",
+      "after": "airtime dealer outlets across the country, and the pilot's agents were chosen from among them.",
+      "why": "Hughes and Lonie say the pilot's eight agents were picked from existing airtime dealer stores; no source found says the dealer network as a whole became the first agents.",
+      "source": "https://files.ifi.uzh.ch/hilty/t/Literature_by_RQs/RQ%20304/2007_Hughes_Lonie_M-PESA-%20Mobile%20Money%20for%20the%20Unbanked%20Turning%20Cellphones%20into%2024-Hour%20Tellers%20in%20Kenya.pdf"
+    },
+    {
+      "where": "rabbit hole, level 3, paragraph 2",
+      "before": "Mary Mwangi, in Meru, paid Ksh7,000 to her local airtime dealer to send to a supplier in Nyeri, and the transfer cost her Ksh60, less than a dollar.",
+      "after": "Mary Mwangi, in Meru, deposited Ksh7,000 at her local airtime dealer and used it to pay a supplier in Nyeri, nearly 100 miles away, by text message. The payment cost her Ksh60, less than a dollar.",
+      "why": "In the paper she deposits Ksh7,000 into her own M-PESA account at the dealer, then pays the supplier by SMS (half the cost at first); the dealer does not send the money for her.",
+      "source": "https://files.ifi.uzh.ch/hilty/t/Literature_by_RQs/RQ%20304/2007_Hughes_Lonie_M-PESA-%20Mobile%20Money%20for%20the%20Unbanked%20Turning%20Cellphones%20into%2024-Hour%20Tellers%20in%20Kenya.pdf"
+    },
+    {
+      "where": "Looking-Glass, paragraph 1",
+      "before": "New small businesses, they said, mostly compete with existing ones in already crowded markets, displacing other people's incomes,",
+      "after": "New small businesses, they said, inevitably compete with existing ones, displacing other people's incomes,",
+      "why": "The critics say new entrants 'inevitably' compete with incumbent enterprises and displace their incomes; they do not say 'mostly' or 'crowded markets'.",
+      "source": "https://developingeconomics.org/2019/06/14/the-curious-case-of-m-pesas-miraculous-poverty-reduction-powers/"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Hughes and Lonie say Hughes started the project in 2003; the Computer History Museum article says 2004. The story follows Hughes's own account.",
+    "'Strip out all the fat' is the Computer History Museum's wording, not a direct quote from Hughes; the story introduces it as the museum's account, which is fair.",
+    "The 40,000-agent figure comes from the museum's January 2013 article, which gives no exact date for it."
+  ]
+}

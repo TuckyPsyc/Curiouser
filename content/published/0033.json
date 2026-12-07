@@ -1,0 +1,127 @@
+{
+  "id": 33,
+  "date": "2026-12-07",
+  "topic": "Technology",
+  "title": "The Pilot Nobody Used as Planned",
+  "concept": "Mobile money",
+  "teaser": "In 2005 a Kenyan trial let borrowers repay small loans by phone. The users had other ideas, and M-Pesa was the result.",
+  "readingMinutes": 3,
+  "story": [
+    "On 11 October 2005, a small trial began in Kenya. Nearly 500 clients of Faulu Kenya, a microfinance institution whose borrowers typically ran small businesses, were given a free phone and a few dollars in a new kind of account. They could pay cash in and take it out at eight shops in Nairobi’s city centre, in Mathare, a slum about 20 minutes’ drive away, and in the market town of Thika, about an hour up country. The system had been built for one job: to let a customer receive and repay a small loan using a handset.",
+    "It was the work of Nick Hughes, a Vodafone executive who had started the project in 2003. He had won funding from the Financial Deepening Challenge Fund, set up by the UK’s Department for International Development in 2000 to share costs with private companies. Vodafone’s proposal was awarded nearly £1 million, which Vodafone matched. Susie Lonie, an m-commerce specialist, arrived in Nairobi in February 2005 to manage the service through design and into commercial operation.",
+    "Then the users did things nobody had designed for. Hughes and Lonie listed them. People repaid other people’s loans in return for services. Businesses paid one another. Some larger businesses used the system as an overnight safe, because the banks closed before the agent shops did. People deposited cash at one end of a journey and withdrew it a few hours later at the other. One woman sent money to her husband, who had been robbed, to pay his bus fare home.",
+    "What they had found was mobile money: money held as a balance on a phone account rather than in a bank, sent by text message and turned back into cash at a local shop. The shops were the key. Safaricom, the Kenyan network operator in which Vodafone held a large stake, already had several hundred airtime dealer outlets across the country, and the pilot’s agents were chosen from among them. In March 2007 Safaricom launched the service as M-Pesa. ‘Pesa’ is the Swahili word for cash; the ‘M’ is for mobile. Within the first month, more than 20,000 customers had registered, well ahead of the business plan.",
+    "By 2016 M-Pesa had more than 25 million users and more than 120,000 agents. That year a study in Science estimated that it had lifted about 2 per cent of Kenyan households out of extreme poverty, a claim that has since been challenged. The service that took off was not the one in the plan. It is a useful reminder that the people who use a technology often decide what it is for."
+  ],
+  "takeaway": "Mobile money lets people keep and send money as a balance on a phone, cashing in and out at local shops rather than banks. Kenya’s M-Pesa began as a loan-repayment trial and took off when users treated it as a wallet.",
+  "recall": {
+    "question": "Hermann Ebbinghaus found that 38 readings spread over three days did as much as 68 crammed into one. What is that finding called?",
+    "answer": "The spacing effect: practice spread over several sessions sticks better than the same practice crammed into one.",
+    "fromIssue": 28
+  },
+  "rabbitHole": {
+    "title": "From loan book to wallet, and what it did to Kenya",
+    "intro": "M-Pesa is often told as a simple success story. Here is how the original plan was abandoned, what economists say it did for households, and why corner shops mattered as much as the phones.",
+    "levels": [
+      {
+        "heading": "The plan that was thrown away",
+        "body": [
+          "The popular version says M-Pesa was designed to let city workers send money home. The trial was in fact built around microfinance. Faulu’s borrowers met in groups and repaid weekly, and the designers saw that as the real market need. Hughes and Lonie wrote that the pilot, slated to take several months, took almost two years.",
+          "According to the Computer History Museum’s account, the relationship with the microlender went sour, while users began to pay personal debts to one another and to treat the system as a mobile wallet despite the fees. Hughes asked Sagentia, the British firm that built the software, to ‘strip out all the fat’. What was left was a simpler service that ran over text messages, and Safaricom launched it under the slogan ‘Send Money Home’. The loan features had been the reason for the project; the leftover transfer feature became the product."
+        ]
+      },
+      {
+        "heading": "What the economists measured",
+        "body": [
+          "In 2016 Tavneet Suri of MIT and William Jack of Georgetown published ‘The long-run poverty and gender impacts of mobile money’ in Science. They followed about 1,600 households across Kenya over several years and used the growth in the number of M-Pesa agents within a kilometre of each home as their measure of access.",
+          "They estimated that M-Pesa raised daily consumption enough to lift 194,000 households, about 2 per cent of the country’s households, above the World Bank’s extreme-poverty line of $1.25 a day. The effects were larger for households headed by women, whose savings rose by around 22 per cent where agents became more common. They also estimated that about 185,000 women moved out of farming and into business or retail. MIT’s own report was careful on one point: exactly why M-Pesa had these effects ‘remains unclear’. The authors suggested safer saving and greater financial independence for women."
+        ]
+      },
+      {
+        "heading": "The shopkeepers who became tellers",
+        "body": [
+          "A phone account is useless if you cannot turn it back into cash, so the design hung on agents. Safaricom’s airtime dealers were independent companies, typically with 5 to 20 shops each. Rather than install card terminals, the team gave each agent a basic phone, costing about $40, with a different M-Pesa menu from customers’. It needed no maintenance.",
+          "Hughes and Lonie described a typical use. Mary Mwangi, in Meru, deposited Ksh7,000 at her local airtime dealer and used it to pay a supplier in Nyeri, nearly 100 miles away, by text message. The payment cost her Ksh60, less than a dollar. Before launch, Safaricom spent nearly two million dollars replacing every customer’s SIM card. By 2013, the Computer History Museum reported, the agent network had reached 40,000."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "M-PESA: Mobile Money for the ‘Unbanked’: Turning Cellphones into 24-Hour Tellers in Kenya",
+        "author": "Nick Hughes and Susie Lonie, Innovations (2007)",
+        "note": "The builders’ own account of the pilot and what users did with it."
+      },
+      {
+        "title": "The long-run poverty and gender impacts of mobile money",
+        "author": "Tavneet Suri and William Jack, Science (2016)",
+        "note": "The influential study of M-Pesa’s effect on Kenyan households.",
+        "url": "https://doi.org/10.1126/science.aah5309"
+      },
+      {
+        "title": "Is fin-tech the new panacea for poverty alleviation and local development? Contesting Suri and Jack’s M-Pesa findings published in Science",
+        "author": "Milford Bateman, Maren Duvendack and Nicholas Loubere, Review of African Political Economy (2019)",
+        "note": "The main published challenge to the Science study."
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "Did it really end poverty for 194,000 homes?",
+    "body": [
+      "Nobody disputes that M-Pesa works or that Kenyans use it. The serious objection is to the claim that it cut poverty. In 2019 Milford Bateman, Maren Duvendack and Nicholas Loubere called Suri and Jack’s analysis and claims ‘extremely problematic’. They argued that there was no control group, and that agents may simply be drawn to places with more potential for wealth, so agent density could reflect prosperity rather than cause it. New small businesses, they said, inevitably compete with existing ones, displacing other people’s incomes, and the study ignored rising debt from digital loans offered through mobile money.",
+      "The debate is about how big the benefit is, not whether mobile money is real."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: treat mobile money as a proven way to store and move money cheaply, but be cautious about any single figure for how many people it has lifted out of poverty."
+  },
+  "quiz": [
+    {
+      "question": "What was the 2005 Kenyan pilot that led to M-Pesa originally built to do?",
+      "options": [
+        "Let microfinance borrowers receive and repay small loans by phone",
+        "Let city workers send money home to their families",
+        "Let farmers check crop prices by text message",
+        "Let shops accept bank cards without a terminal"
+      ],
+      "answer": 0,
+      "explain": "It was designed for Faulu Kenya’s borrowers to receive and repay loans by handset. Users then used it to pay each other, store cash overnight and send money to relatives."
+    },
+    {
+      "question": "Which of these is an example of mobile money?",
+      "options": [
+        "Paying cash to a local shop that credits it to your phone account, then texting it to a supplier",
+        "Buying phone credit with a bank card",
+        "Using a phone to read your bank’s website",
+        "Paying a bill by cheque and photographing the receipt"
+      ],
+      "answer": 0,
+      "explain": "Mobile money holds value on a phone account, not in a bank, and agents such as Safaricom’s airtime dealers turn cash into balance and back again."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nick Hughes and Susie Lonie, ‘M-PESA: Mobile Money for the Unbanked: Turning Cellphones into 24-Hour Tellers in Kenya’, Innovations, winter and spring 2007",
+      "url": "https://files.ifi.uzh.ch/hilty/t/Literature_by_RQs/RQ%20304/2007_Hughes_Lonie_M-PESA-%20Mobile%20Money%20for%20the%20Unbanked%20Turning%20Cellphones%20into%2024-Hour%20Tellers%20in%20Kenya.pdf"
+    },
+    {
+      "title": "Marc Weber, ‘The Other Internet, Part II: Cambridge to Kenya’, Computer History Museum, 2013",
+      "url": "https://computerhistory.org/blog/the-other-internet-part-ii-cambridge-to-kenya/"
+    },
+    {
+      "title": "Rob Matheson, ‘Study: Mobile-money services lift Kenyans out of poverty’, MIT News, 8 December 2016",
+      "url": "https://news.mit.edu/2016/mobile-money-kenyans-out-poverty-1208"
+    },
+    {
+      "title": "Tavneet Suri and William Jack, ‘The long-run poverty and gender impacts of mobile money’, Science 354 (6317), 2016",
+      "url": "https://doi.org/10.1126/science.aah5309"
+    },
+    {
+      "title": "Bateman, Duvendack and Loubere, ‘Is fin-tech the new panacea for poverty alleviation and local development?’, Review of African Political Economy 46 (161), 2019 (abstract, IDEAS/RePEc)",
+      "url": "https://ideas.repec.org/a/taf/revape/v46y2019i161p480-495.html"
+    },
+    {
+      "title": "Bateman, Duvendack and Loubere, ‘The Curious Case of M-Pesa’s Miraculous Poverty Reduction Powers’, Developing Economics, 14 June 2019",
+      "url": "https://developingeconomics.org/2019/06/14/the-curious-case-of-m-pesas-miraculous-poverty-reduction-powers/"
+    }
+  ]
+}
