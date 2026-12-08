@@ -1,0 +1,134 @@
+{
+  "id": 34,
+  "date": "2026-12-08",
+  "topic": "Language",
+  "title": "The Letters Shaped Like Mouths",
+  "concept": "Featural writing system",
+  "teaser": "In 1440s Korea, a king’s new alphabet drew its letters from the tongue, teeth and throat. His own scholars called it a novelty.",
+  "readingMinutes": 3,
+  "story": [
+    "In 1444, on the twentieth day of the second month, a senior scholar of King Sejong’s Hall of Worthies in Seoul put his objections in writing. Ch’oe Malli and his colleagues objected to a new set of letters the king had made for writing Korean. Educated Koreans wrote in Chinese characters, as they had for centuries, and the memorial warned that by making a script of their own, “we are willingly being reduced to the status of barbarians”. It ended bluntly: “This Korean script is nothing more than a novelty.”",
+    "The court annals had recorded the novelty in 1443: “This month, His Highness has personally created the twenty-eight letters.” Sejong’s own preface gave the reason: in one English translation, “among the ignorant people, there have been many who, having something they want to put into words, have in the end been unable to express their feelings.” Sejong was not moved by the memorial. In the Columbia translation he asks, “If I do not correct the book of rhymes now, who is going to do it?” According to the scholar Ross King, he dismissed Ch’oe and reinstated him a day later.",
+    "In 1446 the letters were published, with a commentary, the Hunminjeongeum Haerye, written by Chŏng Inji and other scholars of the Hall. It explains where the shapes came from. The basic consonants were drawings of the organs that make them: ㄱ shows the root of the tongue blocking the palate, ㄴ the tongue touching the palate, ㅁ the mouth, ㅅ an incisor and ㅇ the throat. The vowels were built from a dot, a flat line and an upright line, which the commentary linked to the sun, the earth and humankind.",
+    "This is what linguists call a featural writing system. Most alphabets are arbitrary: nothing about the letter B says that the lips close. In Hangul, as the British linguist Geoffrey Sampson put it, the letters have an internal structure “correlated with the phonetic-feature composition” of the sounds. Sampson compared it to Pitman’s shorthand, and found it unlike any other script used as a society’s ordinary writing.",
+    "The script did not win at once. The elite called it eonmun, the vernacular script, and the name took on a sense of “vulgar writing”. The royal family and court women were early adopters. In 1504, after criticisms of him were written in Hangul, King Yeonsangun persecuted its use. Only on 21 November 1894 did the government make it the preferred script for official documents. Today’s 24 letters descend from Sejong’s 28. It is a reminder that writing is a technology, and that someone can still sit down and design a better one."
+  ],
+  "takeaway": "A featural writing system is one whose letter shapes encode how sounds are made. In Korean Hangul, created under King Sejong in 1443, the basic consonants are drawings of the tongue, mouth, teeth and throat.",
+  "recall": {
+    "question": "Zhu Zaiyu worked out in 1584 how to divide the octave into twelve exactly equal steps, so every key sounds alike. What is that tuning called?",
+    "answer": "Equal temperament: each of the twelve steps is the twelfth root of two.",
+    "fromIssue": 29
+  },
+  "rabbitHole": {
+    "title": "Who made Hangul, and how it nearly vanished",
+    "intro": "The king, his scholars and a book that went missing for centuries: here is what lies behind the shapes.",
+    "levels": [
+      {
+        "heading": "One king, or a committee?",
+        "body": [
+          "The popular version credits Sejong alone, and the 1443 entry in the annals says he “personally created” the letters. Scholars are less sure. The commentary was compiled by a group from the Hall of Worthies led by Chŏng Inji, with Ch’oe Hang, Pak P’aengnyŏn, Sin Sukchu, Sŏng Sammun, Kang Hŭian, Yi Kae and Yi Sŏllo. Korean scholarship sets out three views: that the king worked in cooperation with his scholars, that he commanded them to make it, or that he invented it himself.",
+          "According to a 2009 study by Lee, most scholars favour cooperation. Ahn Pyong-hi has argued against Sejong being the sole creator, while Ki-Moon Lee has defended the view that it was the king’s own invention. Even the objection is less simple than it looks. Ross King has pointed out that there is nothing in Ch’oe Malli’s memorial explicitly opposing the script itself, and many South Korean scholars read it as an attack on Sejong’s wider reform of how Chinese characters were pronounced in Korea."
+        ]
+      },
+      {
+        "heading": "What makes a script featural",
+        "body": [
+          "Writing systems are usually sorted by what a symbol stands for. In a logographic script such as Chinese, a character stands for a word or part of a word. In a syllabary such as Japanese kana, a symbol stands for a syllable. In an alphabet, a letter stands for a single sound.",
+          "Geoffrey Sampson, in his book Writing Systems, argued that Hangul needed a category of its own. Its letters stand for single sounds, like an alphabet, but their shapes also carry information about the features of those sounds: where in the mouth they are made, and how. He called this a featural system. The comparison he drew was with Pitman’s shorthand, a Victorian system for stenographers, rather than with any script used as the ordinary writing of a whole society. Hangul also groups its letters into square syllable blocks, so a word looks a little like a row of Chinese characters while being spelled sound by sound."
+        ]
+      },
+      {
+        "heading": "The book that came back in 1940",
+        "body": [
+          "The commentary that explains the shapes, the Hunminjeongeum Haerye, was printed around October 1446, though the exact date is not known. Its postface, by Chŏng Inji, is dated to the first ten days of the ninth month of the Korean calendar, and South Korea now celebrates Hangul Day on 9 October.",
+          "A copy was rediscovered in 1940, held by the family of Yi Han’gŏl in Andong, and was bought by the art collector Jeon Hyeong-pil. It is now in the Kansong Art Museum, and is known as the Kansong copy. Its survival is notable: according to one account, Hangul texts were sought out and destroyed during the reign of Yeonsangun, the king who turned on the script in 1504. South Korea designated it a National Treasure on 20 December 1962, and in 1997 it was added to UNESCO’s Memory of the World Register."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Writing Systems",
+        "author": "Geoffrey Sampson (2nd edition, 2015)",
+        "note": "The book that named Hangul a featural system, with a chapter on how it works."
+      },
+      {
+        "title": "The Korean Language Reform of 1446",
+        "author": "Gari K. Ledyard (PhD dissertation, University of California, Berkeley, 1966; revised 1998)",
+        "note": "The classic study of how the script was made, including the ‘Phags-pa hypothesis."
+      },
+      {
+        "title": "Sourcebook of Korean Civilization, volume 1",
+        "author": "Peter H. Lee, ed. (Columbia University Press, 1993)",
+        "note": "Includes Ch’oe Malli’s memorial and Sejong’s reply in English translation."
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "Were the shapes borrowed after all?",
+    "body": [
+      "The commentary itself says the letters “imitate the Old Seal”, an ancient style of Chinese script. In 1957 the Canadian linguist E. R. Hope, and in 1966 Gari Ledyard, argued that this may be a veiled reference to ‘Phags-pa, the script of the Mongol Yuan dynasty. Ledyard derived a few basic consonants, ㄱ, ㄷ, ㄹ, ㅅ, ㅂ and possibly ㅈ, from ‘Phags-pa letters. The writing-systems scholar Peter T. Daniels thinks the five letters Ledyard chose are almost certainly based on them.",
+      "Others are unconvinced. Insup and M. Martin Taylor judged the derivations contrived and unlikely, and Sampson is sceptical. Either way, the debate concerns where a few outlines came from, not whether the letters encode how sounds are made. Chong Che-mun wrote in 2015 that virtually no academics argue that Hangul is significantly derivative of ‘Phags-pa."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: treat Hangul’s featural design as well established, but hold the story of a king inventing every stroke from nothing more loosely."
+  },
+  "quiz": [
+    {
+      "question": "According to the 1446 commentary, what were Hangul’s basic consonant shapes drawn from?",
+      "options": [
+        "The organs that make the sounds, such as the tongue, mouth, teeth and throat",
+        "Simplified Chinese characters with similar sounds",
+        "The positions of the stars at the time of creation",
+        "The shapes of the Latin letters brought by traders"
+      ],
+      "answer": 0,
+      "explain": "The commentary explains that ㄱ shows the root of the tongue blocking the palate, ㅁ the mouth, ㅅ an incisor and ㅇ the throat."
+    },
+    {
+      "question": "What makes a writing system ‘featural’?",
+      "options": [
+        "Its letter shapes encode features of how the sounds are made",
+        "Each symbol stands for a whole word",
+        "Each symbol stands for a whole syllable",
+        "It was designed by a single named person"
+      ],
+      "answer": 0,
+      "explain": "In a featural script such as Hangul, letters for related sounds share a base shape, so the shape itself tells you something about the sound, unlike the arbitrary letter B."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ch’oe Malli, ‘Opposition to the Korean Alphabet’ (1444) and Sejong’s reply, trans. Yŏngho Ch’oe, from Peter H. Lee, ed., Sourcebook of Korean Civilization, vol. 1 (Columbia University Press, 1993), as reproduced for teaching by Asia for Educators",
+      "url": "https://edspace.american.edu/justinjacobs/wp-content/uploads/sites/986/2022/12/4-Choe-Mallis-Opposition-to-the-Korean-Alphabet.pdf"
+    },
+    {
+      "title": "‘Opposition to the Korean Alphabet, 1444’, in Middle and Early Modern Ages (Oregon State University open textbook), after Gari K. Ledyard, The Korean Language Reform of 1446 (1966)",
+      "url": "https://open.oregonstate.education/middleearlymodernages/chapter/opposition-to-korean-alphabet/"
+    },
+    {
+      "title": "Victor Mair, ‘Ch’oe Manli, anti-Hangul Confucian scholar’, Language Log, University of Pennsylvania, 26 May 2025",
+      "url": "https://languagelog.ldc.upenn.edu/nll/?p=69269"
+    },
+    {
+      "title": "Geoffrey Sampson, ‘A featural system: Korean Hangul’, chapter in Writing Systems, 2nd edition (Equinox)",
+      "url": "https://equinoxpub.com/home/view-chapter/?id=22715"
+    },
+    {
+      "title": "‘Hangul’, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hangul"
+    },
+    {
+      "title": "‘Origin of Hangul’, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_Hangul"
+    },
+    {
+      "title": "‘Hunminjeongeum Haerye’, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hunminjeongeum_Haerye"
+    },
+    {
+      "title": "‘’Phags-pa inspiration for Hangul hypothesis’, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/%CA%BCPhags-pa_inspiration_for_Hangul_hypothesis"
+    }
+  ]
+}

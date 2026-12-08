@@ -1,0 +1,42 @@
+{
+  "issue": 34,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-08T05:44:00Z",
+  "summary": "Three small corrections, all to quotations or what a scholar said: the annals line was missing a word, Daniels's 'five letters' are Ledyard's five rather than Hangul's five basic letters, and 'contrived and unlikely' is a summary of the Taylors' view rather than their words. The core story, the dates and the Ch'oe Malli memorial all checked out.",
+  "claims": { "checked": 62, "confirmed": 59, "corrected": 3, "removed": 0 },
+  "links": { "checked": 8, "working": 8, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 2",
+      "before": "\"This month, His Highness personally created the twenty-eight letters.\"",
+      "after": "\"This month, His Highness has personally created the twenty-eight letters.\"",
+      "why": "The published translation (Ledyard 1966, quoted in Ramsey 2006) reads 'His Highness has personally created'.",
+      "source": "https://korean.indiana.edu/E305/prefaceHMJU.html"
+    },
+    {
+      "where": "Looking-Glass, paragraph 1",
+      "before": "thinks the five basic letters are almost certainly based on them.",
+      "after": "thinks the five letters Ledyard chose are almost certainly based on them.",
+      "why": "Daniels said Ledyard's choice of five letters are almost certainly based on 'Phags-pa. 'The five basic letters' would mean ㄱ ㄴ ㅁ ㅅ ㅇ, which is a different set.",
+      "source": "https://en.wikipedia.org/wiki/%CA%BCPhags-pa_inspiration_for_Hangul_hypothesis"
+    },
+    {
+      "where": "Looking-Glass, paragraph 2",
+      "before": "Insup and M. Martin Taylor called the derivations \"contrived and unlikely\", and Sampson",
+      "after": "Insup and M. Martin Taylor judged the derivations contrived and unlikely, and Sampson",
+      "why": "'Contrived and unlikely' is Wikipedia's summary of the Taylors' view, not a quotation from them, so it should not be in quotation marks.",
+      "source": "https://en.wikipedia.org/wiki/%CA%BCPhags-pa_inspiration_for_Hangul_hypothesis"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "The story says the commentary describes ㄱ as the tongue root 'blocking the palate'. Wikipedia's Hangul and Origin of Hangul articles translate it that way, but the National Hangeul Museum renders it as the tongue 'covering the throat', closer to the classical wording. The two are different translations, not an error, so the story was left as it is.",
+    "The commentary links the dot to heaven (sky). The story says 'the sun', which follows Wikipedia's Origin of Hangul. The National Hangeul Museum says the sky stands for a positive force 'like sun', so it is fair.",
+    "The Sampson phrase 'correlated with the phonetic-feature composition' comes from Equinox's description of his Hangul chapter. I could not read the chapter itself to confirm the words are his.",
+    "Ross King's account that Sejong 'in essence' fired Ch'oe and reinstated him a day later comes from an email quoted on Language Log. Wikipedia's Origin of Hangul says instead that Ch'oe and others were imprisoned for a single day.",
+    "Some scholars, including John DeFrancis, dispute whether 'featural' is a useful category for Hangul. The Looking-Glass covers the 'Phags-pa debate instead, which is a real one, and 'Well supported' remains fair."
+  ]
+}

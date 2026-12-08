@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T05:44:58.211Z",
+  "updated": "2026-12-08T05:44:38.212Z",
   "issues": [
+    {
+      "id": 34,
+      "date": "2026-12-08",
+      "topic": "Language",
+      "title": "The Letters Shaped Like Mouths",
+      "concept": "Featural writing system",
+      "teaser": "In 1440s Korea, a king’s new alphabet drew its letters from the tongue, teeth and throat. His own scholars called it a novelty.",
+      "readingMinutes": 3
+    },
     {
       "id": 33,
       "date": "2026-12-07",
