@@ -1,0 +1,128 @@
+{
+  "id": 35,
+  "date": "2026-12-09",
+  "topic": "Health & Medicine",
+  "title": "The Scar on Onesimus’s Arm",
+  "concept": "Variolation",
+  "teaser": "In 1721 a Boston doctor gave smallpox on purpose to his own son, using a method an enslaved West African man had described.",
+  "readingMinutes": 3,
+  "story": [
+    "On 22 April 1721 the merchant ship Seahorse reached Boston from Barbados with smallpox among its crew. By 26 May the minister Cotton Mather was writing in his diary: “The grievous calamity of the small pox has now entered the town.” Boston had about 10,600 people.",
+    "Mather had a plan he had been waiting years to try. Members of his congregation had given him an enslaved West African man, Onesimus. As Mather later told the Royal Society in London, he “had undergone an Operation, which had given him something of the Small-Pox, and would forever preserve him from it.” He “showed me in his Arm the Scar.” Mather wrote that the practice was “often used among the Guramantese”, which historians read as possibly the Coromantee of the coast of today’s Ghana.",
+    "Mather urged inoculation on the town’s doctors, and one of them, Zabdiel Boylston, agreed to try it. On 26 June 1721 he inoculated his son Thomas, then a 36-year-old enslaved man in his household and that man’s two-year-old son. The method was simple: take matter from a smallpox sore and put it into a small cut in the skin. The patient usually got a milder illness, and was then immune for life.",
+    "This is variolation, from variola, the Latin name for smallpox. It was not a European idea. Before 1700 it was practised in China, where dried scabs were blown up the nose, and it had spread to India, Africa and the Ottoman Empire. It was dangerous, because it gave people real smallpox, but far less dangerous than catching it naturally.",
+    "Boston did not thank Boylston. The physician William Douglass was among his fiercest opponents, and the town authorities ordered him to stop in August. He carried on. Later in the epidemic someone threw a crude bomb into a room in Mather’s house where his nephew was staying. It failed to explode. The note attached ended “with a pox to you!”",
+    "The numbers settled the argument better than the pamphlets did. Between April 1721 and February 1722, Boston recorded 5,759 cases of natural smallpox and 844 deaths, about one in seven. Of the 247 people Boylston inoculated, six died, about one in 41. In 1726 he published his figures in London and presented them to the Royal Society, at a meeting chaired by Isaac Newton. It was among the earliest attempts to judge a medical treatment by counting. The knowledge behind it came from a man whose own story the records barely kept."
+  ],
+  "takeaway": "Variolation was the deliberate infection of a healthy person with smallpox, usually through a small cut, to cause a milder illness and lifelong immunity. Practised in Asia and Africa long before Europe, it reached Boston in 1721 through Onesimus.",
+  "recall": {
+    "question": "Hermann Ebbinghaus found that 38 readings spread over three days did as much as 68 crammed into one. What is that finding called?",
+    "answer": "The spacing effect: practice spread across several sessions sticks better than the same practice crammed into one.",
+    "fromIssue": 28
+  },
+  "rabbitHole": {
+    "title": "Before the cow: how inoculation travelled",
+    "intro": "Onesimus was one witness to a practice that had already crossed half the world. Here is where it came from, how it was counted, and how it ended.",
+    "levels": [
+      {
+        "heading": "A practice with many homelands",
+        "body": [
+          "The popular version credits Lady Mary Wortley Montagu with bringing inoculation to the West. She did help. In April 1717, as the wife of a British diplomat in Constantinople, she wrote that smallpox was there “entirely harmless by the invention of ingrafting”. In 1721, the same year as Boston’s epidemic, her young daughter was inoculated in London. The same year six condemned prisoners at Newgate were inoculated as a test; all six survived and were pardoned.",
+          "But the practice was older and wider than any one traveller. Chinese records give the oldest documented use, from the sixteenth century, with powdered scabs blown into the nostrils, and the historian Joseph Needham dated the first recorded variolation to between 1567 and 1572. In 1713 the physician Emmanuel Timoni reported from Constantinople that it had been used there for about forty years. In Sudan, a version known as “buying the smallpox” survived until the late nineteenth century."
+        ]
+      },
+      {
+        "heading": "The secretary who counted",
+        "body": [
+          "Boylston’s numbers mattered because someone in London was collecting them. James Jurin, secretary of the Royal Society, gathered reports of inoculations from correspondents and compared the results with deaths from natural smallpox. In a published letter he put the risk of dying from natural smallpox at “one in five or six, or two in eleven”, against “one in ninety one” for those inoculated in England.",
+          "A doctor named Nettleton sent figures from Halifax: of 3,405 natural cases, 636 died, while none of his 61 inoculated patients did. Jurin published yearly summaries from 1724 to 1727. As Edward Huth sets out in a 2006 history in the Journal of the Royal Society of Medicine, these tallies were an early attempt to judge a treatment by comparing outcomes in numbers rather than by the authority of the doctor."
+        ]
+      },
+      {
+        "heading": "Why vaccine has a cow in it",
+        "body": [
+          "Variolation was eventually replaced by something safer. In 1796 Edward Jenner gave cowpox, a mild disease of cattle, to an eight-year-old boy, James Phipps. In 1798 he published his finding that cowpox protected against smallpox and was safer than variolation. The word vaccination, from vacca, Latin for cow, was first used in 1800.",
+          "Only then did people need a separate name for the older method, and “variolation” came into use in the nineteenth century to avoid confusing the two. Its risks were real at every level of society: in 1783 Prince Octavius, a son of King George III, died after being variolated. Once vaccination offered the same protection without giving anyone smallpox, variolation began to decline."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Quantitative evidence for judgments on the efficacy of inoculation for the prevention of smallpox: England and New England in the 1700s",
+        "author": "Edward J. Huth (Journal of the Royal Society of Medicine, 2006)",
+        "note": "How Jurin, Nettleton and Boylston turned an argument into arithmetic.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1457746"
+      },
+      {
+        "title": "An Historical Account of the Small-Pox Inoculated in New England",
+        "author": "Zabdiel Boylston (London, 1726)",
+        "note": "Boylston’s own record of every patient he inoculated."
+      },
+      {
+        "title": "The Fever of 1721",
+        "author": "Stephen Coss (2016)",
+        "note": "A narrative history of the Boston epidemic and the fight over inoculation."
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "Safer for you, riskier for your neighbours",
+    "body": [
+      "Boylston’s opponents were not simply ignorant. Variolation gave people real smallpox, and a mild case could still infect others. One opponent put the objection sharply: “Can any man infect a family in town in the morning, and pray to God in the evening that the distemper may not spread?” The US National Library of Medicine notes that the mild disease a patient caught “could spread, causing an epidemic.”",
+      "That risk is part of why the practice ended. Once vaccination with cowpox was available, governments began to ban variolation, starting with Russia in 1805. So the case for variolation was strongest for the individual and weakest for the town, unless patients were kept apart while they were infectious. The numbers from Boston still stand: for the person inoculated, the risk of dying was far lower than from catching smallpox naturally."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: variolation really did save individual lives, but it is a fair example of a treatment whose benefits to the patient came with a cost to everyone nearby."
+  },
+  "quiz": [
+    {
+      "question": "How did Cotton Mather first learn about inoculation against smallpox?",
+      "options": [
+        "Onesimus, an enslaved West African man in his household, described it and showed him the scar",
+        "He read Edward Jenner’s book about cowpox",
+        "Zabdiel Boylston brought the method back from London",
+        "A sailor on the Seahorse showed him how it was done"
+      ],
+      "answer": 0,
+      "explain": "Onesimus told Mather he had undergone an operation that gave him something of the smallpox and would preserve him from it, and showed the scar on his arm."
+    },
+    {
+      "question": "What is variolation?",
+      "options": [
+        "Deliberately infecting a healthy person with smallpox to cause a milder illness and lifelong immunity",
+        "Giving people cowpox to protect them against smallpox",
+        "Keeping smallpox patients apart from everyone else until they recover",
+        "Treating smallpox sores with herbs once the disease appears"
+      ],
+      "answer": 0,
+      "explain": "Boylston put matter from a smallpox sore into a small cut. In Boston about one in 41 of his patients died, against about one in seven with natural smallpox."
+    }
+  ],
+  "sources": [
+    {
+      "title": "‘Three Bostonians and the Smallpox Epidemic of 1721’, Houghton Library, Harvard University, 4 June 2020",
+      "url": "https://sites.harvard.edu/houghton-library/2020/06/04/three-bostonians-and-the-smallpox-epidemic-of-1721"
+    },
+    {
+      "title": "Edward J. Huth, ‘Quantitative evidence for judgments on the efficacy of inoculation for the prevention of smallpox: England and New England in the 1700s’, Journal of the Royal Society of Medicine 99 (2006)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1457746"
+    },
+    {
+      "title": "‘Zabdiel Boylston’s evaluation of inoculation against smallpox’, James Lind Library",
+      "url": "https://www.jameslindlibrary.org/articles/zabdiel-boylstons-evaluation-of-inoculation-against-smallpox/"
+    },
+    {
+      "title": "‘Variolation’, Smallpox: A Great and Terrible Scourge, US National Library of Medicine",
+      "url": "https://www.nlm.nih.gov/exhibition/smallpox/sp_variolation.html"
+    },
+    {
+      "title": "‘1721 Boston smallpox outbreak’, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/1721_Boston_smallpox_outbreak"
+    },
+    {
+      "title": "‘Variolation’, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Variolation"
+    }
+  ]
+}

@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T05:44:38.212Z",
+  "updated": "2026-12-09T05:50:07.791Z",
   "issues": [
+    {
+      "id": 35,
+      "date": "2026-12-09",
+      "topic": "Health & Medicine",
+      "title": "The Scar on Onesimus’s Arm",
+      "concept": "Variolation",
+      "teaser": "In 1721 a Boston doctor gave smallpox on purpose to his own son, using a method an enslaved West African man had described.",
+      "readingMinutes": 3
+    },
     {
       "id": 34,
       "date": "2026-12-08",

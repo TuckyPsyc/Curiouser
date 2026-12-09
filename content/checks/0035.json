@@ -1,0 +1,42 @@
+{
+  "issue": 35,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-09T05:49:00Z",
+  "summary": "Three small corrections, all to quotations or what a source said: the bomb note ended 'with a pox to you', the line about infecting a family in the morning is worded differently in the oldest source and isn't securely tied to Douglass, and Jurin's letter was published in 1723 or 1724, not 1722. The core story, the Boston figures and the dates all checked out.",
+  "claims": { "checked": 62, "confirmed": 59, "corrected": 3, "removed": 0 },
+  "links": { "checked": 7, "working": 7, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 5",
+      "before": "The note attached ended \"with a pox on you!\"",
+      "after": "The note attached ended \"with a pox to you!\"",
+      "why": "Mather's own record of the note, as quoted by Harvard's Science in the News (citing Best, Neuhauser and Slavin 2004) and the Bill of Rights Institute, ends 'with a pox to you'. Wikipedia's 'on you' disagrees with the title of its own cited source.",
+      "source": "https://sites.harvard.edu/sitn/2014/12/31/the-fight-over-inoculation-during-the-1721-boston-smallpox-epidemic"
+    },
+    {
+      "where": "Looking-Glass, paragraph 1",
+      "before": "William Douglass put the objection sharply: \"Can any man infect a family in the morning, and pray to God in the evening that the distemper will not spread?\"",
+      "after": "One opponent put the objection sharply: \"Can any man infect a family in town in the morning, and pray to God in the evening that the distemper may not spread?\"",
+      "why": "The oldest source I found, Thacher's American Medical Biography (1828), gives the words 'in town' and 'may not spread' and attributes them to the pamphlets against inoculation, not to Douglass by name. One later secondary account names Douglass, another names nobody, so the attribution is not secure.",
+      "source": "https://www.celebrateboston.com/biography/zabdiel-boylston.htm"
+    },
+    {
+      "where": "rabbit hole, level 2, paragraph 1",
+      "before": "In a letter of 1722 he put the risk",
+      "after": "In a published letter he put the risk",
+      "why": "Jurin's letter to Caleb Cotesworth appeared in Philosophical Transactions vol. 32 (1722-1723); the James Lind Library dates it 1723 or 1724 and Huth's reference gives 1724. No source gives 1722.",
+      "source": "https://www.jameslindlibrary.org/jurin-j-1724/"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Harvard's Houghton Library glosses Mather's 'Guramantese' as either Berber peoples of southern Libya or the Coromantee of today's Ghana. The story mentions only the Coromantee, but says 'possibly', so it was left.",
+    "Boylston's number of inoculations varies by source: 247 (Huth, Wikipedia), 242 (Houghton Library), and a James Lind Library table implying 282. The story follows Huth.",
+    "Wikipedia says the town council ordered Boylston to stop in early August 1721. A Massachusetts state transcript dates a selectmen's demand to 21 July. Both fit 'the town authorities ordered him to stop', but the month is less certain than the rest.",
+    "Huth says Boylston went to London in 1725; the James Lind Library says he presented his book to a Royal Society meeting chaired by Newton in July 1726. The story's 1726 is supported.",
+    "Montagu's quotation is spelt 'ingrafting' in some editions and 'engrafting' in others. Her letter is usually dated 1 April 1717 and was written from Adrianople, while her husband was ambassador to the Ottoman court at Constantinople."
+  ]
+}
