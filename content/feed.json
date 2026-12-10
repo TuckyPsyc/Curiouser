@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T05:50:07.791Z",
+  "updated": "2026-12-10T05:43:08.202Z",
   "issues": [
+    {
+      "id": 36,
+      "date": "2026-12-10",
+      "topic": "Science",
+      "title": "Ninety Pounds of Kelp",
+      "concept": "Umami",
+      "teaser": "In 1907 a Tokyo chemist tasted something in his broth that was not sweet, sour, salty or bitter, and set out to find it.",
+      "readingMinutes": 3
+    },
     {
       "id": 35,
       "date": "2026-12-09",

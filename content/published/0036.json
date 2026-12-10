@@ -1,0 +1,124 @@
+{
+  "id": 36,
+  "date": "2026-12-10",
+  "topic": "Science",
+  "title": "Ninety Pounds of Kelp",
+  "concept": "Umami",
+  "teaser": "In 1907 a Tokyo chemist tasted something in his broth that was not sweet, sour, salty or bitter, and set out to find it.",
+  "readingMinutes": 3,
+  "story": [
+    "In 1907 Kikunae Ikeda, a professor of chemistry at Tokyo Imperial University, turned his attention to dashi, the clear broth at the base of Japanese cooking. Dashi is made from kombu, a kelp, and flakes of dried fish. Its taste did not fit the four that Western science then counted: sweet, sour, salty and bitter.",
+    "Ikeda had trained in Germany, in the Leipzig laboratory of Wilhelm Ostwald, from 1899, and he went at the problem as a chemist. He reasoned that the taste must come from either the fish or the kombu, and he worked on the seaweed. According to the Science History Institute, he began by boiling down 90 pounds of kelp, about 40 kilograms, into a tarry resin. Over the following months he stripped out one compound after another. What was left was about an ounce of brown crystals.",
+    "The crystals were glutamic acid, an amino acid, and by 1908 Ikeda had identified it as the source of the taste. He went on to find the same compound in tomatoes, asparagus, meat and cheese. The taste needed a name, so he gave it one: umami, which the Science History Institute translates as Japanese for “scrumptiousness”.",
+    "Umami is now counted as the fifth basic taste: the savoury, rounded taste of glutamate, alongside sweet, sour, salty and bitter. Ikeda’s claim was that it was a taste in its own right, with its own chemical cause.",
+    "He also turned it into a product. By March 1909 he could make crystals of 85 per cent purity from wheat, he had patented the process, and he called the seasoning Ajinomoto, “at the origin of flavor”. The powder was monosodium glutamate, MSG. Western scientists were slower to accept the taste itself. The word was officially recognised at the first Umami International Symposium, in Hawaii, in 1985, and researchers at the University of Miami identified the first umami receptor in 2000. In 1985 the Japan Patent Office also named Ikeda one of its Ten Japanese Great Inventors.",
+    "The lesson outlasts the powder. Cooks had been building dishes on this taste long before anyone asked what it was. A list of basic tastes looked complete in the textbooks, until a chemist took the trouble to test it against his supper."
+  ],
+  "takeaway": "Umami is the fifth basic taste, the savoury taste of glutamate, distinct from sweet, sour, salty and bitter. Kikunae Ikeda isolated it from kombu in 1908 and named it.",
+  "recall": {
+    "question": "Near whisky warehouses, a black fungus feeds on the spirit that escapes through the casks as it matures. What is that escaping spirit called?",
+    "answer": "The angels’ share: the spirit that evaporates through the wood of a cask, around 2 per cent of the volume a year on average.",
+    "fromIssue": 31
+  },
+  "rabbitHole": {
+    "title": "How a word became a taste",
+    "intro": "Ikeda named umami in 1908, but it took most of a century for science to agree it was a basic taste. Here is how the case was made, what the taste may be for, and where it hides.",
+    "levels": [
+      {
+        "heading": "From a word to a receptor",
+        "body": [
+          "The popular version is still that there are four tastes. As the Science History Institute puts it, “Many schoolchildren even today learn that there are only four distinct tastes.” Umami also blurs the line between a taste and a seasoning: the Society for Neuroscience’s BrainFacts site notes that “Much like salt, umami serves as a flavor enhancer”, lifting other flavours as well as having its own.",
+          "What settled its status was a slow accumulation of evidence. In 1985, at the first Umami International Symposium in Hawaii, the word was officially recognised as a scientific term. In 2000 researchers at the University of Miami, Nirupa Chaudhari, Ana Marie Landin and Stephen Roper, reported in Nature Neuroscience the first umami receptor. A taste with a receptor of its own gave Ikeda’s idea a biological footing as well as a culinary one."
+        ]
+      },
+      {
+        "heading": "What umami is for",
+        "body": [
+          "In 2002 Charles Zuker, Nicholas Ryba and colleagues published “An amino-acid taste receptor” in Nature. They showed that two proteins, T1R1 and T1R3, combine into a single receptor. In mice it worked as a “broadly tuned L-amino-acid sensor”, responding to most of the 20 standard amino acids, the building blocks of proteins. They warned that differences between the mouse and human versions “can significantly influence the selectivity and specificity of taste responses”, so mice are only a guide.",
+          "That points to a job for the taste. “So what did umami signal? Proteins,” writes Sam Kean for the Science History Institute, since glutamate is itself an amino acid. The taste researcher Gary Beauchamp told BrainFacts: “Detecting amino acids in food is really important.” Umami also makes the mouth water and contributes to a feeling of fullness, according to Ole Mouritsen, co-author of a book on umami."
+        ]
+      },
+      {
+        "heading": "Where umami hides",
+        "body": [
+          "Glutamate on its own is only part of the story. According to BrainFacts, the full taste “arises from the combination of glutamate and ribonucleotides”, molecules that are building blocks of DNA and RNA. Tomatoes naturally have both. Anchovies and mushrooms supply ribonucleotides that boost umami in other ingredients, and Mouritsen’s advice to cooks is to blend ingredients that offer the two together.",
+          "The list of umami-rich foods crosses most of the world’s kitchens. BrainFacts names mature cheeses, miso, soy sauce, bacon and salami, and even breast milk. The Science History Institute singles out parmesan, alongside meat, fish, tomatoes and asparagus. A cook who grates parmesan over a tomato sauce, or adds anchovies to a stew, is doing what Ikeda did in his laboratory, in reverse: putting the taste in rather than taking it out."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "The discovery of umami",
+        "author": "Bernd Lindemann, Yoko Ogiwara and Yuzo Ninomiya (Chemical Senses, 2002)",
+        "note": "A short history of Ikeda’s work and how umami came to be accepted."
+      },
+      {
+        "title": "An amino-acid taste receptor",
+        "author": "Greg Nelson and others (Nature, 2002)",
+        "note": "The paper that identified T1R1+3 as an amino-acid sensor.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11894099/"
+      },
+      {
+        "title": "Umami: Unlocking the Secrets of the Fifth Taste",
+        "author": "Ole G. Mouritsen and Klavs Styrbæk (2014)",
+        "note": "A scientist and a chef on the chemistry and cooking of umami."
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "myth",
+    "heading": "The headache that wasn’t",
+    "body": [
+      "The best-known case against Ikeda’s powder is that MSG makes people ill. A set of symptoms blamed on it was first described in 1968 and became known as “Chinese Restaurant Syndrome”. The claim has stuck, but it has not held up well in controlled tests.",
+      "In the largest double-blind, placebo-controlled study of its time, published in 2000, Raif Geha and colleagues tested 130 people who believed they reacted to MSG. Large doses given without food did produce more symptoms than a placebo, but the responses were infrequent, “inconsistent and were not reproducible”, and they did not appear when MSG was given with food. The authors note that surveys of the general population found no evidence of harm, and that the US Food and Drug Administration classifies MSG as generally recognised as safe. Umami as a basic taste stands on its own receptor evidence either way."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: umami is a real taste with a known receptor, and MSG in ordinary food is not a proven cause of illness, though a few people may notice mild effects from large doses on an empty stomach."
+  },
+  "quiz": [
+    {
+      "question": "What did Kikunae Ikeda boil down to find the source of dashi’s taste?",
+      "options": [
+        "About 90 pounds of kombu, a kelp",
+        "Several barrels of dried fish flakes",
+        "A cartload of ripe tomatoes",
+        "Sacks of fermented soybeans"
+      ],
+      "answer": 0,
+      "explain": "Ikeda worked on the kombu, boiling about 40 kilograms of kelp into a resin and ending with about an ounce of brown crystals of glutamic acid."
+    },
+    {
+      "question": "What is umami?",
+      "options": [
+        "A basic taste of its own, the savoury taste of glutamate",
+        "A mixture of the salty and sweet tastes",
+        "The smell given off by fermented food",
+        "A Japanese method of making broth"
+      ],
+      "answer": 0,
+      "explain": "Ikeda showed the taste of dashi came from glutamic acid and was none of sweet, sour, salty or bitter. Umami is now counted as the fifth basic taste."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sam Kean, ‘The Science of Satisfaction’, Distillations, Science History Institute, 9 October 2015",
+      "url": "https://www.sciencehistory.org/stories/magazine/the-science-of-satisfaction/"
+    },
+    {
+      "title": "Jill Neimark, ‘Umami: The Fifth Taste’, BrainFacts.org (Society for Neuroscience), 23 January 2019",
+      "url": "https://www.brainfacts.org/Thinking-Sensing-and-Behaving/Taste/2019/Umami-the-Fifth-Taste-012319"
+    },
+    {
+      "title": "Greg Nelson and others, ‘An amino-acid taste receptor’, Nature 416 (2002), 199–202",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11894099/"
+    },
+    {
+      "title": "Raif S. Geha and others, ‘Review of alleged reaction to monosodium glutamate and outcome of a multicenter double-blind placebo-controlled study’, Journal of Nutrition 130 (2000), 1058S–1062S",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10736382/"
+    },
+    {
+      "title": "‘Kikunae Ikeda’, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kikunae_Ikeda"
+    }
+  ]
+}

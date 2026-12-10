@@ -1,0 +1,26 @@
+{
+  "issue": 36,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-10T05:42:00Z",
+  "summary": "One small correction: Ikeda's patent came in 1908, before his March 1909 crystals, so the story now says he 'had patented' the process. Everything else checked out, including every quotation and the MSG study.",
+  "claims": { "checked": 56, "confirmed": 55, "corrected": 1, "removed": 0 },
+  "links": { "checked": 6, "working": 6, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 5",
+      "before": "from wheat, he patented the process, and he called",
+      "after": "from wheat, he had patented the process, and he called",
+      "why": "Ikeda applied for his glutamate seasoning patent in April 1908 and it was granted on 25 July 1908, so it came before the March 1909 crystals; as written, the sentence read as if the patent followed them.",
+      "source": "https://umamiinfo.com/ikedakikunae"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "The Science History Institute says Ikeda switched from kelp to wheat for mass production and had 85% pure crystals by March 1909; it implies rather than states outright that those crystals were from wheat. Wikipedia confirms he made MSG from wheat.",
+    "Ajinomoto is translated 'at the origin of flavor' by the Science History Institute, which the story follows; Wikipedia gives 'essence of flavor'. Both are fair renderings.",
+    "BrainFacts mentions breast milk as rich in glutamate rather than listing it among umami foods; the Science History Institute does list it, so the claim stands."
+  ]
+}
