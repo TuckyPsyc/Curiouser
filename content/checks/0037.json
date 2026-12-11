@@ -1,0 +1,43 @@
+{
+  "issue": 37,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-11T05:50:00Z",
+  "summary": "Three small corrections: the mita did not always fall short of its quota (early on it was met), the sources say Andean people knew the Potosí site before 1545 rather than mined it, and one source's title was wrong. Everything else checked out, including every quotation.",
+  "claims": { "checked": 62, "confirmed": 60, "corrected": 2, "removed": 0 },
+  "links": { "checked": 10, "working": 10, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 1",
+      "before": "Andean people may have mined the region long before, but the claim set off a rush.",
+      "after": "Andean people had known the place long before, but the claim set off a rush.",
+      "why": "No source found says the Cerro Rico was mined before 1545. Gil Montero (2011) says the location was known to the Incas and the pre-Inca population and that the region was inhabited.",
+      "source": "https://cambridge.org/core/services/aop-cambridge-core/content/view/B00B9D39F97F968E9F6655462D8FB723/S0020859011000472a.pdf/free-and-unfree-labour-in-the-colonial-andes-in-the-sixteenth-and-seventeenth-centuries.pdf"
+    },
+    {
+      "where": "story, paragraph 4",
+      "before": "The actual number who came was always below the quota, but the draft ran",
+      "after": "The number who actually came later fell below the quota, but the draft ran",
+      "why": "Jeffrey Cole's study of the Potosí mita says that at first the caciques were able to meet their quotas, and that shortfalls grew in the early seventeenth century.",
+      "source": "https://core.ac.uk/download/32441372.pdf"
+    },
+    {
+      "where": "sources, MIT News",
+      "before": "Peter Dizikes, 'The roots of inequality', MIT News, April 2010",
+      "after": "Peter Dizikes, 'The deep roots of inequality', MIT News, April 2010",
+      "why": "The article's headline is 'The deep roots of inequality' (16 April 2010).",
+      "source": "https://news.mit.edu/2010/inequality-roots-0416"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Potosí's 160,000 people in 1610, 'larger than London', is what Elliott reports (citing Bakewell), and the story says 'reported'. Some estimates put London at around 200,000 by then, so the comparison is a contemporary report rather than a firm fact.",
+    "The story says 'about 200 communities'; Dell, MIT News and Carpio and Guerrero say 'over 200'. Close enough to leave.",
+    "Elliott's sentence 'Thousands upon thousands of miners lost their lives' continues with the causes (accidents and mercury vapour); the quoted words are exact.",
+    "Lane's sentence begins 'Relying on Galeano, ...'; the story quotes the rest of it word for word. Newson ties the eight million to Galeano's Open Veins (1971).",
+    "The quota of around 13,500 for Potosí is in Newson and the Penn source; Gil Montero gives 'more than 14,000' for 1578. Wikipedia's Cerro Rico page dates Toledo's mita to 1574; Dell, MIT News and Wikipedia's Mit'a page say 1573.",
+    "Wikipedia pages were read from stored copies; all other links loaded."
+  ]
+}

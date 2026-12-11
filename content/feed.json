@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T05:43:08.202Z",
+  "updated": "2026-12-11T05:49:48.588Z",
   "issues": [
+    {
+      "id": 37,
+      "date": "2026-12-11",
+      "topic": "History",
+      "title": "The Mountain That Was Paid in Men",
+      "concept": "The mita",
+      "teaser": "In the 1570s a Spanish viceroy turned an old Andean labour duty into a draft that fed the silver mines of Potosí.",
+      "readingMinutes": 3
+    },
     {
       "id": 36,
       "date": "2026-12-10",
