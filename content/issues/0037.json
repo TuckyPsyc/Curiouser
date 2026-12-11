@@ -1,0 +1,140 @@
+{
+  "id": 37,
+  "date": "2026-12-11",
+  "topic": "History",
+  "title": "The Mountain That Was Paid in Men",
+  "concept": "The mita",
+  "teaser": "In the 1570s a Spanish viceroy turned an old Andean labour duty into a draft that fed the silver mines of Potosí.",
+  "readingMinutes": 3,
+  "story": [
+    "In 1545, high in the Andes of what is now Bolivia, an Andean prospector named Diego Gualpa reportedly found fragments of silver-bearing ore on the side of a mountain. Andean people may have mined the region long before, but the claim set off a rush. The mountain became the Cerro Rico, the Rich Hill, and the town at its foot became Potosí.",
+    "Francisco de Toledo, viceroy of Peru from 1569 to 1581, set out to make the mountain pay. In the 1570s mercury amalgamation, a chemical way of extracting silver from ore, came into use, helped by the mercury mine at Huancavelica. What the mines still needed was labour, and Toledo found it in an institution older than Spain's empire.",
+    "Under the Incas, the mit'a was a labour tax. Men owed turns of work to the state, on its fields and public works, mostly in or near their home communities. Toledo kept the name and changed the purpose. From 1573, about 200 communities across the southern Andes had to send one-seventh of their adult men to work for the mines of Potosí and Huancavelica. The quota for Potosí was set at around 13,500 men a year, organised into 16 captaincies. In Toledo's scheme the conscripts worked in three shifts, one week on and two weeks off.",
+    "This is the mita: a compulsory, rotating labour draft that colonial Spain imposed on Andean communities to work its mines, built on the frame of an Inca obligation but turned to private profit. The draft supplied men to mine owners at the state's command. The actual number who came was always below the quota, but the draft ran for more than two centuries, until Spain abolished it in 1812.",
+    "The silver it helped dig made Potosí a boom town. By 1610 its population was reported at 160,000, larger than London's. In Spain, \"vale un Potosí\", \"it's worth a Potosí\", is still said of something precious.",
+    "The mita did not simply vanish with the empire. In 2010 the economist Melissa Dell compared places just inside and just outside its old boundary, and found household consumption around 25 per cent lower on the mita side, and more children with stunted growth. Whether a colonial labour draft still shapes lives two centuries later is still argued over by economists."
+  ],
+  "takeaway": "The mita was the forced, rotating labour draft that Spain imposed on Andean communities from 1573 to work the silver mines of Potosí, adapted from an Inca labour tax. Its long-run legacy is still debated.",
+  "recall": {
+    "question": "Berkeley's 1973 graduate admissions looked biased against women overall, but not department by department. What is the name for a trend that reverses when groups are combined?",
+    "answer": "Simpson's paradox: a pattern inside every group can vanish or reverse in the total, because the total is weighted by how the groups are made up.",
+    "fromIssue": 30
+  },
+  "rabbitHole": {
+    "title": "Counting the cost of the Rich Hill",
+    "intro": "The mita is one of the most argued-over institutions of colonial America. Here is what the famous death toll rests on, how the Spanish draft differed from the Inca one, and what Peruvian surnames suggest about the people it took.",
+    "levels": [
+      {
+        "heading": "The eight million that won't stand up",
+        "body": [
+          "The popular version of Potosí's story comes with a number. As the historian Kris Lane puts it, \"Potosí tour guides and many area residents will tell you today that more than 8 million native Andeans died working inside the Cerro Rico under Spanish rule alone.\" The figure traces back to the Uruguayan writer Eduardo Galeano's Open Veins of Latin America, published in 1971.",
+          "Historians do not support it. Reviewing Lane's book, Linda Newson writes that the mountain \"may not have consumed the eight million lives\" Galeano suggested, while stressing that the toll was still high. Lane notes that Galeano himself later distanced himself from the polemic of Open Veins. The historian J.H. Elliott, reviewing the same book, chose his words carefully: \"Thousands upon thousands of miners lost their lives.\" No one has a reliable total, which is itself the honest answer."
+        ]
+      },
+      {
+        "heading": "Same name, different duty",
+        "body": [
+          "The Incas had a labour draft too, but the comparison hides more than it shows. Under the Incas, men from fifteen to fifty owed the state turns of work, and most did it in or near their home communities. As one summary of the scholarship puts it, \"service in mines was extremely rare\".",
+          "The Spanish mita drew men from an area of nearly 200,000 square miles to a single mining town, and served private mine owners. A 2024 account of the system by Medeiros and Sánchez Patzy, published by the University of Pennsylvania, says the Spanish \"adjusted and repurposed\" the Inca institution. It also shows how it changed. In the late sixteenth century mitayos made up only about 30 per cent of Potosí's workforce. By the 1790s their share had risen to about half, and by the late eighteenth century they stayed in Potosí for a full year rather than working in rotation."
+        ]
+      },
+      {
+        "heading": "What surnames remember",
+        "body": [
+          "Counting the mita's toll from colonial records is hard, so in 2021 the economists Miguel Ángel Carpio and María Eugenia Guerrero tried another route. They counted surnames in Peru's 2011 electoral roll, on the logic that a population that shrinks also loses family names.",
+          "Comparing districts just inside and just outside the mita boundary, they found that mita districts have \"47 log points fewer surnames\" than their neighbours, and fewer surnames found in only one place. They conclude that the mita \"caused the decimation of the native-born male population\" in the area it covered. They are careful about the limits: the surname evidence does not give a precise size, and 47 log points is a lower bound on the drop. It is a striking case of history read from the present, in names that are missing from a voter list."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Potosí: The Silver City That Changed the World",
+        "author": "Kris Lane (2019)",
+        "note": "A history of the city, the mine and the people who worked it."
+      },
+      {
+        "title": "Miners of the Red Mountain: Indian Labor in Potosí, 1545–1650",
+        "author": "Peter Bakewell (1984)",
+        "note": "The standard study of who worked the Cerro Rico and how."
+      },
+      {
+        "title": "The Persistent Effects of Peru's Mining Mita",
+        "author": "Melissa Dell (Econometrica, 2010)",
+        "note": "The study that compared places on either side of the mita boundary.",
+        "url": "https://econometricsociety.org/publications/econometrica/2010/11/01/persistent-effects-perus-mining"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "A shadow that may have faded",
+    "body": [
+      "That the mita did great harm in its time is not in serious doubt. The claim that it still shapes living standards today is another matter. In a 2025 paper in the Journal of Economic Growth, Leticia Abad and Noel Maurer studied 500 indigenous settlements in modern Peru to measure the effects of the mita and of the encomienda, another colonial labour institution. They agree that \"forced labor gravely impacted the Peruvian communities subjected to it\", but conclude that the effects \"nearly dissipated before the end of the colonial period\".",
+      "Looking at outcomes from the nineteenth to the twenty-first centuries, they \"find no significant differences\". They point to migration, other work open to indigenous labourers, and opposition from the Crown and new settlers as reasons the damage faded. Their findings cut against Dell's, and economists have not settled which picture is right."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: the mita as a forced labour draft that harmed Andean communities is well documented, but treat confident claims about its effect on incomes today as one side of a live debate."
+  },
+  "quiz": [
+    {
+      "question": "How did Viceroy Toledo find the labour for Potosí's mines in the 1570s?",
+      "options": [
+        "He adapted an Inca labour tax into a draft of one-seventh of the adult men from about 200 communities",
+        "He shipped workers from Spain on fixed contracts",
+        "He offered silver shares to anyone who would volunteer",
+        "He sent convicted criminals from Lima to the mines"
+      ],
+      "answer": 0,
+      "explain": "Toledo kept the Inca name, mit'a, but turned it into a draft: from 1573 communities had to send one-seventh of their adult men, around 13,500 a year for Potosí."
+    },
+    {
+      "question": "Which of these is the mita?",
+      "options": [
+        "A compulsory, rotating labour draft on Andean communities to work colonial mines",
+        "A tax on silver paid to the Spanish crown",
+        "A method of refining silver with mercury",
+        "A Spanish saying for something precious"
+      ],
+      "answer": 0,
+      "explain": "The mita was the forced labour draft that ran from 1573 to 1812. Mercury amalgamation was the refining method, and \"vale un Potosí\" is the saying."
+    }
+  ],
+  "sources": [
+    {
+      "title": "J.H. Elliott, 'The Silver Rush', The New York Review of Books, 21 November 2019",
+      "url": "https://www.nybooks.com/articles/2019/11/21/potosi-silver-rush/"
+    },
+    {
+      "title": "Kris Lane, 'Justice and Inclusion in Global Latin America: The Case of Potosí', University of California Press blog, 5 January 2020",
+      "url": "https://www.ucpress.edu/blog-posts/43518-justice-and-inclusion-in-global-latin-america-the-case-of-potosi"
+    },
+    {
+      "title": "Linda Newson, 'The Black Legend Written in Silver', History Today",
+      "url": "https://www.historytoday.com/node/54761"
+    },
+    {
+      "title": "Medeiros and Sánchez Patzy, 'Mita' (2024), University of Pennsylvania",
+      "url": "https://dia.upenn.edu/en/content/TL005Mita/"
+    },
+    {
+      "title": "Melissa Dell, 'The Persistent Effects of Peru's Mining Mita', Econometrica 78 (2010), 1863–1903",
+      "url": "https://econometricsociety.org/publications/econometrica/2010/11/01/persistent-effects-perus-mining"
+    },
+    {
+      "title": "Peter Dizikes, 'The roots of inequality', MIT News, April 2010",
+      "url": "https://news.mit.edu/2010/inequality-roots-0416"
+    },
+    {
+      "title": "Miguel Ángel Carpio and María Eugenia Guerrero, 'Did the Colonial mita Cause a Population Collapse? What Current Surnames Reveal in Peru', Journal of Economic History 81 (2021), 1015–1051",
+      "url": "https://cambridge.org/core/services/aop-cambridge-core/content/view/D8267DF8063B918E488753BDD24C37B7/S0022050721000498a.pdf/did-the-colonial-mita-cause-a-population-collapse-what-current-surnames-reveal-in-peru.pdf"
+    },
+    {
+      "title": "Leticia Abad and Noel Maurer, 'The long shadow of history? The impact of colonial labor institutions on economic development in Peru', Journal of Economic Growth 30 (2025), 521–565",
+      "url": "https://ideas.repec.org/a/kap/jecgro/v30y2025i4d10.1007_s10887-024-09249-9.html"
+    },
+    {
+      "title": "'Mit'a', Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mit%27a"
+    }
+  ]
+}
