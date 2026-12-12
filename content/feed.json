@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T05:49:48.588Z",
+  "updated": "2026-12-12T05:44:06.336Z",
   "issues": [
+    {
+      "id": 39,
+      "date": "2026-12-12",
+      "topic": "Mathematics",
+      "title": "The Tail He Put Back",
+      "concept": "Madhava’s correction term",
+      "teaser": "Around 1400, a Kerala astronomer found the series for pi that Europe would meet 270 years later, then fixed its worst flaw.",
+      "readingMinutes": 3
+    },
     {
       "id": 37,
       "date": "2026-12-11",

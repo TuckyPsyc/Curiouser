@@ -1,10 +1,9 @@
 {
-  "issue": "spare",
+  "issue": 39,
   "verdict": "fixed",
   "by": "fact-checker",
   "at": "2026-11-25T05:55:00Z",
-  "sha256": "0c1787f158e6b2cdad0b4cf9153dbea3f168dc53c10e5f3d916002cd532fe708",
-  "summary": "Two small corrections: MacTutor's 11-decimal value of pi came from a different, faster series, not the slow series with its correction, and MacTutor calls the continued-fraction explanation the most convincing rather than saying most historians favour it. Everything else checked out, including the arithmetic.",
+  "summary": "Two small corrections: MacTutor's 11-decimal value of pi came from a different, faster series, not the slow series with its correction, and MacTutor calls the continued-fraction explanation the most convincing rather than saying most historians favour it. Everything else checked out, including the arithmetic. (Checked as the spare on 2026-11-25; written 2026-11-25; used on 2026-12-12 because today's story (No. 38) was held.)",
   "claims": {
     "checked": 50,
     "confirmed": 48,
@@ -46,5 +45,11 @@
     "Sources give Whish's paper as 1832, 1834 or 1835; the story's 'the 1830s' is safe. MacTutor dates the Yuktibhasa around 1550, while Wikipedia and Ramasubramanian say around 1530, as the story does.",
     "The Katz and Bressoud lines are paraphrased, not quoted, and match the published wording closely.",
     "Nothing in the spare depends on when it is read."
-  ]
+  ],
+  "fromSpare": {
+    "written": "2026-11-25",
+    "checked": "2026-11-25T05:55:00Z",
+    "used": "2026-12-12",
+    "why": "today's story (No. 38) was held"
+  }
 }
