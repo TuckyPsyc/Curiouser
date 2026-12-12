@@ -1,0 +1,131 @@
+{
+  "id": 38,
+  "date": "2026-12-12",
+  "topic": "Philosophy",
+  "title": "A Man Made in Mid-Air",
+  "concept": "The floating man",
+  "teaser": "Around a thousand years ago the Persian philosopher Avicenna asked his readers to imagine a man created in mid-air, unable to feel his own body.",
+  "readingMinutes": 3,
+  "story": [
+    "In 1021, in the Persian city of Hamadan, a famous physician and philosopher decided to hide. The ruler Shams al-Dawla had died, and according to his disciple Juzjani he judged that the prudent thing was to lie low until he could leave. It did not work. He was arrested and held for four months in a castle outside the city called Fardajan. Freed in 1023, he left Hamadan for Isfahan with Juzjani, his brother and two slaves, all dressed as Sufis.",
+    "The man was Ibn Sina, known in Europe as Avicenna. He was born around 980 in Afshana, a village near Bukhara, and he died in 1037, during a journey to Hamadan, where he is buried. Almost everything we know of his life comes from an autobiography that Juzjani wrote down and then completed. Among his many books was the Healing, an immense four-part encyclopedia.",
+    "In the Healing's treatise on the soul, on the last page of its first chapter, Avicenna sets his reader a puzzle. In Peter Adamson and Fedor Benevich's translation, one of us must suppose that he is \"created all at once, and created as perfect\", but with his sight veiled. \"He is created hovering in the air, or in a void,\" so gently that the air does not touch him enough to be felt. \"His limbs are separated so that they do not meet or contact one another.\" Would he know that he exists?",
+    "Avicenna's answer is yes. The man would grasp that he exists, yet he would not grasp that he has a body. This is the floating man, also called the flying man: a thought experiment meant to show that a person can be aware of himself without being aware of any body, and so, Avicenna argued, that being tied to a body is not part of what the self or soul essentially is. He came back to the image in other works, including al-Isharat wa-l-tanbihat, often translated as Pointers and Reminders.",
+    "The idea travelled. The part of the Healing that deals with the soul was translated into Latin as De anima, and it enjoyed, in one historian's words, an \"extraordinary success\" in medieval Europe. Six centuries later, readers would compare it with Descartes. Whether or not you accept Avicenna's conclusion, the floating man is a reminder that a good question can be put to the test without leaving your chair, and that the question of what you are, apart from your body, is much older than modern philosophy."
+  ],
+  "takeaway": "The floating man is Avicenna's thought experiment of a person created in mid-air with no sensation of any body, who would still know that he exists. He used it to argue that the self is not essentially bodily.",
+  "recall": {
+    "question": "In Korean Hangul, the basic consonant shapes are drawings of the tongue, mouth, teeth and throat. What is the name for a script whose letter shapes encode how sounds are made?",
+    "answer": "A featural writing system: its letters are built from the features of how sounds are produced, as in Hangul, created under King Sejong in 1443.",
+    "fromIssue": 34
+  },
+  "rabbitHole": {
+    "title": "Inside the hovering man",
+    "intro": "Avicenna's thought experiment has been compared to Descartes, read as a proof and read as a nudge, and, in a sense, staged in a laboratory. Here is what each of those claims rests on.",
+    "levels": [
+      {
+        "heading": "Avicenna before Descartes?",
+        "body": [
+          "The popular version says that Avicenna got to Descartes's \"I think, therefore I am\" six centuries early. There is a real resemblance. Peter Adamson and Fedor Benevich note that the floating man \"has been compared to Descartes's cogito argument\", because its vividness invites the thought that one cannot doubt one's own existence.",
+          "But the two arguments were built for different jobs. Avicenna's concern, in Adamson and Benevich's words, was \"a very particular insight about the essence of soul\": that its relation to a body is not part of what it is. Specialists, including Thérèse-Anne Druart and Ahmad Hasnawi, have written critical analyses of the comparison. What is not in doubt is the influence: Michael Marmura wrote that the example \"left its impress on the Latin scholastics\" long before Descartes."
+        ]
+      },
+      {
+        "heading": "A pointer, not a proof",
+        "body": [
+          "Avicenna did not tell the story only once. Michael Marmura, writing in 1986, counted three occurrences \"in contexts that are closely related, but not identical\". Tommaso Alpina, writing in 2018, lists the treatise on the soul in the Healing and three other attested formulations, in the Eastern Philosophy, the Pointers and Reminders and an epistle on the afterlife.",
+          "How strong did Avicenna think it was? Adamson and Benevich call the passage an admonition, in Arabic a tanbih, the same word that appears in the title of the Pointers and Reminders. They describe it as \"a prompt for reflection or suggestive argument rather than a full-blown proof\". Its role, on their reading, is limited and negative: it is meant to show that relation to the body is not part of the soul's essence, not to prove everything about the soul. That modesty matters, because much of the criticism of the floating man treats it as a proof."
+        ]
+      },
+      {
+        "heading": "Floating out of your body in a lab",
+        "body": [
+          "Avicenna imagined a mind with no bodily signals. In August 2007 two teams published in Science on what happens when bodily signals are scrambled. At University College London, Henrik Ehrsson had volunteers wear head-mounted displays showing live video from cameras behind their heads, so they saw their own backs. He then used two rods at once: one touched their real chest, out of view, while the other moved towards the cameras, where the chest of an illusory body would be.",
+          "Participants reported sitting behind their own bodies and looking at them from there. When the illusory body was threatened, the sweat on their skin suggested they took the threat as real. In Lausanne, Olaf Blanke's team produced a related effect by stroking people's backs while they watched video of their own back being stroked. Ehrsson said the illusion was the first \"to involve a change in the perceived location of the self, relative to the physical body\". Where we feel ourselves to be, it seems, is assembled from the body's signals."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "The Thought Experimental Method: Avicenna's Flying Man Argument",
+        "author": "Peter Adamson and Fedor Benevich (Journal of the American Philosophical Association, 2018)",
+        "note": "A close reading of the passage and a defence of it against its critics.",
+        "url": "https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/article/thought-experimental-method-avicennas-flying-man-argument/19FFB52F1C61C24FCAA3CE4BEBFCDBC4"
+      },
+      {
+        "title": "Avicenna's 'Flying Man' in Context",
+        "author": "Michael E. Marmura (The Monist, 1986)",
+        "note": "The classic study of the different versions and what each was for."
+      },
+      {
+        "title": "The Soul of, the Soul in Itself, and the Flying Man Experiment",
+        "author": "Tommaso Alpina (Arabic Sciences and Philosophy, 2018)",
+        "note": "Places the thought experiment within Avicenna's wider theory of the soul."
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "Knowing is not the same as being",
+    "body": [
+      "The strongest objection is old and simple. Even if the floating man could be aware of himself without being aware of a body, it does not follow that he has no body, or that his self could exist without one. Michael Marmura charged the argument with \"an unwarranted swerve from the hypothetical to the categorical\". Jari Kaukua says it seems to commit the fallacy of moving from an epistemic or phenomenological distinction to a real one. As Meryem Sebti puts it, a distinction of reason between two things \"is not a sufficient proof that they are really distinct\".",
+      "Adamson and Benevich defend Avicenna. On his theory of essences, they argue, everything that makes up an essence is clear to anyone who understands it, so if you grasp yourself without a body, body \"cannot be constitutive of the essence\". The defence works only if you accept that theory, and philosophers still divide on it."
+    ],
+    "confidence": "Contested",
+    "verdict": "Where that leaves you: the floating man is a powerful way to notice that self-awareness does not seem to come labelled as bodily, but whether it proves the self is more than the body is still argued over."
+  },
+  "quiz": [
+    {
+      "question": "In Avicenna's thought experiment, what would the man created in mid-air know?",
+      "options": [
+        "That he exists, without knowing that he has a body",
+        "That he has hands and a heart, but not where he is",
+        "Nothing at all, because he has had no sensations",
+        "That he is dreaming"
+      ],
+      "answer": 0,
+      "explain": "Avicenna's answer is that the man, with sight veiled and limbs not touching, would affirm that he exists but not that he has any body."
+    },
+    {
+      "question": "What was the floating man meant to show?",
+      "options": [
+        "That being tied to a body is not part of what the self essentially is",
+        "That the senses are the only source of knowledge",
+        "That people cannot know whether they exist",
+        "That the soul is located in the brain"
+      ],
+      "answer": 0,
+      "explain": "Avicenna argued that because the man could know himself without knowing any body, the body is not part of the self's essence."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Peter Adamson and Fedor Benevich, 'The Thought Experimental Method: Avicenna's Flying Man Argument', Journal of the American Philosophical Association 4 (2018), 147–164 (open-access version)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf"
+    },
+    {
+      "title": "Tommaso Alpina, 'The Soul of, the Soul in Itself, and the Flying Man Experiment', Arabic Sciences and Philosophy 28 (2018), 187–224",
+      "url": "https://ricerca.sns.it/retrieve/e3aacdfd-cb38-4c98-e053-3705fe0acb7e/Alpina_The_soul_of_the_soul_in_itself_and_the_flying_man_experiment.pdf"
+    },
+    {
+      "title": "Michael E. Marmura, 'Avicenna's \"Flying Man\" in Context', The Monist 69 (1986), 383–395",
+      "url": "https://dc2.philarchive.org/rec/MARAFM-2"
+    },
+    {
+      "title": "Dimitri Gutas, 'Avicenna ii. Biography', Encyclopaedia Iranica (1987)",
+      "url": "https://www.iranicaonline.org/articles/avicenna-ii/"
+    },
+    {
+      "title": "'Ibn Sina, Abu Ali al-Husayn ibn Abdallah', Complete Dictionary of Scientific Biography (via MacTutor, University of St Andrews)",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Avicenna.pdf"
+    },
+    {
+      "title": "'Out-of-body experiences induced in the lab', UCL News, 24 August 2007",
+      "url": "https://www.ucl.ac.uk/news/2007/aug/out-body-experiences-ucl"
+    },
+    {
+      "title": "Michael Hopkin, 'Illusion mimics out-of-body experiences', Nature News, 23 August 2007",
+      "url": "https://www.nature.com/news/2007/070820/full/news070820-9.html"
+    }
+  ]
+}
