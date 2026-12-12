@@ -1,0 +1,33 @@
+{
+  "issue": 38,
+  "verdict": "held",
+  "by": "fact-checker",
+  "at": "2026-12-12T05:44:00Z",
+  "summary": "Held for copyright, not accuracy: the story quotes about 63 words from one copyrighted paper (Adamson and Benevich, 2018), well over the guide's limit of about 40. Trimming or paraphrasing two or three of those quotations, and making the two small fixes listed below, would put it right; everything else checked out.",
+  "claims": { "checked": 58, "confirmed": 56, "corrected": 0, "removed": 0 },
+  "links": { "checked": 8, "working": 8, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Contested", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [],
+  "problems": [
+    {
+      "where": "story paragraph 3, rabbit hole levels 1 and 2, Looking-Glass paragraph 2",
+      "problem": "About 63 words are quoted from Peter Adamson and Fedor Benevich's 2018 paper (© American Philosophical Association): their translation of Avicenna (about 31 words in three quotations) plus 'has been compared to Descartes's cogito argument', 'a very particular insight about the essence of soul', 'a prompt for reflection or suggestive argument rather than a full-blown proof' and 'cannot be constitutive of the essence'. The guide allows about 40 words from one copyrighted work. Paraphrasing two or three of the commentary quotations would bring it within the limit. All the quotations are accurate."
+    },
+    {
+      "where": "Looking-Glass, paragraph 1",
+      "problem": "Kaukua's objection is reported as moving 'from an epistemic or phenomenological distinction to a real one'. As Adamson and Benevich report it, Kaukua says 'to a metaphysical one'. Change 'real' to 'metaphysical'."
+    },
+    {
+      "where": "sources, UCL News",
+      "problem": "The UCL News article of 24 August 2007 is titled 'Out-of-body experiences at UCL', not 'Out-of-body experiences induced in the lab'."
+    }
+  ],
+  "notes": [
+    "Every quotation was found word for word in its source: the Adamson and Benevich translation and commentary, Marmura's 'unwarranted swerve' (quoted by Adamson and Benevich), Sebti's 'is not a sufficient proof that they are really distinct', Marmura's 'left its impress on the Latin scholastics' and 'in contexts that are closely related, but not identical' (abstract of his 1986 article), the DSB's 'extraordinary success', and Ehrsson's 'first to involve a change in the perceived location of the self' (UCL News).",
+    "Encyclopaedia Iranica gives Avicenna's traditional birth date as around 370/980 but calls it 'rather untenable' and thinks he was born some years earlier. 'Around 980' is the usual figure, so I left it.",
+    "Iranica dates the political change that freed Avicenna to 414/1023 but leaves his departure for Isfahan undated ('some time later'). The story's 'Freed in 1023, he left Hamadan for Isfahan' is a fair reading.",
+    "Alpina's paper calls the fourth work the 'Epistle on Return' (Risala Adhawiyya fi l-ma'ad); 'an epistle on the afterlife' is an accurate description.",
+    "The Marmura link on PhilArchive shows the abstract only, but the abstract supports what the story uses it for."
+  ]
+}
