@@ -1,0 +1,38 @@
+{
+  "issue": 40,
+  "verdict": "held",
+  "by": "fact-checker",
+  "at": "2026-12-13T05:49:00Z",
+  "summary": "Held because of the Looking-Glass, not the main story. It calls the honeyguide–honey badger partnership a debunked myth with evidence 'close to nil'. But in 2023 the same Cambridge and Cape Town research group (Spottiswoode included) published a study treating it as an open question: 61% of Hadza honey-hunters said they had seen it. A Looking-Glass that is either `counter` or an honest 'unproven, still open' account of the badger question, citing the 2023 study, would put it right. The honeyguide story itself checked out, apart from the small points below.",
+  "claims": { "checked": 62, "confirmed": 57, "corrected": 0, "removed": 0 },
+  "links": { "checked": 11, "working": 10, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": false },
+  "quiz": { "sound": true },
+  "changes": [],
+  "problems": [
+    {
+      "where": "Looking-Glass (kind, both paragraphs and verdict)",
+      "problem": "The kind is `myth`, which needs a popular claim that is actually wrong. The sources the Looking-Glass relies on date from 1990 and 2011. In June 2023 van der Wal et al., a team led from Cambridge and the University of Cape Town (Spottiswoode was joint senior author), published 'Do honey badgers and greater honeyguide birds cooperate to access bees' nests? Ecological evidence and honey-hunter accounts' in the Journal of Zoology (doi 10.1111/jzo.13093). Most of the nearly 400 honey-hunters they interviewed doubted the partnership, and 80% had never seen the two species interact. But three Tanzanian communities reported seeing it, including 61% of Hadzabe hunters. Cambridge's headline was 'Birds and honey badgers could be cooperating to steal from bees in parts of Africa', and the senior author said the accounts must be taken 'at face value'. So 'the evidence for that is close to nil' and 'treat the honey badger version as folklore' no longer fairly describe the evidence. On whether people 'borrowed' a partnership the bird evolved with badgers, Spottiswoode calls this 'an intriguing idea, but hard to test': unproven, not shown to be wrong. A fix means rewriting the Looking-Glass, so I held the story rather than fixing it. Source: https://www.cam.ac.uk/stories/birds-and-the-badgers"
+    },
+    {
+      "where": "Looking-Glass, paragraph 1",
+      "problem": "Smaller point for the rewrite: Ed Yong does date the story to Sparrman in 1785, but Spottiswoode and Wood (2023) cite Sparrman's honeyguide account as 1777 (Philosophical Transactions). 1785 looks like the date of the English edition of his travels. It's safer to give 1777, or to drop the year."
+    },
+    {
+      "where": "story, paragraph 3",
+      "problem": "Small point: 'In 2016 ... tested whether it actually mattered' suggests the fieldwork was done in 2016. The results were published on 22 July 2016; the fieldwork came earlier. Something like 'In a study published in 2016' would be accurate."
+    },
+    {
+      "where": "rabbit hole, furtherReading and sources (Dean, Siegfried and Macdonald, 1990)",
+      "problem": "The paper is real and correctly described (Ed Yong quotes it), but I couldn't confirm from an independent record that the doi.org link belongs to it, so I didn't count that link as working."
+    }
+  ],
+  "notes": [
+    "Confirmed: the brrr-hm call (a loud trill followed by a short grunt), the 20 Yao men who all said they learned it from their fathers, playback every 7 seconds over 15-minute intervals, guiding up from 33 to 66 per cent, 75% of guiding events ending with a nest found, the 1588 Portuguese missionary and the candles, and honey providing up to 20% of hunters' calories (Cambridge 2016 and 2023, EurekAlert).",
+    "Nest-finding rose from 16 to 54 per cent according to the Cambridge and AAAS press releases, but the paper's abstract says 17 to 54. Either figure is defensible.",
+    "The 2023 figures (82/24 per cent in Tanzania, 73/26 in Mozambique) match NPR. The paper gives 81.5 per cent for the first. 'Over three times' and 'almost twice' match the paper's ratios of 3.26 and 1.96.",
+    "The ideas that the Hadza whistle sounds like a bird and that the Yao call scares off elephants and buffalo, and that young honeyguides may learn from older ones, are hypotheses in the sources. The story presents them as possibilities, which is fair.",
+    "The 2014 Hadza figures (560 per cent; 8 to 10 per cent of the yearly diet) are confirmed by UCLA, Yale and NPR.",
+    "The recall question matches No. 33. The quiz is sound."
+  ]
+}
