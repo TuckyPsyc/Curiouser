@@ -1,0 +1,153 @@
+{
+  "id": 40,
+  "date": "2026-12-13",
+  "topic": "Nature",
+  "title": "The Call That Brings the Bird",
+  "concept": "Mutualism",
+  "teaser": "In northern Mozambique, honey-hunters call to a wild bird, and the bird leads them to bees' nests. Both sides get paid.",
+  "readingMinutes": 3,
+  "story": [
+    "In the Niassa reserve in northern Mozambique, a Yao honey-hunter walking through the bush calls out a sound that is not a word. It is a loud trill followed by a short grunt, usually written \"brrr-hm\". If he is lucky, a bird answers with a call of its own, then flies ahead of him from tree to tree, calling as it goes, leading him on.",
+    "The bird is the greater honeyguide, Indicator indicator. It is wild and nobody has trained it. It is taking the man to a bees' nest. People are not so good at finding the nests, but they are good at the next part. The hunters subdue the bees with smoke from a flaming bundle of twigs and leaves hoisted into the tree, then chop the nest open, usually by felling the tree. They take the honey. The bird gets what is left behind: the wax, which it can digest, and the bee larvae in the comb.",
+    "Yao men told researchers they had learned the call from their fathers. In 2016 the zoologist Claire Spottiswoode, of the universities of Cambridge and Cape Town, tested whether it actually mattered, working with Keith and Colleen Begg of the Niassa Carnivore Project. Walking with local honey-hunters, the team played one of three recordings every seven seconds for fifteen minutes at a time: the brrr-hm, arbitrary words called out by the hunters, or the call of another bird species. With the brrr-hm, the chance of being guided by a honeyguide rose from 33 per cent to 66 per cent, and the chance of being shown a nest rose from 16 per cent to 54 per cent. The results appeared in Science in July 2016.",
+    "This is mutualism: a relationship between two species in which both come out ahead. Neither side here is doing the other a favour. Each is trading what it is good at for what it is not. What makes this case unusual is that one partner is a free-living wild animal and the other is us, and that the deal is struck with signals going both ways. The paper's title called it reciprocal signalling.",
+    "In 2023 Spottiswoode and the anthropologist Brian Wood of UCLA asked whether the birds understand only one human call. The Hadza of Tanzania summon honeyguides with a melodic whistle instead. When the team played both calls in both places, the birds preferred the local one. In Tanzania they responded to the Hadza whistle 82 per cent of the time, and to the Yao trill 24 per cent. In Mozambique they responded to the trill 73 per cent of the time, and to the whistle 26 per cent. The birds, it seems, learn the dialect of the people they work with.",
+    "Partnerships with animals are usually stories about taming. This one involves no taming at all, only two species that keep learning, generation after generation, how to ask each other for help."
+  ],
+  "takeaway": "Mutualism is a relationship between two species in which both benefit. Greater honeyguides lead honey-hunters to bees' nests and eat the wax they leave behind, and each side answers the other's calls.",
+  "recall": {
+    "question": "In 2005 a Kenyan trial let borrowers repay small loans by phone, and the users soon found other uses for it. What is the idea called?",
+    "answer": "Mobile money: keeping and sending money as a balance on a phone, cashing in and out at local shops rather than banks, as with Kenya's M-Pesa.",
+    "fromIssue": 33
+  },
+  "rabbitHole": {
+    "title": "A bird raised by strangers",
+    "intro": "The honeyguide's side of the bargain raises an awkward question: how does a bird learn a human call when it never even meets its own parents?",
+    "levels": [
+      {
+        "heading": "No parents to copy",
+        "body": [
+          "Honeyguides are brood parasites. A female lays her eggs in the nests of other species, among them hoopoes, kingfishers and scimitarbills, and those foster parents raise the chicks. A young honeyguide therefore cannot learn guiding by watching its mother and father.",
+          "Spottiswoode's view, given in an article she co-wrote for Audubon, is that the guiding behaviour itself is probably innate. The response to a particular human call is another matter. The 2016 playback experiment also checked loudness and found it was not what drew the birds in: the brrr-hm worked because of what it was, not how loud it was.",
+          "So the likeliest picture is a bird born knowing how to guide, which then learns which human sounds mean a partner is ready. The researchers have suggested it may learn from older honeyguides, since several birds often turn up at the same nest, but that remains a proposal rather than a finding."
+        ]
+      },
+      {
+        "heading": "Two dialects, one bird",
+        "body": [
+          "The 2023 study, published in Science under the title 'Culturally determined interspecies communication between humans and honeyguides', ran the same kind of test among the Hadza in the Kidero Hills of Tanzania and the Yao in the Niassa Special Reserve. Controls included people simply saying their names.",
+          "Tanzanian honeyguides were over three times more likely to cooperate in response to the local whistle than to the foreign trill. Mozambican birds were almost twice as likely to respond to the local trill as to the foreign whistle. The calls themselves may have been shaped by each people's way of life. The Cambridge team suggests the Hadza whistle sounds like a bird, which is less likely to frighten the animals they hunt, while the loud Yao call may help warn off elephants and buffalo. Both ideas are offered as possibilities.",
+          "Wood described the partnership as the kind that should produce long-lasting, 'sticky' traditions on both sides."
+        ]
+      },
+      {
+        "heading": "What the honey is worth",
+        "body": [
+          "For the people involved this is no curiosity. Wild honey can provide up to a fifth of the calories eaten by honey-hunting peoples, according to the Cambridge team. Among the Hadza, a 2014 study found that honeyguides raised the rate at which hunters found bees' nests by 560 per cent, and that roughly a tenth of the Hadza diet over a year came with a honeyguide's help.",
+          "The partnership is also old in the written record. The Cambridge team notes that it was recorded in print as early as 1588, when a Portuguese missionary in what is now Mozambique saw a bird slipping into his church to nibble the wax candles: the same appetite that brings honeyguides to the hunters' discarded comb.",
+          "The pay-off is reliable for the hunters too. In the 2016 study, three-quarters of the searches in which a honeyguide did the guiding ended with the people finding at least one bees' nest."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Reciprocal signaling in honeyguide-human mutualism",
+        "author": "Claire N. Spottiswoode, Keith Begg and Colleen Begg (2016)",
+        "note": "Science, the original playback experiment in Mozambique.",
+        "url": "https://doi.org/10.1126/science.aaf4885"
+      },
+      {
+        "title": "Culturally determined interspecies communication between humans and honeyguides",
+        "author": "Claire N. Spottiswoode and Brian M. Wood (2023)",
+        "note": "Science, the Hadza and Yao comparison.",
+        "url": "https://doi.org/10.1126/science.adh4129"
+      },
+      {
+        "title": "The fallacy, fact, and fate of guiding behavior in the greater honeyguide",
+        "author": "W. R. J. Dean, W. R. Siegfried and I. A. W. Macdonald (1990)",
+        "note": "Conservation Biology. The paper that took apart the honey badger story.",
+        "url": "https://doi.org/10.1111/j.1523-1739.1990.tb00272.x"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "myth",
+    "heading": "The badger that never followed",
+    "body": [
+      "A popular account says the honeyguide's real partner is the honey badger, and that people merely borrowed a partnership the bird evolved with an animal. The evidence for that is close to nil. According to Ed Yong's account of the research, the story goes back to the naturalist Anders Sparrman in 1785, who heard it from local people and never saw it himself.",
+      "In 1990 the ornithologists Dean, Siegfried and Macdonald reviewed the claim and found that no biologist or naturalist had ever observed a honeyguide leading a honey badger to a hive. Honey badgers are largely nocturnal, see and hear poorly, and are poor climbers. Dean played honeyguide calls to three badgers and none responded. Spottiswoode has said one widely shared video was a set-up with a stuffed honeyguide and a tame badger."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: trust the human partnership, which has been measured in two countries, and treat the honey badger version as folklore until someone records it honestly."
+  },
+  "quiz": [
+    {
+      "question": "What did playing the Yao 'brrr-hm' call do in the 2016 experiment in Mozambique?",
+      "options": [
+        "It doubled the chance of being guided by a honeyguide, from 33 to 66 per cent",
+        "It drove honeyguides away from the hunters",
+        "It made no difference compared with spoken words",
+        "It attracted honey badgers to the bees' nests"
+      ],
+      "answer": 0,
+      "explain": "Compared with arbitrary words and another bird's call, the brrr-hm raised the chance of being guided from 33 to 66 per cent, and of being shown a nest from 16 to 54 per cent."
+    },
+    {
+      "question": "What is mutualism?",
+      "options": [
+        "A relationship between two species in which both benefit",
+        "A relationship in which one species gains at another's expense",
+        "The training of a wild animal to work for people",
+        "Competition between two species for the same food"
+      ],
+      "answer": 0,
+      "explain": "The honeyguide finds the nest, which people open with smoke and axes. People take the honey and the bird eats the wax and larvae, so both come out ahead."
+    }
+  ],
+  "sources": [
+    {
+      "title": "University of Cambridge, 'How humans and wild birds collaborate to get precious resources of honey and wax' (July 2016)",
+      "url": "https://www.cam.ac.uk/research/news/how-humans-and-wild-birds-collaborate-to-get-precious-resources-of-honey-and-wax"
+    },
+    {
+      "title": "AAAS / EurekAlert, news release on Spottiswoode et al., 'Reciprocal signaling in honeyguide-human mutualism' (July 2016)",
+      "url": "https://www.eurekalert.org/news-releases/597547"
+    },
+    {
+      "title": "C. N. Spottiswoode, K. Begg and C. Begg, 'Reciprocal signaling in honeyguide-human mutualism', Science (2016)",
+      "url": "https://doi.org/10.1126/science.aaf4885"
+    },
+    {
+      "title": "Traci Watson, National Geographic (July 2016), on the honeyguide experiment in Niassa",
+      "url": "https://www.nationalgeographic.com/animals/article/honey-bees-africa-animals-science-birds"
+    },
+    {
+      "title": "Purbita Saha and Claire Spottiswoode, 'Meet the Greater Honeyguide, the Bird That Understands Humans', Audubon (August 2016)",
+      "url": "https://www.audubon.org/magazine/meet-greater-honeyguide-bird-understands-humans"
+    },
+    {
+      "title": "University of Cambridge, 'Successful honey-hunters know how to communicate with wild birds' (December 2023)",
+      "url": "https://www.cam.ac.uk/stories/human-honeyguide-communication"
+    },
+    {
+      "title": "UCLA Newsroom, 'Wild birds lead people to honey, learn from them' (December 2023)",
+      "url": "https://newsroom.ucla.edu/releases/wild-birds-lead-people-to-honey-learn-from-them"
+    },
+    {
+      "title": "NPR, 'Looking for honey? This African bird will heed your call and take you there' (December 2023)",
+      "url": "https://www.npr.org/sections/goatsandsoda/2023/12/07/1217800692/african-honeyguide-bird-calls-honey-human-cultural-evolution"
+    },
+    {
+      "title": "C. N. Spottiswoode and B. M. Wood, 'Culturally determined interspecies communication between humans and honeyguides', Science (2023)",
+      "url": "https://doi.org/10.1126/science.adh4129"
+    },
+    {
+      "title": "Ed Yong, 'Lies, damned lies, and honey badgers', Discover (September 2011)",
+      "url": "https://www.discovermagazine.com/planet-earth/lies-damned-lies-and-honey-badgers"
+    },
+    {
+      "title": "W. R. J. Dean, W. R. Siegfried and I. A. W. Macdonald, 'The fallacy, fact, and fate of guiding behavior in the greater honeyguide', Conservation Biology 4 (1990)",
+      "url": "https://doi.org/10.1111/j.1523-1739.1990.tb00272.x"
+    }
+  ]
+}
