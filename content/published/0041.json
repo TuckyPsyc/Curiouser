@@ -1,0 +1,120 @@
+{
+  "id": 41,
+  "date": "2026-12-13",
+  "topic": "Health & Medicine",
+  "title": "The Navy That Changed Its Rice",
+  "concept": "Deficiency disease",
+  "teaser": "In the 1880s a Japanese naval doctor stopped beriberi by changing what sailors ate, decades before anyone knew why it worked.",
+  "readingMinutes": 3,
+  "story": [
+    "On 19 December 1882 the Japanese training ship Ryujo sailed from Shinagawa with 376 men aboard, bound for New Zealand, Chile, Peru and Hawaii. By the time she reached Hawaii so many of the crew were unfit that she had to stop there. When she finally came home in October 1883, 169 men had gone down with beriberi. Twenty-five of them had died.",
+    "Beriberi was the Japanese navy’s worst enemy in peacetime. In 1880, by one count, one sailor in every three caught it. Kanehiro Takaki, a navy medical officer since 1872, had spent five years training at St Thomas’ Hospital in London. Back in Japan he noticed who fell ill. The officers, who ate varied meals with meat, rarely did. The ordinary sailors, who ate little but white rice, were the ones it struck.",
+    "Takaki decided the fault lay in the diet, and he persuaded the authorities to let him test it. In 1884 a second training ship, the Tsukuba, was sent on the Ryujo’s course with a new, protein-rich menu. She sailed on 3 February 1884 with 333 men and came back that November. Fourteen of them caught beriberi and none died. The fourteen, Takaki reported, had not been eating the new menu.",
+    "Sailors were not keen on the change. Some reportedly sneaked bread out of the galley and threw it overboard, so barley was mixed into the rice instead. It worked. Navy figures show beriberi falling from about 23 per cent of personnel in 1883 to well under 1 per cent in 1885, and to no cases at all in 1887.",
+    "This is a deficiency disease: an illness caused not by a germ or a poison but by something missing from what we eat. Takaki had the cure but not the reason. He believed sailors lacked protein. In fact beriberi is caused by a shortage of vitamin B1, thiamine, something nobody could name in 1884. Christiaan Eijkman, whose work in Batavia helped track the cause down, won a Nobel Prize in 1929. Takaki, made a baron in 1905, was remembered in Japan as the Barley Baron.",
+    "A treatment can be shown to work long before anyone understands it. Takaki protected the navy’s sailors with a careful comparison and a wrong theory, and the comparison is the part that stood."
+  ],
+  "takeaway": "A deficiency disease is caused by something missing from the diet. Kanehiro Takaki stopped beriberi in the Japanese navy by changing sailors’ food in the 1880s, decades before it was traced to a lack of vitamin B1.",
+  "recall": {
+    "question": "At a 1971 refugee camp at Bangaon, families gave cholera patients a drink from cups instead of waiting for drips. What was the treatment called, and why did it work?",
+    "answer": "Oral rehydration therapy: a measured solution of water, salt and sugar, because sugar helps the gut absorb salt and, with it, water.",
+    "fromIssue": 20
+  },
+  "rabbitHole": {
+    "title": "A theory built on nitrogen",
+    "intro": "Takaki’s cure came with a theory, a war of words with the army, and a table that turned out not to be where everyone thought it was.",
+    "levels": [
+      {
+        "heading": "Counting the nitrogen",
+        "body": [
+          "Takaki framed the problem in the chemistry of his day. He measured the ratio of nitrogen, standing in for protein, to carbon in sailors’ meals. For a healthy adult he put the right ratio at about 1 to 15.5. Sailors’ diets, he found, ran anywhere from 1 to 17 to 1 to 32, and a ratio worse than 1 to 28 almost always went with beriberi.",
+          "On the Ryujo the meals had been about 1 to 28 for sailors, 1 to 25 for petty officers and 1 to 20 for officers, a gradient that matched who fell ill. The sick men recovered when meat and vegetables were taken on board. For the Tsukuba he aimed at 1 to 15.",
+          "His numbers pointed in the right direction for the wrong reason. The richer diet did carry more protein, but the part that mattered was a vitamin he had no way to measure."
+        ]
+      },
+      {
+        "heading": "The army goes its own way",
+        "body": [
+          "The navy’s rules did not bind the army, whose medical leaders were not persuaded. In the historian Alexander Bay’s account, the army’s medical bureau stuck with white rice, and the cost showed in wartime.",
+          "During the war with China in 1894 and 1895, the army recorded more than 30,000 cases of beriberi and close to 2,000 deaths from it. The navy, according to the same account, had not a single case. In Taiwan in 1895, army figures show 21,087 cases and 2,104 deaths, an incidence of about 90 per cent.",
+          "From 1896 the army doctor Toki Yorinori began adding barley to rations there. The argument between the two services’ doctors ran on for years, and it was as much about medical authority, and who had the right to decide, as about rice."
+        ]
+      },
+      {
+        "heading": "The missing table",
+        "body": [
+          "In May 1906 Takaki returned to St Thomas’ to give three lectures on keeping the Japanese navy and army healthy. They were printed in The Lancet the same year.",
+          "When Sugiyama and Seita went back to them for the James Lind Library, an archive of the history of fair tests of treatments, they found something odd. In the second lecture Takaki says he was greatly satisfied with the results shown in Table I. No Table I appears in any of the three published lectures. The table familiar to Japanese readers was added in a translation published in 1985.",
+          "None of this undoes the result: the navy’s own yearly figures tell the same story. It is a reminder that even a famous number has a paper trail, and that it is worth following."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Kanehiro Takaki and the control of beriberi in the Japanese Navy",
+        "author": "Y. Sugiyama and A. Seita (2013)",
+        "note": "Journal of the Royal Society of Medicine 106, 332-334; also on the James Lind Library.",
+        "url": "https://www.jameslindlibrary.org/articles/kanehiro-takaki-and-the-control-of-beriberi-in-the-japanese-navy/"
+      },
+      {
+        "title": "Beriberi, Military Medicine, and Medical Authority in Prewar Japan",
+        "author": "Alexander R. Bay (2008)",
+        "note": "Japan Review 20, 111-156. The army’s side of the story and the long quarrel.",
+        "url": "https://nichibun.repo.nii.ac.jp/record/227/files/JN2004.pdf"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "The sceptics had a point",
+    "body": [
+      "Takaki’s army critics were not simply obstinate. Ishiguro Tadanori of the army’s medical bureau objected that a single year’s statistics were not enough. The army doctor Mori Rintaro, better known as the novelist Mori Ogai, called the reasoning post hoc ergo propter hoc: things improved after the diet changed, so the diet was credited. As method, both objections were fair. The two ships sailed in different years, nobody was allocated at random, and Takaki’s own explanation, a shortage of protein, was wrong.",
+      "Where the critics went wrong was in what they did next. Mori’s own small feeding tests in 1890 favoured white rice, and the army held to it while beriberi spread through its ranks. The cause was later pinned down to a lack of thiamine, and that is not disputed today."
+    ],
+    "confidence": "Settled",
+    "verdict": "Where that leaves you: be sceptical of a single before-and-after comparison, but when results keep holding up year after year, don’t let a missing explanation stop you acting on them."
+  },
+  "quiz": [
+    {
+      "question": "How did the Tsukuba’s 1884 voyage test Takaki’s idea?",
+      "options": [
+        "It followed the Ryujo’s course with a new, protein-rich menu, and beriberi almost vanished",
+        "It carried twice as many doctors as the Ryujo had",
+        "It sailed only in cold waters, away from tropical diseases",
+        "It fed half the crew vitamin B1 tablets and half none"
+      ],
+      "answer": 0,
+      "explain": "The Ryujo had 169 cases and 25 deaths. On the same course with the new menu, the Tsukuba had 14 cases and no deaths, among men who hadn’t eaten the new food."
+    },
+    {
+      "question": "What makes beriberi a deficiency disease?",
+      "options": [
+        "It is caused by something missing from the diet, in this case vitamin B1",
+        "It is caused by a germ carried in stored rice",
+        "It is caused by poison from spoiled meat",
+        "It is passed from sailor to sailor in crowded ships"
+      ],
+      "answer": 0,
+      "explain": "Beriberi comes from a lack of thiamine, vitamin B1. Takaki stopped it by changing the food, though he wrongly thought protein was what sailors lacked."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Y. Sugiyama and A. Seita, ‘Kanehiro Takaki and the control of beriberi in the Japanese Navy’, James Lind Library (2013)",
+      "url": "https://www.jameslindlibrary.org/articles/kanehiro-takaki-and-the-control-of-beriberi-in-the-japanese-navy/"
+    },
+    {
+      "title": "Y. Sugiyama and A. Seita, same article, Journal of the Royal Society of Medicine 106 (2013), 332-334, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3725862"
+    },
+    {
+      "title": "Alexander R. Bay, ‘Beriberi, Military Medicine, and Medical Authority in Prewar Japan’, Japan Review 20 (2008), 111-156",
+      "url": "https://nichibun.repo.nii.ac.jp/record/227/files/JN2004.pdf"
+    },
+    {
+      "title": "‘Takaki Kanehiro’, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Takaki_Kanehiro"
+    }
+  ],
+  "spare": true
+}

@@ -1,14 +1,28 @@
 {
-  "issue": "spare",
+  "issue": 41,
   "verdict": "fixed",
   "by": "fact-checker",
   "at": "2026-12-13T05:52:00Z",
-  "sha256": "35b4f1d5d352adabf39e5352a9096ace8b1ab2abff2f2f40e56b4972f770ba0e",
-  "summary": "One small correction: the first author of the James Lind Library article is Yoshifumi Sugiyama (Y. Sugiyama), not K. Sugiyama. I fixed it in all three places. Everything else checked out, including every figure for the two voyages, the navy and army beriberi numbers, and the missing Table I.",
-  "claims": { "checked": 56, "confirmed": 55, "corrected": 1, "removed": 0 },
-  "links": { "checked": 4, "working": 4, "replaced": 0, "removed": 0 },
-  "lookingGlass": { "rating": "Settled", "fair": true },
-  "quiz": { "sound": true },
+  "summary": "One small correction: the first author of the James Lind Library article is Yoshifumi Sugiyama (Y. Sugiyama), not K. Sugiyama. I fixed it in all three places. Everything else checked out, including every figure for the two voyages, the navy and army beriberi numbers, and the missing Table I. (Checked as the spare on 2026-12-13; written 2026-12-13; used on 2026-12-13 because today's story (No. 40) was held.)",
+  "claims": {
+    "checked": 56,
+    "confirmed": 55,
+    "corrected": 1,
+    "removed": 0
+  },
+  "links": {
+    "checked": 4,
+    "working": 4,
+    "replaced": 0,
+    "removed": 0
+  },
+  "lookingGlass": {
+    "rating": "Settled",
+    "fair": true
+  },
+  "quiz": {
+    "sound": true
+  },
   "changes": [
     {
       "where": "rabbit hole, further reading (Sugiyama and Seita)",
@@ -39,5 +53,11 @@
     "Wikipedia gives 16 Tsukuba cases. Sugiyama and Seita give 14, as the story does.",
     "The bread thrown overboard and the switch to barley both come from Bay (pp. 116 and 120). Mori's 1890 tests on six men, Ishiguro's 'one year' objection and Mori's 'post hoc ergo propter hoc' are also in Bay (pp. 117–120).",
     "Nothing in the spare depends on when it is read. The recall question matches No. 20."
-  ]
+  ],
+  "fromSpare": {
+    "written": "2026-12-13",
+    "checked": "2026-12-13T05:52:00Z",
+    "used": "2026-12-13",
+    "why": "today's story (No. 40) was held"
+  }
 }

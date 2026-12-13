@@ -1,5 +1,6 @@
 {
-  "written": "2026-12-13",
+  "id": 41,
+  "date": "2026-12-13",
   "topic": "Health & Medicine",
   "title": "The Navy That Changed Its Rice",
   "concept": "Deficiency disease",
@@ -114,5 +115,6 @@
       "title": "'Takaki Kanehiro', Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Takaki_Kanehiro"
     }
-  ]
+  ],
+  "spare": true
 }

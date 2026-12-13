@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-12T05:44:06.336Z",
+  "updated": "2026-12-13T05:51:19.918Z",
   "issues": [
+    {
+      "id": 41,
+      "date": "2026-12-13",
+      "topic": "Health & Medicine",
+      "title": "The Navy That Changed Its Rice",
+      "concept": "Deficiency disease",
+      "teaser": "In the 1880s a Japanese naval doctor stopped beriberi by changing what sailors ate, decades before anyone knew why it worked.",
+      "readingMinutes": 3
+    },
     {
       "id": 39,
       "date": "2026-12-12",
