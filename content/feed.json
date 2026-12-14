@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-13T05:51:19.918Z",
+  "updated": "2026-12-14T05:50:50.717Z",
   "issues": [
+    {
+      "id": 43,
+      "date": "2026-12-14",
+      "topic": "Nature",
+      "title": "Two Warblers That Ignore Each Other",
+      "concept": "Ring species",
+      "teaser": "In the forests of central Siberia two small warblers live side by side and never pair. Around the Tibetan Plateau, their ancestors are joined.",
+      "readingMinutes": 3
+    },
     {
       "id": 41,
       "date": "2026-12-13",

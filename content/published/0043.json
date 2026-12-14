@@ -1,5 +1,6 @@
 {
-  "written": "2026-12-14",
+  "id": 43,
+  "date": "2026-12-14",
   "topic": "Nature",
   "title": "Two Warblers That Ignore Each Other",
   "concept": "Ring species",
@@ -8,41 +9,41 @@
   "story": [
     "In the forests of central Siberia live two kinds of small, greenish songbird. To a casual eye they are much alike. Look closely and the western form, viridanus, has a single pale bar on each wing, while the eastern form, plumbeitarsus, has two. They sing different songs. Where their ranges meet, they live side by side without interbreeding. By the usual test, they behave as two species.",
     "In 1938 Ticehurst, who described six subspecies of the greenish warbler, Phylloscopus trochiloides, proposed an odd explanation. The two Siberian forms, he suggested, were connected by a long chain of populations running south, around both sides of the Tibetan Plateau and through the Himalayas. The plateau itself, treeless and unsuited to the birds, sat in the middle like the hole in a ring.",
-    "Decades later the biologist Darren Irwin, working with Trevor Price at the University of California, San Diego, and Staffan Bensch at Lund University in Sweden, set out to test the idea. They recorded songs around the ring and played recordings to wild males. A male greenish warbler will respond aggressively to a song it recognises as its own kind's, and usually ignore one from a distant population. The two Siberian forms did not recognise each other's songs. Yet around the southern side of the ring the songs changed gradually, with no sharp break anywhere. The team published the work in Nature in January 2001 as 'Speciation in a ring'.",
+    "Decades later the biologist Darren Irwin, working with Trevor Price at the University of California, San Diego, and Staffan Bensch at Lund University in Sweden, set out to test the idea. They recorded songs around the ring and played recordings to wild males. A male greenish warbler will respond aggressively to a song it recognises as its own kind’s, and usually ignore one from a distant population. The two Siberian forms did not recognise each other’s songs. Yet around the southern side of the ring the songs changed gradually, with no sharp break anywhere. The team published the work in Nature in January 2001 as ‘Speciation in a ring’.",
     "This is a ring species: a chain of populations wrapped around a barrier, in which each population can breed with its neighbours, but the two ends, where they finally meet, have become different enough that they do not. The usual explanation for the warblers is that they were once confined to the south. They then spread north along two routes, east and west of the plateau, changing as they went. When the two fronts met in Siberia, they no longer treated each other as mates.",
-    "Most of the time, evolution's splitting of one species into two happens too slowly to watch. A ring species lays the stages out across a map instead of across time. Walk the ring, and you pass from one species into another without ever crossing a clear line."
+    "Most of the time, evolution’s splitting of one species into two happens too slowly to watch. A ring species lays the stages out across a map instead of across time. Walk the ring, and you pass from one species into another without ever crossing a clear line."
   ],
-  "takeaway": "A ring species is a chain of populations around a barrier in which neighbours interbreed but the two ends, where they meet, do not. The greenish warbler's ring around the Tibetan Plateau has been called the most convincing case.",
+  "takeaway": "A ring species is a chain of populations around a barrier in which neighbours interbreed but the two ends, where they meet, do not. The greenish warbler’s ring around the Tibetan Plateau has been called the most convincing case.",
   "recall": {
     "question": "In 1856 a naturalist crossed the short strait from Bali to Lombok and found the birds of a different continent. What is the boundary he traced called, and why does it exist?",
-    "answer": "Wallace's Line: Asian animals give way to Australian ones there, because deep water kept two separate histories of life apart.",
+    "answer": "Wallace’s Line: Asian animals give way to Australian ones there, because deep water kept two separate histories of life apart.",
     "fromIssue": 10
   },
   "rabbitHole": {
     "title": "Circles, gulls and songs",
-    "intro": "The idea of a ring species is older than the warbler study, and the warblers' songs hold a clue to how the ring was made.",
+    "intro": "The idea of a ring species is older than the warbler study, and the warblers’ songs hold a clue to how the ring was made.",
     "levels": [
       {
         "heading": "An old idea with a long name",
         "body": [
           "The ring model did not begin with the warblers. According to A. Helbig, writing in the journal Heredity in 2005, it goes back to the German biologists Bernhard Rensch and Geyr von Schweppenburg. Geyr looked at the herring gull group, whose populations circle the North Pole.",
-          "Ernst Mayr was the first to set the idea out clearly as an alternative to the usual route to new species. The usual route is that a population is split by a barrier, such as a sea or a mountain range, and the two halves drift apart in isolation. Mayr called the alternative 'speciation by circular overlap': the populations stay connected all the way round, and the split shows only where the ends of the chain meet.",
+          "Ernst Mayr was the first to set the idea out clearly as an alternative to the usual route to new species. The usual route is that a population is split by a barrier, such as a sea or a mountain range, and the two halves drift apart in isolation. Mayr called the alternative ‘speciation by circular overlap’: the populations stay connected all the way round, and the split shows only where the ends of the chain meet.",
           "That difference is the whole point. A true ring would show that new species can form without any complete break in contact."
         ]
       },
       {
         "heading": "Songs that grow longer northwards",
         "body": [
-          "The warblers' songs change in a pattern. In the south of the ring, the songs are simple. Moving north along either side of the plateau, they become longer and more complex.",
+          "The warblers’ songs change in a pattern. In the south of the ring, the songs are simple. Moving north along either side of the plateau, they become longer and more complex.",
           "Yet by the time the western and eastern birds met in Siberia, the songs of viridanus and plumbeitarsus were distinctly different, while those around the southern side still changed gradually from one population to the next.",
-          "Song is part of how these birds recognise their own kind. A bird that does not recognise another's song as its own kind's is unlikely to pair with it. That is why the playback experiments were such a direct test: they asked the birds themselves which populations counted as one of their own. Helbig suggested that selection on song might be one of the things that makes the warbler case unusual."
+          "Song is part of how these birds recognise their own kind. A bird that does not recognise another’s song as its own kind’s is unlikely to pair with it. That is why the playback experiments were such a direct test: they asked the birds themselves which populations counted as one of their own. Helbig suggested that selection on song might be one of the things that makes the warbler case unusual."
         ]
       },
       {
         "heading": "A ring nine thousand kilometres round",
         "body": [
-          "The warbler ring runs about 9,000 kilometres around the Tibetan Plateau. The plateau at its centre is treeless, so the birds' range runs round it rather than across it. Writing in 2005, Helbig called the greenish warbler the most convincing case yet found in support of the ring species model.",
-          "Helbig pointed to a second feature that may set the warblers apart: a geographic bottleneck in the southern section of the ring, where the birds' range narrows. A narrow neck like that can slow the flow of genes around a ring without stopping it.",
+          "The warbler ring runs about 9,000 kilometres around the Tibetan Plateau. The plateau at its centre is treeless, so the birds’ range runs round it rather than across it. Writing in 2005, Helbig called the greenish warbler the most convincing case yet found in support of the ring species model.",
+          "Helbig pointed to a second feature that may set the warblers apart: a geographic bottleneck in the southern section of the ring, where the birds’ range narrows. A narrow neck like that can slow the flow of genes around a ring without stopping it.",
           "Some questions were still open when he wrote. One is whether reinforcement, the process by which natural selection strengthens the barrier to mating where two diverging forms meet, helped make the Siberian birds so choosy. That, he wrote, remained to be studied."
         ]
       }
@@ -78,7 +79,7 @@
   },
   "quiz": [
     {
-      "question": "How did Darren Irwin's team test whether the two Siberian warblers treated each other as their own kind?",
+      "question": "How did Darren Irwin’s team test whether the two Siberian warblers treated each other as their own kind?",
       "options": [
         "They played recorded songs to wild males and watched whether they responded",
         "They moved birds from one end of the ring to the other",
@@ -86,7 +87,7 @@
         "They bred the two forms together in captivity"
       ],
       "answer": 0,
-      "explain": "Males respond aggressively to songs they recognise as their own kind's. The two Siberian forms did not recognise each other's songs."
+      "explain": "Males respond aggressively to songs they recognise as their own kind’s. The two Siberian forms did not recognise each other’s songs."
     },
     {
       "question": "What makes a set of populations a ring species?",
@@ -102,24 +103,25 @@
   ],
   "sources": [
     {
-      "title": "Irwin Lab, University of British Columbia, 'The Greenish Warbler Ring Species'",
+      "title": "Irwin Lab, University of British Columbia, ‘The Greenish Warbler Ring Species’",
       "url": "https://www.zoology.ubc.ca/~irwin/irwinlab/the-greenish-warbler-ring-species/"
     },
     {
-      "title": "University of California, San Diego, news release on Irwin, Bensch and Price, 'Speciation in a ring', Nature (2001)",
+      "title": "University of California, San Diego, news release on Irwin, Bensch and Price, ‘Speciation in a ring’, Nature (2001)",
       "url": "https://biology.ucsd.edu/about/news/article_011701.html"
     },
     {
-      "title": "A. Helbig, 'Evolutionary genetics: A ring of species', Heredity 95 (2005), 113-114",
+      "title": "A. Helbig, ‘Evolutionary genetics: A ring of species’, Heredity 95 (2005), 113-114",
       "url": "https://www.nature.com/articles/6800679"
     },
     {
-      "title": "M. Alcaide et al., 'Genomic divergence in a ring species complex', Nature 511 (2014), abstract via NASA ADS",
+      "title": "M. Alcaide et al., ‘Genomic divergence in a ring species complex’, Nature 511 (2014), abstract via NASA ADS",
       "url": "https://ui.adsabs.harvard.edu/abs/2014Natur.511...83A"
     },
     {
-      "title": "University of British Columbia, 'Researchers remap the epic evolution of a ring species through central Asia' (2014)",
+      "title": "University of British Columbia, ‘Researchers remap the epic evolution of a ring species through central Asia’ (2014)",
       "url": "https://science.ubc.ca/news/researchers-remap-epic-evolution-%E2%80%98ring-species%E2%80%99-through-central-asia-0"
     }
-  ]
+  ],
+  "spare": true
 }
