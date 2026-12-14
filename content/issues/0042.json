@@ -1,0 +1,120 @@
+{
+  "id": 42,
+  "date": "2026-12-14",
+  "topic": "Economics",
+  "title": "The Famine With Rice in the Fields",
+  "concept": "The entitlement approach to famine",
+  "teaser": "Millions died in Bengal in 1943. Decades later Amartya Sen argued the region had not run out of food. People had lost the means to buy it.",
+  "readingMinutes": 3,
+  "story": [
+    "On 16 October 1942 a cyclone struck Midnapur, on the coast of western Bengal. It flooded more than 3,200 square kilometres of Midnapore and the 24 Parganas, killed about 14,000 people and destroyed an estimated 12 million rupees' worth of rice, some still in the fields and some in store. News of it took nearly a fortnight to reach a senior minister.",
+    "Bengal was already under strain. Rice imports from Burma had been lost to the war. Fearing a Japanese invasion, the authorities ran a denial policy and impounded 66,653 boats, damaging the livelihoods of fishermen and boatmen. War spending poured money into the region, and food prices climbed. In Calcutta rice cost about 10 rupees a maund in November 1942 and twice that five months later. During 1943 black-market rice reached 40 rupees a maund in Calcutta and as much as 80 in parts of east Bengal.",
+    "The people who died were mostly those who had to buy their food. Landless labourers were paid wages set by custom, which did not rise with prices: in some areas, what a day's wage would buy in rice fell by two-thirds within a few months. Fishermen lost their boats, and the price of fish fell against the price of rice. Peasants who grew their own rice fared better, and city dwellers in Calcutta were protected by subsidised rations. Estimates of the dead run as high as three million.",
+    "In 1981 the economist Amartya Sen published Poverty and Famines, and in it he went back to the numbers. By his reckoning, food output in Bengal in 1943 was only slightly below that of 1942, and higher, both in total and per head, than in 1941, which had been no famine year. Sen argued that Bengal held enough food to feed everyone. What collapsed was people's ability to get it.",
+    "This is the entitlement approach to famine. It asks not how much food a country has but what each person can command: what they grow, what they own, and what their labour or goods will buy. A famine happens when large numbers of people find that what they have no longer exchanges for enough food to stay alive. It can happen with full granaries, if wages stand still while prices race.",
+    "The idea moved famine study away from crop counts and towards wages, prices and who is protected. A national harvest figure can look reassuring while whole trades starve."
+  ],
+  "takeaway": "The entitlement approach says famine is about who can get food, not only how much food exists. Amartya Sen argued that in Bengal in 1943 people starved because their wages and goods stopped buying enough rice.",
+  "recall": {
+    "question": "Kenya's M-Pesa began in 2005 as a trial for repaying small loans by phone. What did it become, and what is the idea called?",
+    "answer": "Mobile money: users treated it as a wallet, keeping and sending money as a balance on a phone and cashing in and out at local shops.",
+    "fromIssue": 33
+  },
+  "rabbitHole": {
+    "title": "Rice, debts and walls",
+    "intro": "Sen's idea came with a vocabulary of its own, and the famine left traces in debts, land sales and the rules of trade between provinces.",
+    "levels": [
+      {
+        "heading": "What an entitlement is",
+        "body": [
+          "In Sen's framework, a person starts with an endowment: land, animals, tools, or simply the ability to work. Their exchange entitlement is the set of alternative bundles of goods they can obtain by trading what they have. Labour is traded for wages, fish for rice, a goat for grain.",
+          "Famine, on this view, comes when many people's exchange entitlements collapse at once, so that what they own or earn no longer buys enough food to survive. That can happen because harvests fail, but also because prices rise faster than wages, or because the thing a group sells loses its value.",
+          "Sen applied the same lens beyond Bengal. In Ethiopia and the Sahel, pastoralists lost animals, and the animals they still had fetched less grain than before. In his review in the London Review of Books, the economist Vijay Joshi praised the book but warned that the approach risked being too comprehensive to be useful without sharpening."
+        ]
+      },
+      {
+        "heading": "A famine written in debt",
+        "body": [
+          "The economic historian Cormac Ó Gráda, revisiting the famine in 2010, gathered evidence of how deep the damage went. In 1943 alone there were 1.7 million land transfers in Bengal, and 22.9 per cent of families sold or mortgaged paddy land. Most sellers were smallholders who normally relied on agricultural labour.",
+          "Debt spread through every group. In the survey figures he cites, the share of families in debt rose from 29.8 per cent to 56.9 per cent between 1943 and 1944. Among agricultural labourers it rose from 21.8 to 50.5 per cent, and among cultivators from 34.6 to 61.7 per cent. No group, he concluded, seemed to have been immune.",
+          "The worst of the dying was not where the cyclone struck. Drawing on the demographer Arup Maharatna's estimates, Ó Gráda notes that nearly two-thirds of the excess deaths between mid-1943 and mid-1944 came in east Bengal."
+        ]
+      },
+      {
+        "heading": "Markets with walls",
+        "body": [
+          "Food did not move freely between India's provinces in wartime, and Ó Gráda blames part of the price rise on what he calls the balkanisation of markets. In one seven-month stretch Bengal received 44,000 tons of rice against a planned 370,000.",
+          "The official maximum price of rice was 30 rupees a maund, but black-market prices ran far above it in 1943. Then prices fell back. By mid-January 1944 rice was about 22 rupees a maund, and after allowing for general inflation, the price in early 1944 was roughly what it had been two years before.",
+          "That pattern of a sharp spike and a fall matters for the entitlement story. Even if prices return to normal within a year, people whose wages could not keep up in the meantime may not live to see it."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Poverty and Famines: An Essay on Entitlement and Deprivation",
+        "author": "Amartya Sen (1981)",
+        "note": "The book that set out the entitlement approach, with Bengal in 1943 as a central case."
+      },
+      {
+        "title": "'Sufficiency and Sufficiency and Sufficiency': Revisiting the Bengal Famine of 1943-44",
+        "author": "Cormac Ó Gráda (2010)",
+        "note": "UCD Centre for Economic Research Working Paper WP10/21. Prices, debt, and a challenge to parts of Sen's account.",
+        "url": "https://www.ucd.ie/economics/t4media/WP10_21.pdf"
+      },
+      {
+        "title": "Colonial Biopolitics and the Great Bengal Famine of 1943",
+        "author": "Senjuti Mallik (2022)",
+        "note": "GeoJournal 88, 3205-3221. A survey of causes and explanations.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9735018"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "Was there really enough rice?",
+    "body": [
+      "Sen's claim that Bengal's food supply was close to normal has been strongly challenged. Writing in 1973, the scientist Padmanabhan argued that disease devastated the 1942 rice crop, writing that \"nothing as devastating as the Bengal epiphytotic of 1942 has been recorded\". Final forecasts for the main 1942 crop implied falls of more than half on 1941 in six western divisions, and a leading merchant put the 1943 shortfall at about a million tons. Ó Gráda concludes: \"There was a food availability problem, though its extent cannot be resolved with any accuracy.\" He also doubts that speculation and hoarding were the main cause, and puts more weight on the lack of political will to divert food from the war effort.",
+      "None of this overturns the idea that famine is about access as well as supply. The argument is over how much food Bengal really had, and so how well 1943 fits Sen's case."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: when a famine or shortage is in the news, ask both how much food there is and who can afford it, and be wary of anyone who says only one of those matters."
+  },
+  "quiz": [
+    {
+      "question": "According to the story, which people in Bengal fared better in 1943?",
+      "options": [
+        "Peasants who grew their own rice, and Calcutta dwellers on subsidised rations",
+        "Fishermen, because fish prices rose against rice",
+        "Landless labourers, because their wages doubled",
+        "Boatmen, who were paid to carry rice for the army"
+      ],
+      "answer": 0,
+      "explain": "Those who grew their own food or got cheap rations were shielded. Labourers on customary wages and fishermen whose boats were taken were hit hardest."
+    },
+    {
+      "question": "What does the entitlement approach say causes famine?",
+      "options": [
+        "People losing the ability to obtain food, through wages, goods or land, even when food exists",
+        "A harvest falling below what the population needs",
+        "Population growing faster than food production",
+        "Governments banning the sale of food"
+      ],
+      "answer": 0,
+      "explain": "Sen argued that Bengal had about as much food in 1943 as in 1941, yet millions died because their wages and goods stopped buying enough rice."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cormac Ó Gráda, ''Sufficiency and Sufficiency and Sufficiency': Revisiting the Bengal Famine of 1943-44', UCD Centre for Economic Research Working Paper WP10/21 (2010)",
+      "url": "https://www.ucd.ie/economics/t4media/WP10_21.pdf"
+    },
+    {
+      "title": "Vijay Joshi, 'Enough to Eat', review of Amartya Sen, Poverty and Famines, London Review of Books 3:21 (1981)",
+      "url": "https://www.lrb.co.uk/v03/n21/vijay-joshi/enough-to-eat"
+    },
+    {
+      "title": "Senjuti Mallik, 'Colonial Biopolitics and the Great Bengal Famine of 1943', GeoJournal 88 (2023), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9735018"
+    }
+  ]
+}
