@@ -1,0 +1,437 @@
+{
+  "made": "2026-12-14T06:23:38.299Z",
+  "from": "2026-12-07",
+  "to": "2026-12-13",
+  "stories": {
+    "written": 9,
+    "daysExpected": 7,
+    "daysWithNoStory": [],
+    "released": 7,
+    "held": 2,
+    "stillDrafts": 0,
+    "releasedUnchecked": 0,
+    "list": [
+      {
+        "id": 33,
+        "date": "2026-12-07",
+        "title": "The Pilot Nobody Used as Planned",
+        "topic": "Technology",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 4,
+        "problems": 0,
+        "claimsChecked": 58,
+        "linksChecked": 7
+      },
+      {
+        "id": 34,
+        "date": "2026-12-08",
+        "title": "The Letters Shaped Like Mouths",
+        "topic": "Language",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 62,
+        "linksChecked": 8
+      },
+      {
+        "id": 35,
+        "date": "2026-12-09",
+        "title": "The Scar on Onesimus's Arm",
+        "topic": "Health & Medicine",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 62,
+        "linksChecked": 7
+      },
+      {
+        "id": 36,
+        "date": "2026-12-10",
+        "title": "Ninety Pounds of Kelp",
+        "topic": "Science",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 1,
+        "problems": 0,
+        "claimsChecked": 56,
+        "linksChecked": 6
+      },
+      {
+        "id": 37,
+        "date": "2026-12-11",
+        "title": "The Mountain That Was Paid in Men",
+        "topic": "History",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 62,
+        "linksChecked": 10
+      },
+      {
+        "id": 38,
+        "date": "2026-12-12",
+        "title": "A Man Made in Mid-Air",
+        "topic": "Philosophy",
+        "status": "held",
+        "verdict": "held",
+        "by": "fact-checker",
+        "changes": 0,
+        "problems": 3,
+        "claimsChecked": 58,
+        "linksChecked": 8
+      },
+      {
+        "id": 39,
+        "date": "2026-12-12",
+        "title": "The Tail He Put Back",
+        "topic": "Mathematics",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 2,
+        "problems": 0,
+        "claimsChecked": 50,
+        "linksChecked": 9
+      },
+      {
+        "id": 40,
+        "date": "2026-12-13",
+        "title": "The Call That Brings the Bird",
+        "topic": "Nature",
+        "status": "held",
+        "verdict": "held",
+        "by": "fact-checker",
+        "changes": 0,
+        "problems": 4,
+        "claimsChecked": 62,
+        "linksChecked": 11
+      },
+      {
+        "id": 41,
+        "date": "2026-12-13",
+        "title": "The Navy That Changed Its Rice",
+        "topic": "Health & Medicine",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 56,
+        "linksChecked": 4
+      }
+    ]
+  },
+  "checks": {
+    "done": 8,
+    "pass": 0,
+    "fixed": 6,
+    "held": 2,
+    "corrections": 17,
+    "claimsChecked": 476,
+    "linksChecked": 61,
+    "openProblems": [],
+    "neverChecked": [],
+    "list": [
+      {
+        "id": 33,
+        "date": "2026-12-07",
+        "title": "The Pilot Nobody Used as Planned",
+        "topic": "Technology",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 4,
+        "problems": 0,
+        "claimsChecked": 58,
+        "linksChecked": 7
+      },
+      {
+        "id": 34,
+        "date": "2026-12-08",
+        "title": "The Letters Shaped Like Mouths",
+        "topic": "Language",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 62,
+        "linksChecked": 8
+      },
+      {
+        "id": 35,
+        "date": "2026-12-09",
+        "title": "The Scar on Onesimus's Arm",
+        "topic": "Health & Medicine",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 62,
+        "linksChecked": 7
+      },
+      {
+        "id": 36,
+        "date": "2026-12-10",
+        "title": "Ninety Pounds of Kelp",
+        "topic": "Science",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 1,
+        "problems": 0,
+        "claimsChecked": 56,
+        "linksChecked": 6
+      },
+      {
+        "id": 37,
+        "date": "2026-12-11",
+        "title": "The Mountain That Was Paid in Men",
+        "topic": "History",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 62,
+        "linksChecked": 10
+      },
+      {
+        "id": 38,
+        "date": "2026-12-12",
+        "title": "A Man Made in Mid-Air",
+        "topic": "Philosophy",
+        "status": "held",
+        "verdict": "held",
+        "by": "fact-checker",
+        "changes": 0,
+        "problems": 3,
+        "claimsChecked": 58,
+        "linksChecked": 8
+      },
+      {
+        "id": 40,
+        "date": "2026-12-13",
+        "title": "The Call That Brings the Bird",
+        "topic": "Nature",
+        "status": "held",
+        "verdict": "held",
+        "by": "fact-checker",
+        "changes": 0,
+        "problems": 4,
+        "claimsChecked": 62,
+        "linksChecked": 11
+      },
+      {
+        "id": 41,
+        "date": "2026-12-13",
+        "title": "The Navy That Changed Its Rice",
+        "topic": "Health & Medicine",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 56,
+        "linksChecked": 4
+      }
+    ]
+  },
+  "videos": {
+    "checkedStoriesThisWeek": 7,
+    "ofThoseWithAScript": 0,
+    "scriptsInAll": 6
+  },
+  "downloads": {
+    "total": 13,
+    "sinceLastReport": 1,
+    "lastReport": "2026-12-07",
+    "perRelease": [
+      {
+        "tag": "v1.0.6",
+        "published": "2026-11-09",
+        "downloads": 4,
+        "sinceLastReport": 1
+      },
+      {
+        "tag": "v1.0.5",
+        "published": "2026-11-08",
+        "downloads": 1,
+        "sinceLastReport": 0
+      },
+      {
+        "tag": "v1.0.4",
+        "published": "2026-11-08",
+        "downloads": 5,
+        "sinceLastReport": 0
+      },
+      {
+        "tag": "v1.0.3",
+        "published": "2026-11-08",
+        "downloads": 3,
+        "sinceLastReport": 0
+      }
+    ]
+  },
+  "automation": {
+    "runs": 89,
+    "failed": [
+      {
+        "workflow": "Checks",
+        "when": "2026-12-13T05:51:26Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/49073697135"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-13T05:51:21Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/49073690998"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-13T05:48:51Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/49073482669"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-13T05:02:06Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/49069575361"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-13T04:59:21Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/49069326198"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-12T05:44:14Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/48937802504"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-12T05:44:03Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/48937785599"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-12T05:01:03Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/48933883369"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-11T05:49:53Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/48723611689"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-11T04:55:28Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/48716832350"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-10T05:43:12Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/48481675068"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-10T04:56:11Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/48475698736"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-09T05:50:12Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/48239037503"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-09T04:55:46Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/48232134919"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-08T05:44:42Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/47996638940"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-08T04:57:04Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/47990428092"
+      }
+    ],
+    "byWorkflow": {
+      "Editor's desk": {
+        "runs": 73,
+        "failed": 0
+      },
+      "Checks": {
+        "runs": 16,
+        "failed": 16
+      }
+    },
+    "truncated": true
+  },
+  "pulls": {
+    "opened": [],
+    "merged": [],
+    "closedUnmerged": [],
+    "openNow": [
+      {
+        "number": 44,
+        "title": "Fix Checks: the save tests tripped over the real spare's verdict",
+        "openedDaysAgo": 9
+      },
+      {
+        "number": 22,
+        "title": "A 7:00 reminder that's true on every morning",
+        "openedDaysAgo": 29
+      }
+    ]
+  },
+  "tickets": {
+    "unchecked": 0,
+    "held": 2,
+    "noStory": 0,
+    "releasedByCarl": 0,
+    "list": [
+      {
+        "number": 48,
+        "kind": "held",
+        "title": "Held: No. 40 “The Call That Brings the Bird”",
+        "state": "open",
+        "closedAs": null
+      },
+      {
+        "number": 47,
+        "kind": "held",
+        "title": "Held: No. 38 “A Man Made in Mid-Air”",
+        "state": "open",
+        "closedAs": null
+      }
+    ]
+  },
+  "traffic": {
+    "views14Days": 3,
+    "visitors14Days": 3,
+    "clones14Days": 1465,
+    "cloners14Days": 435
+  },
+  "support": {
+    "waiting": 0,
+    "checked": "2026-12-14T06:16:00Z"
+  },
+  "allTime": {
+    "stories": 43,
+    "released": 40,
+    "checkedByFactChecker": 43
+  },
+  "unavailable": []
+}
