@@ -1,0 +1,53 @@
+{
+  "issue": 42,
+  "verdict": "held",
+  "by": "fact-checker",
+  "at": "2026-12-14T05:52:00Z",
+  "summary": "Held because too many figures don't match the sources, including the central one: Sen did not say Bengal's 1943 food supply was 'only slightly below 1942' (by his own index 1943 was well below the record year 1942; his comparison was with the five-year average and with 1941). Four other figures or quotations are wrong or overstated, and three can't be found in any source. Correcting paragraph 4 against Sen's actual figures, fixing the points below and cutting what can't be sourced would put it right.",
+  "claims": { "checked": 56, "confirmed": 45, "corrected": 0, "removed": 0 },
+  "links": { "checked": 3, "working": 3, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [],
+  "problems": [
+    {
+      "where": "story, paragraph 4",
+      "problem": "'Food output in Bengal in 1943 was only slightly below that of 1942' misstates Sen. In his 1981 analysis (Quarterly Journal of Economics, 'Ingredients of Famine Analysis', Table I, 1941 = 100) foodgrain availability was 131 in 1942 (a record year) and 111 in 1943, about 15 per cent lower. Sen's own comparison, as quoted on Wikipedia, is that 1943 supply was 'only about 5% lower than the average of the preceding five years' and '13% higher than in 1941' (the QJE article says at least 11 per cent). The 'higher than 1941, in total and per head' part is right. Sources: https://en.wikipedia.org/wiki/Bengal_famine_of_1943 ; https://www.nybooks.com/articles/2011/05/12/bengal-famine/"
+    },
+    {
+      "where": "Looking-Glass, paragraph 1",
+      "problem": "Padmanabhan's quotation is cut short without marking it. Ó Gráda (p. 31) gives it as 'nothing as devastating as the Bengal epiphytotic of 1942 has been recorded in plant pathological literature'. The words 'in plant pathological literature' limit the claim and should be kept."
+    },
+    {
+      "where": "Looking-Glass, paragraph 1",
+      "problem": "'Six western divisions' is wrong. Ó Gráda (p. 31) lists Burdwan, Bankura, Midnapur, Rajshahi, Rangpur and Malda, which include northern ones; he does not call them western. 'Six divisions' would be accurate."
+    },
+    {
+      "where": "rabbit hole, level 3, paragraph 1",
+      "problem": "'In one seven-month stretch Bengal received 44,000 tons of rice against a planned 370,000' compares seven months with a full year. Ó Gráda (p. 22): the plan envisaged 370,000 tons 'in the year beginning December 1942, whereas in the seven months from December 1942 it actually received 44,000 tons'."
+    },
+    {
+      "where": "story, paragraph 1",
+      "problem": "The cyclone figures conflict between sources. Mallik (the story's source) says it flooded 'over 3,200 square kilometers' and killed 14,000. Wikipedia says wind and rain 'damaged 3,200 square miles (8,300 km2)', floods covered about 400 square miles, and 14,500 died. The 3,200 figure looks like miles mistaken for kilometres. Safer: drop the area and say 'more than 14,000' died. The date and the fortnight before news reached a minister are confirmed (Ó Gráda p. 4)."
+    },
+    {
+      "where": "story, paragraph 2",
+      "problem": "'Impounded 66,653 boats' comes only from Mallik. Wikipedia says the Army confiscated about 45,000 boats, and Ó Gráda gives no count. 'Tens of thousands of boats' is supported by both."
+    },
+    {
+      "where": "story, paragraph 3",
+      "problem": "Not found in any source: that a day's wage in rice 'fell by two-thirds within a few months', and that 'the price of fish fell against the price of rice'. Sen does show steep falls in labourers' and fishermen's rice exchange rates, but I couldn't confirm these specific figures. Ó Gráda's Calcutta fish prices rose sharply in absolute terms. Cite Sen's tables or cut both."
+    },
+    {
+      "where": "story, paragraph 3",
+      "problem": "Smaller point: 'Estimates of the dead run as high as three million.' Mallik and Sen give 3 million, but Wikipedia gives a range of 0.8 to 3.8 million, with a scholarly consensus around 2.1 million (Ó Gráda). Something like 'Most estimates run from about two to three million' would be fairer."
+    }
+  ],
+  "notes": [
+    "Confirmed against Ó Gráda (2010): the cyclone date and the fortnight's delay; Calcutta rice at Rs 10 a maund in November 1942 and double five months later; Rs 40 black-market in Calcutta and Rs 80 in parts of east Bengal; Rs 30 maximum price, Rs 22 by mid-January 1944, real price in early 1944 about the level of two years before; 1.7 million land transfers and 22.9 per cent of families; all six debt figures; nearly two-thirds of excess deaths in east Bengal (Maharatna); 'balkanization' of markets; the merchant's one-million-ton shortfall; the quotation 'There was a food availability problem...' word for word; his view that lack of political will, not hoarding, was mainly responsible.",
+    "Confirmed against Joshi's LRB review: praise for the book, the 'too comprehensive' warning and the need for sharpening, and the Ethiopia and Sahel pastoralists. Sen's endowment and exchange-entitlement definitions match his 1981 article.",
+    "Mallik's GeoJournal article appeared online in December 2022 in volume 88 (2023 issue); the further reading says 2022 and the sources say 2023. Both are defensible.",
+    "Ó Gráda's 'No group seems to have been immune' is paraphrased, not quoted, so 'seemed' is fine.",
+    "Looking-Glass kind 'counter' is honest (Tauger and Ó Gráda dispute Sen's availability figures) and 'Well supported' for the access idea itself is fair. Recall question matches No. 33. Quiz is sound."
+  ]
+}
