@@ -1,0 +1,143 @@
+{
+  "written": "2026-12-15",
+  "topic": "Psychology",
+  "title": "The Night the Flood Didn't Come",
+  "concept": "Cognitive dissonance",
+  "teaser": "In 1954 a small group near Chicago waited for a spaceship to save them from a flood. Psychologists watched. The book they wrote became famous, and then the archives opened.",
+  "readingMinutes": 4,
+  "story": [
+    "In December 1954 a small group gathered at the home of Dorothy Martin in Oak Park, Illinois, near Chicago. Martin believed she received messages, through automatic writing, from beings on a planet called Clarion. The messages warned that before dawn on 21 December a flood would destroy the city and large parts of the United States and beyond. The faithful would be collected by spacecraft. On the night of 20 December they waited for a visitor who was to come at midnight and take them to it.",
+    "Not everyone in the room was a believer. The social psychologists Leon Festinger, Henry Riecken and Stanley Schachter, with paid observers, had joined the group to watch what would happen when the prophecy failed. Midnight came and went. In the early hours, at about 4.45, Martin produced a new message: 'The little group, sitting all night long, had spread so much light that God had saved the world from destruction.' That afternoon the group began ringing newspapers.",
+    "In 1956 the three psychologists published the story as When Prophecy Fails, with the names changed: Martin became 'Marian Keech', Chicago became 'Lake City'. It became one of the best-known case studies in psychology, and a showcase for an idea Festinger set out fully in his book A Theory of Cognitive Dissonance the following year.",
+    "Cognitive dissonance is the uncomfortable state of holding beliefs, or doing things, that do not fit together, and the pressure that discomfort creates to make them fit. Often the easiest way out is not to admit a mistake but to change a belief or add a new one. The book's claim was that the believers, having given up so much, did exactly that: rather than abandon their faith, they explained away the failure and began, with new urgency, to seek publicity and converts.",
+    "Decades later the independent scholar Thomas Kelly went through Festinger's papers at the University of Michigan. In 'Debunking When Prophecy Fails', published online in 2025 in the Journal of the History of the Behavioral Sciences, he reported that the group had actively proselytised well before the prophecy failed and quickly abandoned their beliefs afterwards. Riecken, known to the group as 'Brother Henry', had posed as a spiritual authority, and later admitted he had 'precipitated' the climactic events. Kelly also reported fabricated psychic messages. The leader recanted, and the group disbanded.",
+    "The theory of cognitive dissonance does not rest on one group in Illinois; it has been tested in many experiments since. But its most famous story was shaped by the people watching it, which is a good reason to ask who was in the room before believing any tale of how other people deceive themselves."
+  ],
+  "takeaway": "Cognitive dissonance is the discomfort of holding beliefs or actions that clash, and the pressure it creates to make them fit, often by changing a belief rather than admitting a mistake. Its most famous case study, When Prophecy Fails, has been seriously challenged by archival research.",
+  "recall": {
+    "question": "In Berlin in the early 1900s a horse seemed to answer arithmetic questions by tapping his hoof. What was really going on, and what is the effect called?",
+    "answer": "The Clever Hans effect: the horse was reading tiny, unintended cues from the people asking, who knew the answer.",
+    "fromIssue": 2
+  },
+  "rabbitHole": {
+    "title": "One dollar, twenty dollars and a choice",
+    "intro": "The theory's best-known support came not from the flying-saucer group but from the laboratory, where some of the classic results have had a rough time since.",
+    "levels": [
+      {
+        "heading": "Paid to lie",
+        "body": [
+          "In 1959 Festinger and J. Merrill Carlsmith published the experiment that became the theory's textbook example. Male students at Stanford spent an hour on deliberately dull tasks: half an hour on a task with spools, then half an hour giving square pegs quarter-turns.",
+          "Afterwards most were asked to tell the next participant, who was in fact working with the experimenters, that the tasks had been enjoyable and interesting. Some were paid one dollar to do so, others twenty dollars. A control group did not have to tell anyone anything.",
+          "Later, asked how enjoyable the tasks had really been, on a scale from minus five to plus five, the twenty-dollar group and the control group were both slightly negative. The one-dollar group rated the tasks at plus 1.35. The explanation offered was that twenty dollars was reason enough to tell a lie. A single dollar was not, so those students eased the discomfort by coming to believe the tasks had not been so bad."
+        ]
+      },
+      {
+        "heading": "Does choosing change what you like?",
+        "body": [
+          "A second classic method, the free-choice paradigm, began with Jack Brehm in 1956. People rate a set of items, choose between two they rated about equally, then rate them again. Typically the chosen item rises and the rejected one falls, a pattern called the spreading of alternatives. The dissonance explanation is that people talk themselves into their own decisions.",
+          "In 2010 M. Keith Chen and Jane Risen showed that the method itself could produce that pattern even if preferences never changed. A choice reveals something about what a person already preferred, which the first ratings had measured only roughly. So the spread could be partly an artefact.",
+          "Researchers responded with better designs. In one, by Tali Sharot and colleagues in 2010, people chose between options they could not actually see, and still came to like better the ones they believed they had picked. A 2013 review by Keise Izuma and Kou Murayama concluded that choice probably does change preference, but that the evidence is weaker than the classic studies suggested."
+        ]
+      },
+      {
+        "heading": "Ways out of the discomfort",
+        "body": [
+          "Festinger's theory says people can reduce dissonance in several ways. They can change what they do, which is often hard. They can change an attitude, which in practice is the most common route. They can add new thoughts that make the clash seem smaller, or they can decide the whole matter is unimportant.",
+          "Some of the stranger experiments tested the idea that a weak reason produces more change than a strong one. In a 1965 study led by Philip Zimbardo, people were persuaded to eat fried grasshoppers. Those asked by an unfriendly, rude experimenter later reported liking the grasshoppers more than those asked by a pleasant one: the usual explanation is that they could not put their choice down to wanting to please a likeable person.",
+          "The theory proved so flexible that it could seem to explain almost anything. That flexibility is also its weakness, because a theory that can account for every result is hard to test."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "A Theory of Cognitive Dissonance",
+        "author": "Leon Festinger (1957)",
+        "note": "The original statement of the theory."
+      },
+      {
+        "title": "Debunking \"When Prophecy Fails\"",
+        "author": "Thomas Kelly (2025)",
+        "note": "Journal of the History of the Behavioral Sciences 62. The archival challenge to the famous case study.",
+        "url": "https://gwern.net/doc/psychology/cognitive-bias/2025-kelly.pdf"
+      },
+      {
+        "title": "Choice-induced preference change in the free-choice paradigm: a critical methodological review",
+        "author": "Keise Izuma and Kou Murayama (2013)",
+        "note": "Frontiers in Psychology 4. A clear account of the free-choice debate.",
+        "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2013.00041/full"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "The classic effect that did not come back",
+    "body": [
+      "The strongest challenge to the theory comes not from history but from a replication. In a study published in 2024, led by David Vaidis, nearly 4,900 people in 39 laboratories across 19 countries took part in a version of the induced-compliance experiment. Students were asked to write an essay supporting a rise in university tuition fees, which most opposed. Writing it did shift their views. But the key prediction, that those given a free choice to write it would change their minds more than those simply told to, did not hold. Vaidis said the results 'call into question whether the induced compliance paradigm provides robust evidence for cognitive dissonance.'",
+      "In a follow-up commentary the authors agreed that one failed replication does not disprove the theory. They also noted that of 104 induced-compliance studies they examined, none had been preregistered."
+    ],
+    "confidence": "Contested",
+    "verdict": "Where that leaves you: the discomfort of inconsistency is a real and useful idea, but treat its famous demonstrations, in the lab and in the flying-saucer group, as less solid than the textbooks make them sound."
+  },
+  "quiz": [
+    {
+      "question": "What did Thomas Kelly's research in Festinger's papers suggest about the group in When Prophecy Fails?",
+      "options": [
+        "They had sought converts well before the prophecy failed and quickly gave up their beliefs afterwards",
+        "They never existed and were invented by the psychologists",
+        "They kept their beliefs for decades and grew into a large church",
+        "They had all been paid actors hired by the university"
+      ],
+      "answer": 0,
+      "explain": "Kelly reported that the group actively proselytised before 21 December and quickly abandoned their beliefs afterwards. The leader recanted and the group disbanded."
+    },
+    {
+      "question": "Which of these best describes cognitive dissonance?",
+      "options": [
+        "The discomfort of holding beliefs or actions that clash, and the pressure to make them fit",
+        "Forgetting a belief once it has been proved wrong",
+        "Copying the beliefs of the people around you",
+        "Being unable to make a decision between two equal choices"
+      ],
+      "answer": 0,
+      "explain": "Dissonance is the discomfort of a clash. The theory says people often ease it by changing or adding a belief, as the book claimed the group did after the flood failed to come."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thomas Kelly, 'Debunking \"When Prophecy Fails\"', Journal of the History of the Behavioral Sciences 62 (2026), e70043, doi:10.1002/jhbs.70043",
+      "url": "https://gwern.net/doc/psychology/cognitive-bias/2025-kelly.pdf"
+    },
+    {
+      "title": "The Debrief, report on Thomas Kelly's critique of When Prophecy Fails (2025)",
+      "url": "https://thedebrief.org/alarm-bells-went-off-new-research-takes-a-critical-look-at-the-landmark-ufo-cult-study-when-prophecy-fails/"
+    },
+    {
+      "title": "Wikipedia, 'When Prophecy Fails' (for orientation: the prophecy, the timeline of 20 and 21 December 1954, and the pseudonyms)",
+      "url": "https://en.wikipedia.org/wiki/When_Prophecy_Fails"
+    },
+    {
+      "title": "Association for Psychological Science, 'Multilab replication challenges long-held theories on cognitive dissonance' (2024), on Vaidis et al., Advances in Methods and Practices in Psychological Science 7(1)",
+      "url": "https://www.psychologicalscience.org/observer/multilab-replication-cognitive-dissonance"
+    },
+    {
+      "title": "W. W. A. Sleegers et al., 'When replication fails: what to conclude and not to conclude?', Advances in Methods and Practices in Psychological Science 7(4) (2024)",
+      "url": "https://pure.uva.nl/ws/files/232912288/sleegers-et-al-2024-when-replication-fails-what-to-conclude-and-not-to-conclude.pdf"
+    },
+    {
+      "title": "K. Izuma and K. Murayama, 'Choice-induced preference change in the free-choice paradigm: a critical methodological review', Frontiers in Psychology 4 (2013)",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2013.00041/full"
+    },
+    {
+      "title": "EBSCO Research Starters, 'Cognitive Dissonance Theory'",
+      "url": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/cognitive-dissonance-theory"
+    },
+    {
+      "title": "R. Ridenour, Pursuing Truth, chapter 17, 'Cognitive Dissonance' (on Festinger and Carlsmith, 1959, and Zimbardo's grasshopper study)",
+      "url": "https://bookdown.org/rlridenour/ct-text/cognitive-dissonance.html"
+    },
+    {
+      "title": "Wikipedia, 'Forced compliance theory' (for orientation: participants in Festinger and Carlsmith, 1959)",
+      "url": "https://en.wikipedia.org/wiki/Forced_compliance_theory"
+    }
+  ]
+}
