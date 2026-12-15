@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T05:50:50.717Z",
+  "updated": "2026-12-15T05:52:15.302Z",
   "issues": [
+    {
+      "id": 45,
+      "date": "2026-12-15",
+      "topic": "Psychology",
+      "title": "The Night the Flood Didn’t Come",
+      "concept": "Cognitive dissonance",
+      "teaser": "In 1954 a small group near Chicago waited for a spaceship to save them from a flood. Psychologists watched. The book they wrote became famous, and then the archives opened.",
+      "readingMinutes": 4
+    },
     {
       "id": 43,
       "date": "2026-12-14",

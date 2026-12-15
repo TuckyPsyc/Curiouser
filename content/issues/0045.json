@@ -1,5 +1,6 @@
 {
-  "written": "2026-12-15",
+  "id": 45,
+  "date": "2026-12-15",
   "topic": "Psychology",
   "title": "The Night the Flood Didn't Come",
   "concept": "Cognitive dissonance",
@@ -139,5 +140,6 @@
       "title": "Wikipedia, 'Forced compliance theory' (for orientation: participants in Festinger and Carlsmith, 1959)",
       "url": "https://en.wikipedia.org/wiki/Forced_compliance_theory"
     }
-  ]
+  ],
+  "spare": true
 }
