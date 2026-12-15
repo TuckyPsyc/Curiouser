@@ -1,0 +1,127 @@
+{
+  "id": 44,
+  "date": "2026-12-15",
+  "topic": "Art & Music",
+  "title": "The Skull Between Their Feet",
+  "concept": "Anamorphosis",
+  "teaser": "In 1533 Holbein painted two young Frenchmen surrounded by the learning of their age. Between their feet he hid something you can see only from the side.",
+  "readingMinutes": 3,
+  "story": [
+    "In London in 1533, Hans Holbein the Younger finished a portrait of two young Frenchmen. On the left stands Jean de Dinteville, ambassador of King Francis I, on his second diplomatic mission to England. The inscription on his dagger gives his age as 29. On the right is his friend Georges de Selve, Bishop of Lavaur, whose age, 25, is written on the book beneath his elbow. The painting, in oil on oak, is just over two metres square. Holbein signed and dated it on the marble floor.",
+    "Between the two men stands a two-tiered shelf crowded with the learning of the day. On top are a celestial globe and instruments for measuring time, altitude and the stars. Below are a terrestrial globe, an arithmetic book wedged open with a set square, a Lutheran hymn book, and a lute with one broken string. In the top left corner, half hidden by the green curtain, hangs a silver crucifix.",
+    "Then there is the thing on the floor. Across the bottom of the picture, between the men's feet, floats a long, pale, slanting shape. Seen from the front it looks like a smear, or a strange piece of driftwood. The National Gallery in London, which bought the painting in 1890, says it can only be seen properly if you look up at it from the bottom right corner. Walk to the side, look back across the surface, and the smear draws itself together into a human skull.",
+    "Holbein had used anamorphosis: a picture deliberately stretched or distorted so that it makes sense only from one particular viewpoint, or when reflected in a curved mirror. The word comes from the Greek ana, 'back' or 'again', and morphe, 'shape': the image takes its shape again when you stand in the right place. The trick was already known. Leonardo da Vinci had sketched distorted images in his notebooks, among them a child's face drawn in the 1480s, which come right only when viewed from a flat, oblique angle.",
+    "Why put a skull there at all? The usual reading is that it is a memento mori, a reminder that you will die, set among the globes and books of two clever, powerful young men. Some have suggested that 'memento mori' was Dinteville's own motto. Whatever Holbein intended, the painting was taken back to France, probably in November 1533, to hang at Dinteville's chateau at Polisy.",
+    "Anamorphosis is still all around us. The words painted on roads are stretched lengthways so that a driver, seeing them at a shallow angle, reads them as normal letters. It is a useful reminder that some things are visible only to those who move from where they first stood."
+  ],
+  "takeaway": "Anamorphosis is a deliberately distorted image that only looks right from one particular viewpoint, or in a curved mirror. Holbein hid a stretched skull in The Ambassadors that appears only when you look from the side.",
+  "recall": {
+    "question": "In Boston in 1721 an enslaved man described how he had been protected from smallpox in Africa. What was the practice, and how did it work?",
+    "answer": "Variolation: deliberately infecting a healthy person with smallpox, usually through a small cut, to cause a milder illness and lifelong immunity.",
+    "fromIssue": 35
+  },
+  "rabbitHole": {
+    "title": "Eyes, mirrors and painted roads",
+    "intro": "Holbein's skull is the most famous anamorphosis, but the trick has a longer history, a geometry of its own, and a life on the streets today.",
+    "levels": [
+      {
+        "heading": "A trick before it had a name",
+        "body": [
+          "Anamorphosis was practised long before it was named. In Leonardo's day there was no word for it; it was simply part of perspective. Leonardo's two sketches in the Codex Atlanticus, an eye and the head of an infant, are usually described as the earliest known examples. Seen from the front they are smeared ovals. Seen from a flat, oblique angle, the shapes resolve.",
+          "Leonardo understood the principle behind them. A picture drawn in perspective, he noted, will appear flawed unless it is seen from the right point. Anamorphosis simply pushes that rule to its extreme by choosing a point that no one would stand at by accident.",
+          "The word itself arrived only in the seventeenth century, in the writings of Jesuit scholars. Historians disagree about who used it first: one account credits Athanasius Kircher, in a book printed in Rome in 1646, another Gaspar Schott, in 1657."
+        ]
+      },
+      {
+        "heading": "The friars' geometry",
+        "body": [
+          "In seventeenth-century France and Italy, anamorphosis became a scientific curiosity. In 1638 the Minim friar Jean-Francois Niceron published La perspective curieuse in Paris. He was the first to give geometric rules for drawing images that come right when reflected in a mirrored cylinder, cone or pyramid.",
+          "A mirror anamorphosis works differently from Holbein's skull. The distorted picture lies flat. Stand a mirrored cylinder in the middle, and the reflection shows an ordinary picture, visible from many angles rather than one. Mirror anamorphoses were already made in China under the Ming dynasty, and some historians think Chinese techniques influenced European ones rather than the other way round.",
+          "Niceron's fellow Minim, Emmanuel Maignan, went large. In 1646 he painted an anamorphic fresco in the convent of Trinita dei Monti in Rome. Seen from one point, it shows St Francis of Paola kneeling."
+        ]
+      },
+      {
+        "heading": "Painted for the camera",
+        "body": [
+          "Today anamorphosis is mostly practical. Road markings such as 'BUS LANE' are deliberately stretched along the road so that a driver, seeing them at a low angle from a distance, reads normal letters.",
+          "Television has added a new viewpoint: the camera. In Australia, brand logos painted on rugby pitches are distorted on purpose, so that they look right to the cameras that broadcast the game rather than to the crowd.",
+          "Artists still play with it. Pavement artists such as Julian Beever chalk pictures that look three-dimensional, but only from one spot. In 2014 the artist Felice Varini painted Three Ellipses for Three Locks across buildings in Hasselt, Belgium. From one place the fragments line up into three ellipses; from anywhere else they are scattered bands of paint."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Holbein's \"Ambassadors\": The Picture and the Men",
+        "author": "Mary F. S. Hervey (1900)",
+        "note": "A historical study of the painting and its two sitters, free on Project Gutenberg.",
+        "url": "https://gutenberg.org/cache/epub/77401/pg77401-images.html"
+      },
+      {
+        "title": "Figurative art, perception and hidden images in inverse perspective",
+        "author": "Paolo Di Lazzaro and Daniele Murra (2013)",
+        "note": "A short illustrated introduction from ENEA, Italy's energy and technology agency.",
+        "url": "https://eai.enea.it/archivio/n-1-2-gennaio-aprile-2013/figurative-art-perception-and-hidden-images-in-inverse-perspective.html"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "none",
+    "heading": "Geometry, not mystery",
+    "body": [
+      "There is no serious case against anamorphosis itself. It is ordinary geometry: an image projected onto a surface at a steep angle, then viewed from that angle again, returns to its proper shape. It can be worked out with a grid and a ruler, and road lettering is designed this way.",
+      "What is genuinely open is how Holbein meant his skull to be seen. A popular story says the painting was made to hang beside a stairway, so that people would glimpse the skull as they climbed or left. No such viewing place has been identified at Dinteville's chateau at Polisy, and one scholar, Samuel, proposed in 1963 that it was meant to be viewed through a glass tube instead. There is also a practical caveat: when the painting was restored in 1997, a large missing area of the skull was reconstructed from a photograph of a modern skull, a step that drew criticism."
+    ],
+    "confidence": "Settled",
+    "verdict": "Where that leaves you: treat anamorphosis as settled optics, but treat confident stories about exactly where Holbein wanted you to stand as guesses."
+  },
+  "quiz": [
+    {
+      "question": "In Holbein's The Ambassadors, how do you see the skull properly?",
+      "options": [
+        "Look at the painting from the side, from near its bottom right corner",
+        "Stand far back from the middle of the painting",
+        "Look at it under ultraviolet light",
+        "Hold a magnifying glass over the floor of the painting"
+      ],
+      "answer": 0,
+      "explain": "From the front the shape looks like a smear. The National Gallery says it can only be seen properly from the bottom right corner."
+    },
+    {
+      "question": "Which of these is an example of anamorphosis?",
+      "options": [
+        "Words on a road stretched lengthways so that drivers read them as normal letters",
+        "A painting with a tiny hidden signature in one corner",
+        "A portrait whose eyes seem to follow you round the room",
+        "A picture painted over an earlier picture on the same canvas"
+      ],
+      "answer": 0,
+      "explain": "Anamorphosis distorts an image so it looks right only from one viewpoint. Road lettering is stretched so it reads correctly from a driver's low angle."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The National Gallery, London, 'The Ambassadors', Hans Holbein the Younger (NG1314)",
+      "url": "https://nationalgallery.org.uk/paintings/NG1314"
+    },
+    {
+      "title": "Google Arts & Culture with the National Gallery, 'Life, death and our place in the universe: The Ambassadors'",
+      "url": "https://artsandculture.google.com/story/life-death-and-our-place-in-the-universe-the-ambassadors/LwJyE5U3Vl1xIg"
+    },
+    {
+      "title": "Paolo Di Lazzaro and Daniele Murra, 'Figurative art, perception and hidden images in inverse perspective', Energia, Ambiente e Innovazione (ENEA), 2013",
+      "url": "https://eai.enea.it/archivio/n-1-2-gennaio-aprile-2013/figurative-art-perception-and-hidden-images-in-inverse-perspective.html"
+    },
+    {
+      "title": "Istvan Orosz, 'Leonardo's Secret Perspective', Hungarian Review (2014)",
+      "url": "https://hungarianreview.com/article/leonardos-secret-perspective/"
+    },
+    {
+      "title": "Wikipedia, 'The Ambassadors (Holbein)' (for orientation: inscriptions, viewing theories and the 1997 restoration)",
+      "url": "https://en.wikipedia.org/wiki/The_Ambassadors_(Holbein)"
+    },
+    {
+      "title": "Wikipedia, 'Anamorphosis' (for orientation: mirror anamorphosis, road markings and modern examples)",
+      "url": "https://en.wikipedia.org/wiki/Anamorphosis"
+    }
+  ]
+}
