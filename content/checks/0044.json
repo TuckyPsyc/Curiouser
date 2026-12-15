@@ -1,0 +1,41 @@
+{
+  "issue": 44,
+  "verdict": "held",
+  "by": "fact-checker",
+  "at": "2026-12-15T06:05:00Z",
+  "summary": "Held because four claims in the rabbit hole and Looking-Glass are wrong (a date for the restoration, a 'first' for Niceron, the year of Maignan's fresco and the title of Varini's Hasselt work). The main story about Holbein's painting checks out. Making the four small corrections below, and trimming the skull-photograph detail, would put it right.",
+  "claims": { "checked": 58, "confirmed": 53, "corrected": 0, "removed": 0 },
+  "links": { "checked": 8, "working": 8, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Settled", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [],
+  "problems": [
+    {
+      "where": "Looking-Glass, paragraph 2",
+      "problem": "'When the painting was restored in 1997' is wrong. The National Gallery's catalogue (Foister, 2024) says it was 'cleaned and restored in 1891 ... and in 1993–6'; 1997 was the year of the exhibition that followed. Wikipedia's 1997 is the source of the slip. 'In the 1990s' would be safe. Source: https://nationalgallery.org.uk/paintings/catalogues/foister-2024/the-ambassadors"
+    },
+    {
+      "where": "rabbit hole, level 2, paragraph 1",
+      "problem": "'He was the first to give geometric rules for drawing images that come right when reflected in a mirrored cylinder, cone or pyramid' isn't supported. Wikipedia's Anamorphosis article says 'the first European manual on mirror anamorphosis was published around 1630 by the mathematician Vaulezard', and no source found calls Niceron first. Sources confirm his book covers cylindrical and conical mirrors; none mentions pyramids. Something like 'It set out geometric rules for drawing images that come right in a mirrored cylinder or cone' would be accurate. Sources: https://en.wikipedia.org/wiki/Anamorphosis ; https://en.wikipedia.org/wiki/Jean_Fran%C3%A7ois_Niceron ; https://www.lindahall.org/jean-francois-niceron/"
+    },
+    {
+      "where": "rabbit hole, level 2, paragraph 3",
+      "problem": "Maignan's fresco is dated 1642, not 1646, by the Linda Hall Library ('in 1642, he painted on a wall of the Roman convent an anamorphic image of Saint Francis of Paola') and by the Utpictura18 image database (Date: 1642). The ENEA article the story used says 1646, so the sources conflict, but 1642 is the better-supported date. Both sources describe the saint 'praying' (under a tree); neither says 'kneeling'. Sources: https://www.lindahall.org/emmanuel-maignan ; https://utpictura18.univ-amu.fr/en/notice/18306-saint-francois-paule-at-prayer-anamorphosis-maignan"
+    },
+    {
+      "where": "rabbit hole, level 3, paragraph 3",
+      "problem": "Varini's 2014 Hasselt work is titled 'Trois Ellipses Ouvertes en Désordre' (three open ellipses in disorder) in Dezeen's report of July 2014, across 99 buildings in the historic centre. 'Three Ellipses for Three Locks' appears only in Wikipedia's Anamorphosis article and couldn't be found anywhere else. Source: https://www.dezeen.com/2014/07/22/felice-varini-trois-ellipses-ouvertes-desordre-artwork-hasselt-belgium/amp/"
+    },
+    {
+      "where": "Looking-Glass, paragraph 2",
+      "problem": "Smaller point: that the missing area of the skull was 'reconstructed from a photograph of a modern skull' rests on Wikipedia alone. The National Gallery's restoration article (Wyld, 1998) could not be read (scanned PDF), and the Gallery pages read only mention 'image analysis' to determine the skull's form. Safer to say 'a large missing area of the skull had to be reconstructed, a step that drew criticism', which Wikipedia and the Gallery both support."
+    }
+  ],
+  "notes": [
+    "The main story checks out against the National Gallery: Dinteville's second diplomatic mission, ages 29 (dagger) and 25 (book), Bishop of Lavaur, oil on oak, 207 × 209.5 cm, signature and date on the floor, the objects on the shelves (arithmetic book wedged open with a set square, Lutheran hymn book, lute with a broken string), the crucifix by the green curtain ('silver' in the Gallery's audio description), bought 1890, the skull 'seen properly if you look up at the painting from the bottom right corner', and the return to France 'probably in November 1533'.",
+    "'Memento mori' as Dinteville's motto is suggested by Wikipedia and stated by Google Arts & Culture; the Gallery's catalogue summary says there is no evidence he used a skull as a personal device. The story's 'Some have suggested' is fair.",
+    "Samuel's glass-tube theory: Wikipedia says he first suggested it in The Optician in July 1962; his Burlington Magazine article ('Death in the Glass') is 1963. 'Proposed in 1963' is defensible but 1962 would be more exact.",
+    "The Hungarian Review link was confirmed through the search-result address hungarianreview.com/?p=1310, whose canonical address is the story's link. Kircher (1646) and Schott (1657) are both credited with the word, by ENEA and Orosz respectively, as the story says.",
+    "Recall question matches No. 35. Quiz is sound. Looking-Glass kind 'none' and 'Settled' are fair for the geometry of anamorphosis."
+  ]
+}
