@@ -1,0 +1,36 @@
+{
+  "issue": "spare",
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-15T06:12:00Z",
+  "sha256": "1bf2f963113f301f4e13cf9f0ef4e57e50da2f2f597b274e21700b2c6183637a",
+  "summary": "Two small corrections: the replication team's 104 studies included their own preregistered one, and no source says attitude change is the most common route 'in practice'. Everything else checked out.",
+  "claims": { "checked": 62, "confirmed": 60, "corrected": 2, "removed": 0 },
+  "links": { "checked": 11, "working": 11, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Contested", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "rabbit hole, level 3, paragraph 1",
+      "before": "They can change an attitude, which in practice is the most common route.",
+      "after": "They can change an attitude, which is usually the easier route.",
+      "why": "No source gives evidence about how often each route is used in practice. EBSCO, quoting Cooper (2007), says dissonance from behaviour at odds with attitudes 'is usually reduced by changing one's attitude' because 'it is difficult to change cognition about one's behavior'.",
+      "source": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/cognitive-dissonance-theory"
+    },
+    {
+      "where": "Looking-Glass, paragraph 2",
+      "before": "They also noted that of 104 induced-compliance studies they examined, none had been preregistered.",
+      "after": "They also noted that none of the earlier induced-compliance studies they examined had been preregistered.",
+      "why": "Sleegers et al. say 'None of the studies were preregistered' about the studies excluding their own; their table includes their own replication, which was preregistered.",
+      "source": "https://pure.uva.nl/ws/files/232912288/sleegers-et-al-2024-when-replication-fails-what-to-conclude-and-not-to-conclude.pdf"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "The 4.45 a.m. message is quoted word for word from Wikipedia's timeline of the book. Kelly's article paraphrases the same message differently ('released so much light that God had chosen to be merciful'). The wording matches the book as widely quoted, but I could not read the book itself.",
+    "Confirmed against Kelly's article: Martin's home in Oak Park, Festinger's papers at the University of Michigan, Kelly as an independent scholar, the proselytising before and quick abandonment after, Riecken as 'Brother Henry', 'precipitated', fabricated psychic messages, Martin recanting and the group dissolving. The paper is JHBS 62 (2026) e70043, published online in November 2025.",
+    "Confirmed against Festinger and Carlsmith (1959) full text: 71 male Stanford students, half an hour of spools and half an hour of quarter-turning 48 pegs, $1 or $20, scale -5 to +5, means +1.35 ($1), -0.05 ($20) and -0.45 (control). Ridenour's chapter gives the $20 mean as -0.50, which is wrong, but the story doesn't use it.",
+    "Vaidis et al.: 4,898 recruited (the APS Observer says 'nearly 4,900'), 39 labs, 19 countries; quote matches the Observer word for word.",
+    "Nothing in the spare depends on when it is read. Recall question matches No. 2 (Clever Hans)."
+  ]
+}
