@@ -1,0 +1,136 @@
+{
+  "written": "2026-12-16",
+  "topic": "Literature",
+  "title": "Three Confessions to One Killing",
+  "concept": "The Rashomon effect",
+  "teaser": "A dead samurai, a bandit, a wife and a medium: Akutagawa's story gave three confessions to one killing, and Kurosawa's film gave the world a name for it.",
+  "readingMinutes": 3,
+  "story": [
+    "On 10 September 1951 the Venice Film Festival gave its top prize, the Golden Lion, to a Japanese film that its own studio had not expected much of. Daiei, which made Rashomon, had little confidence in the project, and its president, Masaichi Nagata, was at first critical: an assistant director remembered him saying, 'I don't really get it, but it's a noble photograph.' The film reached Venice on the recommendation of Giuliana Stramigioli, of the Italian company Italiafilm, who had seen it in Japan. According to the British Film Institute, Daiei told its director, Akira Kurosawa, neither that the film had been entered nor that it had won.",
+    "The story came from Ryūnosuke Akutagawa. In 'In a Grove', published in the magazine Shinchō in January 1922, a young samurai, Kanazawa no Takehiro, is found dead in a grove. The story is nothing but testimony: seven sections, all in direct speech. A woodcutter, a Buddhist priest, a man who works for the police and the wife's mother speak first. Then come three confessions. The bandit Tajōmaru says he killed the samurai in a fight. The wife, Masago, says she stabbed her husband herself. The dead man, speaking through a medium, says he took his own life. Akutagawa never says which of them is telling the truth.",
+    "Kurosawa added a frame, taking his title and setting from Akutagawa's shorter 1915 story 'Rashōmon', about a ruined city gate. Men sheltering there from the rain go over the case. He also gave the woodcutter a fourth version: the woodcutter admits that he saw the killing after all and lied about it. Then he too is caught out, when one of the others concludes that he must have stolen the wife's dagger.",
+    "From the film came a name. The Rashomon effect is what happens when people who witnessed the same event give accounts that differ sharply, yet each sound believable. In 1988 the anthropologist Karl Heider used the term for a paper in American Anthropologist about ethnographers who studied the same society and came back with conflicting descriptions. He described it as 'the effect of the subjectivity of perception on recollection, by which observers of an event are able to produce substantially different but equally plausible accounts of it.'",
+    "The phrase has since spread into law, history and the social sciences, wherever witnesses disagree. Before deciding who is lying, it is worth asking what each person could actually have seen, and what each had reason to say."
+  ],
+  "takeaway": "The Rashomon effect is when people who saw the same event give sharply different but equally plausible accounts of it. It is named after Kurosawa's 1950 film, based on Akutagawa's story of three confessions to one killing.",
+  "recall": {
+    "question": "In 'Out of Season' Hemingway cut the most dramatic thing in the story, and believed it made the story stronger. What is his principle of leaving things out called?",
+    "answer": "The iceberg theory: leave out what you know, never what you don't, and the reader will feel what is left unsaid.",
+    "fromIssue": 3
+  },
+  "rabbitHole": {
+    "title": "A twelfth-century tale, a doubtful studio and quarrelling anthropologists",
+    "intro": "Akutagawa did not invent the killing in the grove, Kurosawa's film was not an obvious hit at home, and the term it gave us found its most careful use far from the cinema.",
+    "levels": [
+      {
+        "heading": "The tale behind the tale",
+        "body": [
+          "Akutagawa took his plot from the Konjaku Monogatarishū, a collection of Japanese tales from the twelfth century. His source is the 23rd story of its 29th volume, 'The Tale of the Bound Man Who Was Accompanying His Wife to Tanba'. In it a thief ties up a husband travelling with his wife and assaults her while the husband watches.",
+          "Akutagawa's change was to tell the story entirely through testimony. Each section of 'In a Grove' is one person's testimony, and the first four are addressed to an official investigating the death. One of the witnesses is a hōmen, a former prisoner working under contract for the police, rather than a police officer.",
+          "No one sums up, and nothing at the end decides between the three confessions. The reader is left in the position of the magistrate, with only the testimony to go on."
+        ]
+      },
+      {
+        "heading": "The film nobody wanted",
+        "body": [
+          "Rashomon had trouble getting made. According to Wikipedia's account, two other companies, Toho and Toyoko, turned it down, and Daiei at first rejected it too. When it opened in August 1950 it was a moderate success: Daiei's fourth-highest earner of the year. The film magazine Kinema Junpo ranked it fifth of the year, and Japanese critics praised the direction and cinematography but criticised the adaptation.",
+          "After Venice it also received an honorary Academy Award, at the ceremony in March 1952. Kurosawa was wary of the acclaim. In his memoirs he wrote that the two prizes 'were simply reflections of Westerners' curiosity and taste for Oriental exoticism'.",
+          "Nagata changed his mind. The president who had found the film hard to understand later embraced it, and kept the Golden Lion in his office."
+        ]
+      },
+      {
+        "heading": "When ethnographers disagree",
+        "body": [
+          "Heider's 1988 paper took the idea into anthropology, where it is a practical problem. Two researchers can spend years in the same place and publish incompatible accounts of it. Among the cases he discussed were rival descriptions of a village in Mexico by Robert Redfield and Oscar Lewis, and the long dispute between Margaret Mead and Derek Freeman over Samoa.",
+          "He sorted the explanations. The two may have studied different groups within a culture, like the blind men describing different parts of an elephant. They may have visited at different times, even different seasons: a village during a festival is not the same village a month later. Or they may have looked at the same culture differently, shaped by personality, values, theory, gender and age, how long they stayed and how well they spoke the language.",
+          "Heider's point was that such disagreements are themselves evidence. Working out why two accounts differ can tell you something about the culture, and about how ethnographies are made."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Rashōmon and Seventeen Other Stories",
+        "author": "Ryūnosuke Akutagawa, translated by Jay Rubin (2006)",
+        "note": "Includes both 'In a Grove' and 'Rashōmon'."
+      },
+      {
+        "title": "The Rashomon Effect: When Ethnographers Disagree",
+        "author": "Karl G. Heider (1988)",
+        "note": "American Anthropologist 90(1), 73–81."
+      },
+      {
+        "title": "Something Like an Autobiography",
+        "author": "Akira Kurosawa (1982)",
+        "note": "Kurosawa's memoir, including his account of making Rashomon."
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "Sometimes someone is simply wrong",
+    "body": [
+      "The phrase is often used as if conflicting accounts were all equally true. Heider did not claim that. Summaries of his paper put the plainest explanation first on his list of reasons why ethnographers disagree: someone is wrong. Different groups, different times and different ways of seeing come after it.",
+      "The film, too, is less relativist than its reputation. It catches its last witness out: the woodcutter, who says he saw everything, is suspected of having taken the dagger, which gives him a reason to shade his story. Kurosawa said in 1992 that 'people do indeed have immense difficulty talking about themselves as they really are'. That is a point about memory and self-interest, not a claim that the truth cannot be known."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: expect honest witnesses to disagree, but treat their disagreement as the start of an inquiry, not proof that every account is equally true."
+  },
+  "quiz": [
+    {
+      "question": "In Akutagawa's 'In a Grove', what does the dead samurai say happened, speaking through a medium?",
+      "options": [
+        "He took his own life",
+        "He died of a fever before anyone reached him",
+        "He fell from his horse",
+        "He was killed by wolves in the night"
+      ],
+      "answer": 0,
+      "explain": "The bandit says he killed the samurai in a fight and the wife says she stabbed him, but the dead man, through a medium, says he took his own life."
+    },
+    {
+      "question": "Which of these is an example of the Rashomon effect?",
+      "options": [
+        "Three honest witnesses to a quarrel give believable but conflicting accounts of it",
+        "A witness forgets a quarrel completely",
+        "A newspaper prints a correction to its report of a quarrel",
+        "Two people agree on every detail of what they saw"
+      ],
+      "answer": 0,
+      "explain": "The Rashomon effect is when people who saw the same event give sharply different accounts that each sound plausible, like the confessions in Akutagawa's story."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jasper Sharp, 'The Rashomon effect: a new look at Akira Kurosawa's cinematic milestone of post-truth', British Film Institute (2023)",
+      "url": "https://www.bfi.org.uk/features/rashomon-effect-akira-kurosawa"
+    },
+    {
+      "title": "Chris Lippard, 'Kurosawa's Rashomon Wins the Grand Prize at Venice', EBSCO Research Starters (2021)",
+      "url": "https://www.ebsco.com/research-starters/film/kurosawas-rashomon-wins-grand-prize-venice"
+    },
+    {
+      "title": "Wikipedia, 'In a Grove' (for orientation: publication, structure and source tale)",
+      "url": "https://en.wikipedia.org/wiki/In_a_Grove"
+    },
+    {
+      "title": "Wikipedia, 'Rashomon' (for orientation: production, reception, Nagata and the awards)",
+      "url": "https://en.wikipedia.org/wiki/Rashomon"
+    },
+    {
+      "title": "Wikipedia, 'Rashomon effect' (Heider's definition and later uses of the term)",
+      "url": "https://en.wikipedia.org/wiki/Rashomon_effect"
+    },
+    {
+      "title": "Karl G. Heider, 'The Rashomon Effect: When Ethnographers Disagree', American Anthropologist 90(1) (1988), 73–81",
+      "url": "https://www.jstor.org/stable/678455"
+    },
+    {
+      "title": "Ken'ichi Tani, literature review of Heider (1988), Hitotsubashi University methodology reading list (in Japanese)",
+      "url": "https://www.soc.hit-u.ac.jp/~methodology/anthoropology/Heider2015.pdf"
+    },
+    {
+      "title": "Ethan Soutar-Rau, notes on Heider's 'The Rashomon Effect: When Ethnographers Disagree' (2016)",
+      "url": "https://ethansr.github.io/posts/bibliography/2016-03-04-rashoman.html"
+    }
+  ]
+}
