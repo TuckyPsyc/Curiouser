@@ -1,0 +1,42 @@
+{
+  "issue": "spare",
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-16T05:52:12Z",
+  "sha256": "8d67c20f6764b7275628aff9ac75b68fcec13bc3972bd13bee260c055d2b289d",
+  "summary": "One correction: the definition of the Rashomon effect was quoted as Heider's own words, but it is Wikipedia's summary of how he used the term, so the quotation marks are gone and it now says he used it for that effect. Everything else checked out.",
+  "claims": {
+    "checked": 58,
+    "confirmed": 57,
+    "corrected": 1,
+    "removed": 0
+  },
+  "links": {
+    "checked": 8,
+    "working": 8,
+    "replaced": 0,
+    "removed": 0
+  },
+  "lookingGlass": {
+    "rating": "Well supported",
+    "fair": true
+  },
+  "quiz": {
+    "sound": true
+  },
+  "changes": [
+    {
+      "where": "story, paragraph 4",
+      "before": "He described it as 'the effect of the subjectivity of perception on recollection, by which observers of an event are able to produce substantially different but equally plausible accounts of it.'",
+      "after": "He used it for the effect of the subjectivity of perception on recollection, by which observers of an event are able to produce substantially different but equally plausible accounts of it.",
+      "why": "These words are Wikipedia's description ('Heider used the term to refer to the effect of...'), not a quotation from Heider's paper, so they can't be presented as his words.",
+      "source": "https://en.wikipedia.org/wiki/Rashomon_effect"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Kurosawa's 1992 remark ('people do indeed have immense difficulty...') and Nagata's 'noble photograph' comment are each found in Wikipedia's Rashomon article only; I found no contradicting source.",
+    "Several Wikipedia links (Rashomon, Rashomon effect) could not be opened directly on en.wikipedia.org; their content was confirmed through mirrors of the same articles. The JSTOR link could not be opened, but a University of Minnesota reading list confirms stable/678455 is Heider's 1988 paper.",
+    "Wikipedia names the studio Italifilm; the BFI says Italiafilm. The story follows the BFI."
+  ]
+}
