@@ -1,0 +1,50 @@
+{
+  "issue": 46,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-16T05:49:00Z",
+  "summary": "Two small corrections: no source gives Gravner's distance from the Slovenian border in metres, so it now says 'a stone's throw', as Decanter does; and the EurekAlert source had the wrong title. Everything else checked out.",
+  "claims": {
+    "checked": 62,
+    "confirmed": 60,
+    "corrected": 2,
+    "removed": 0
+  },
+  "links": {
+    "checked": 13,
+    "working": 13,
+    "replaced": 0,
+    "removed": 0
+  },
+  "lookingGlass": {
+    "rating": "Settled",
+    "fair": true
+  },
+  "quiz": {
+    "sound": true
+  },
+  "changes": [
+    {
+      "where": "story, paragraph 1",
+      "before": "a couple of hundred metres from the Slovenian border",
+      "after": "a stone's throw from the Slovenian border",
+      "why": "No source found gives a distance in metres; Decanter and the Gorizia tourism site describe Oslavia as a stone's throw from, or on, the border.",
+      "source": "https://www.decanter.com/premium/producer-profile-gravner-381970/"
+    },
+    {
+      "where": "sources, item 2",
+      "before": "University of Toronto press release, 'Oldest evidence of winemaking discovered at 8,000-year-old village sites in Georgia' (EurekAlert, 2017)",
+      "after": "University of Toronto press release, 'Archaeologists find earliest evidence of winemaking' (EurekAlert, 2017)",
+      "why": "That is the release's actual title on EurekAlert.",
+      "source": "https://www.eurekalert.org/news-releases/725426"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Tre bicchieri in the 1980s is confirmed: Gravner's 1983 Chardonnay was among the first 32 wines given the award, in Gambero Rosso's 1988 guide (Slow Food, slowfood.it).",
+    "National Geographic puts the Neolithic sites 'less than 20 miles south of Tbilisi'; the PNAS paper and the press release say about 50 km. The story follows the paper.",
+    "Decanter says the 1996 hail took 95% of the Ribolla crop; Gravner's daughter told The Buyer 95% of production. The story's 'about 95 per cent of his crop' fits both.",
+    "The 1920 Shanshiashvili poem rests on Wikipedia alone; it is peripheral and not contested anywhere I found.",
+    "The two Wikipedia links could not be opened directly on en.wikipedia.org for 'Orange wine'; its content was confirmed through the Wikiwand mirror of the same article, and 'Kvevri' opened normally."
+  ]
+}
