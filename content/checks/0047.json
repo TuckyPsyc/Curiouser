@@ -1,0 +1,85 @@
+{
+  "issue": 47,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-17T05:51:00Z",
+  "summary": "Seven small changes, none to the core story, which the Mennonite Central Committee account confirms: the judge is now Gordon McConnell, the Puao-te-ata-tu report is dated 1986, and four details I could not find in any source I could open (including the quote 'It took all my courage') are cut, along with the one source link that would not open.",
+  "claims": {
+    "checked": 62,
+    "confirmed": 55,
+    "corrected": 3,
+    "removed": 4
+  },
+  "links": {
+    "checked": 13,
+    "working": 12,
+    "replaced": 0,
+    "removed": 1
+  },
+  "lookingGlass": {
+    "rating": "Well supported",
+    "fair": true
+  },
+  "quiz": {
+    "sound": true
+  },
+  "changes": [
+    {
+      "where": "story, paragraph 2",
+      "before": "Their probation officer, Mark Yantzi, was a Mennonite who had first come to the local probation service",
+      "after": "Their probation officer, Mark Yantzi, had first come to the local probation service",
+      "why": "No source I found says Yantzi himself was a Mennonite; MCC says only that he came as an MCC-supported volunteer. Cut cleanly.",
+      "source": "https://mcc.org/our-stories/resorative-justices-birth-canadian-legal-system"
+    },
+    {
+      "where": "story, paragraph 3",
+      "before": "The judge, G. H. McConnell,",
+      "after": "The judge, Gordon McConnell,",
+      "why": "Three sources name him Gordon McConnell; none gives the initials G. H.",
+      "source": "https://www.wellingtonadvertiser.com/fergus-man-recognized-for-role-in-1974-restorative-justice-case/"
+    },
+    {
+      "where": "story, paragraph 3",
+      "before": "Some were angry, some doubted they would ever see the money, and one said",
+      "after": "Some were angry, and one said",
+      "why": "The angry victims and the 'good whipping' remark are confirmed; the doubt about the money is in no source I could open.",
+      "source": "https://www.wellingtonadvertiser.com/fergus-man-recognized-for-role-in-1974-restorative-justice-case/"
+    },
+    {
+      "where": "story, paragraph 3",
+      "before": "'It took all my courage,' Kelly said decades later. Three months on, by his account, he delivered the cheques.",
+      "after": "(cut)",
+      "why": "Neither the quotation nor the cheque delivery appears in any source I could open; they probably came from the Wellington Advertiser 2024 article, which would not load. An unconfirmed quotation cannot stay.",
+      "source": "https://mcc.org/our-stories/resorative-justices-birth-canadian-legal-system"
+    },
+    {
+      "where": "story, paragraph 5",
+      "before": "and spoke on behalf of the local restorative justice charity",
+      "after": "and volunteered with the local restorative justice charity",
+      "why": "The Wellington Advertiser says Kelly volunteers with Community Justice Initiatives and talks to students; it does not say he spoke on its behalf.",
+      "source": "https://www.wellingtonadvertiser.com/fergus-man-recognized-for-role-in-1974-restorative-justice-case/"
+    },
+    {
+      "where": "rabbit hole, level 3, paragraph 2",
+      "before": "the 1987 Puao-te-ata-tu report",
+      "after": "the 1986 Puao-te-ata-tu report",
+      "why": "The Ministry of Social Development's own catalogue and other references date the report 1986. Becroft's paper says 1987, but the report itself is 1986.",
+      "source": "https://www.tehaorangahau.msd.govt.nz/search/show/69"
+    },
+    {
+      "where": "sources, item 3",
+      "before": "Joanne Shuttleworth, 'Fifty years after Elmira Case, restorative justice still going strong', Wellington Advertiser (2024)",
+      "after": "(removed)",
+      "why": "The link could not be opened or confirmed: search returned only a short link that loads the paper's home page. Twelve sources remain.",
+      "source": "https://wellingtonadvertiser.com/?p=181040"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "The date of the spree is disputed by a day: MCC and Community Edition say 22 May 1974, but the Elmira Observer (2024) says 21 May. The story follows MCC; it may have run overnight.",
+    "Sources differ on how many victims had moved: MCC says two, Community Edition says one. The story's 'one or two' fits both.",
+    "The Wellington Advertiser 'Fergus man' article shows a date of 1 January 2025, but it gives Kelly's age as 52, which suggests it was first published around 2008 and re-dated when the site moved. The story's source list keeps the date the page shows.",
+    "The Campbell review's effects are modest: only one of the ten trials was statistically significant on its own, and the victims' lower post-traumatic stress was not significant at the usual level. The story's wording ('modest', 'less troubled') stays within what the review says.",
+    "The overturned boat and the church cross are confirmed only by the Wellington Advertiser; the story rightly says 'by one account'."
+  ]
+}

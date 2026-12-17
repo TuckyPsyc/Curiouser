@@ -1,0 +1,153 @@
+{
+  "id": 47,
+  "date": "2026-12-17",
+  "topic": "Society",
+  "title": "Twenty-Two Doors in Elmira",
+  "concept": "Restorative justice",
+  "teaser": "In 1974 two young vandals in a small Ontario town were sentenced to knock on their victims’ doors. A probation officer’s half-serious idea became a worldwide movement.",
+  "readingMinutes": 4,
+  "story": [
+    "On the night of 22 May 1974 two young men went on a drunken spree through Elmira, a small town in Ontario. They slashed tyres, broke windows and damaged cars; by one account they also overturned a boat and broke a cross off a church display case. The Mennonite Central Committee, which later told the story, put the damage at $2,200 across 22 properties. One of the pair, Russ Kelly, was a teenager. Both pleaded guilty.",
+    "Their probation officer, Mark Yantzi, had first come to the local probation service as a volunteer supported by the committee. At one of its meetings, a discussion of how Christians should respond to shoplifting, he mused, ‘Wouldn’t it be neat for these offenders to meet the victims,’ and then dropped it. Dave Worth, a committee volunteer, picked it up: ‘I am ready for the pie-in-the-sky idea.’ Yantzi wrote in his pre-sentence report that ‘some therapeutic value’ might come from a confrontation.",
+    "The judge, Gordon McConnell, was known for his strictness. Yantzi recalled his first response as ‘That can’t be done.’ But he ordered it. Each young man was fined $200, put on probation for 18 months and told to pay $550 in restitution within three months. First, accompanied by Yantzi or Worth, they knocked on the doors of the 22 victims, admitted what they had done and listened. Nearly all were found; one or two had moved away. Some were angry, and one said the pair needed ‘a good whipping’.",
+    "What began in Elmira is now called restorative justice. The usual court process asks what law was broken, who did it and what punishment they deserve. Restorative justice asks who was harmed, what they need, and whose job it is to put things right. It brings the people affected by an offence together, usually with the offender’s admission of guilt as the starting point, to agree how the harm will be repaired. The Mennonite Central Committee says the Elmira sentence was the first of its kind. A Victim Offender Reconciliation Program was set up in nearby Kitchener a year later, and versions of the idea spread to the United States, Britain, Australia and New Zealand.",
+    "Kelly later graduated from Conestoga College, wrote a memoir, From Scoundrel to Scholar, and volunteered with the local restorative justice charity. ‘I never damaged anyone’s property after that,’ he said. Restorative justice is no longer a fringe experiment: in many places it now sits alongside ordinary sentencing, and it is worth knowing what it can and cannot do before the next argument about crime and punishment."
+  ],
+  "takeaway": "Restorative justice treats a crime as harm done to people, and brings together the offender, the victims and others affected to agree how that harm will be repaired. Its modern form began in 1974, when a judge in Elmira, Ontario, sent two vandals to face their victims.",
+  "recall": {
+    "question": "Two kinds of greenish warbler meet in Siberia and don’t interbreed, yet they are linked by a chain of interbreeding populations around the Tibetan Plateau. What is such a chain called?",
+    "answer": "A ring species: neighbouring populations around a barrier interbreed, but the two ends, where they meet, do not.",
+    "fromIssue": 43
+  },
+  "rabbitHole": {
+    "title": "Lenses, trials and a law for the young",
+    "intro": "The idea that started with a remark at a church meeting has been given a theory, tested in randomised trials and written into a country’s law.",
+    "levels": [
+      {
+        "heading": "Changing the lens",
+        "body": [
+          "The idea needed a theory, and much of it came from Howard Zehr. In the late 1970s he was founding director of what is described as the first victim-offender reconciliation programme in the United States, in Elkhart County, Indiana.",
+          "In 1990 he published Changing Lenses: A New Focus for Crime and Justice. His argument was that the assumptions that govern our thinking about crime act like a lens. The usual Western lens, which he called retributive, focuses on punishing the offender according to the severity of the crime, and leaves victims on the periphery. He proposed a restorative lens instead, which he argued was more consistent with experience, with the past and with the biblical tradition.",
+          "Zehr did not claim to have invented the ideas. ‘Accountability is understanding the harm you’ve caused, and doing something to make it right,’ he told the magazine of Eastern Mennonite University, which noted that he had borrowed heavily from older traditions."
+        ]
+      },
+      {
+        "heading": "What the trials found",
+        "body": [
+          "Restorative justice is unusual among criminal justice reforms in having been tested in randomised experiments. In 2013 a Campbell Collaboration review led by Heather Strang and Lawrence Sherman gathered ten such experiments on three continents, covering 1,879 offenders and 734 interviewed victims, in which offenders and victims met face to face in a conference.",
+          "Nine of the ten results pointed the same way. The reviewers concluded that the conferences caused ‘a modest but highly cost-effective reduction in repeat offending, with substantial benefits for victims’. The effect on violent crime was larger than on property crime. In the seven British experiments, the estimated value of the crimes prevented was about eight times the cost of running the conferences.",
+          "Victims who took part were more satisfied with how their cases were handled, more likely to receive an apology and to think it sincere, less inclined to want revenge, and less troubled by symptoms of post-traumatic stress."
+        ]
+      },
+      {
+        "heading": "A whole country’s youth courts",
+        "body": [
+          "New Zealand went furthest. Its Children, Young Persons, and Their Families Act 1989 made the family group conference the hub of youth justice. A young offender, their family, the victim, the police and others meet and agree a plan. Judge Andrew Becroft, then New Zealand’s Principal Youth Court Judge, wrote that the conference ‘paved the way for a restorative justice approach’, though the term was not in fashion when the law was passed. By 2015 he put the share of youth offending dealt with by prompt community-based alternatives, rather than prosecution, at around 80 per cent.",
+          "Māori concerns about the old system, voiced most strongly in the 1986 Puao-te-ata-tu report, helped shape the law, and many conferences open with a karakia, a prayer. But Becroft cautioned that the conference is not, as is sometimes unrealistically claimed, the wholesale adoption of a Māori method: it also contains elements alien to indigenous models, such as representatives of the state."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Changing Lenses: A New Focus for Crime and Justice",
+        "author": "Howard Zehr (1990)",
+        "note": "The book that gave restorative justice its theory."
+      },
+      {
+        "title": "Restorative Justice Conferencing (RJC) Using Face-to-Face Meetings of Offenders and Victims: Effects on Offender Recidivism and Victim Satisfaction",
+        "author": "Heather Strang, Lawrence Sherman and others (2013)",
+        "note": "Campbell Systematic Reviews 9(1). The randomised evidence.",
+        "url": "https://econpapers.repec.org/RePEc:wly:camsys:v:9:y:2013:i:1:p:1-59"
+      },
+      {
+        "title": "Restorative justice: the real story",
+        "author": "Kathleen Daly (2002)",
+        "note": "Punishment & Society 4(1). A sympathetic but sceptical look at the movement’s founding claims."
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "Punishment and repair are not opposites",
+    "body": [
+      "The strongest objection comes from inside the field. The criminologist Kathleen Daly argues that the neat contrast between restorative and retributive justice, the first repairing harm, the second merely punishing, is ‘a highly misleading simplification, which is used to sell the superiority of restorative justice’. In practice, she says, the two depend on each other: a victim may need the offender to be clearly blamed before any repair makes sense, and one cannot assume that forgiveness or reconciliation should follow.",
+      "She also points to its limits. Restorative justice is used almost entirely to decide what happens after someone admits guilt, not to establish the facts. ‘No one has yet sketched a restorative justice process for those who do not admit to an offence,’ she wrote. The courts are still needed for every case that is denied."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: the evidence that meeting victims can modestly cut reoffending and help victims is good, but treat restorative justice as a partner to the courts, not a replacement, and be wary of anyone who sells it as the opposite of punishment."
+  },
+  "quiz": [
+    {
+      "question": "What did the judge in the 1974 Elmira case order the two young vandals to do?",
+      "options": [
+        "Meet each of their victims face to face and pay them restitution",
+        "Write letters of apology to the local newspaper",
+        "Rebuild the damaged church themselves",
+        "Serve six months in a youth prison"
+      ],
+      "answer": 0,
+      "explain": "Judge McConnell took up the probation officer’s idea. The pair knocked on the doors of the 22 victims, admitted what they had done, and paid $550 each in restitution."
+    },
+    {
+      "question": "Which question is most central to restorative justice?",
+      "options": [
+        "Who was harmed, and how can the harm be put right?",
+        "What is the maximum sentence the law allows?",
+        "How can the offender be kept away from the victims?",
+        "Was the offender’s family to blame for the crime?"
+      ],
+      "answer": 0,
+      "explain": "Restorative justice treats crime as harm to people. It brings those affected together to agree how the harm will be repaired, as the Elmira victims were visited and paid back."
+    }
+  ],
+  "sources": [
+    {
+      "title": "John Bender, ‘Restorative justice’s birth in the Canadian legal system’, Mennonite Central Committee (2020, adapted from a 1986 article)",
+      "url": "https://mcc.org/our-stories/resorative-justices-birth-canadian-legal-system"
+    },
+    {
+      "title": "Laureen Harder-Gissing, ‘Birth of restorative justice chronicled by Mennonite Archives of Ontario’, Conrad Grebel University College (2021)",
+      "url": "https://uwaterloo.ca/grebel/news/birth-restorative-justice-chronicled-mennonite-archives"
+    },
+    {
+      "title": "Chris Daponte, ‘Fergus man recognized for role in 1974 restorative justice case’, Wellington Advertiser (2025)",
+      "url": "https://www.wellingtonadvertiser.com/fergus-man-recognized-for-role-in-1974-restorative-justice-case/"
+    },
+    {
+      "title": "Fiona McAlister, ‘The birth and future of restorative justice in Waterloo Region’, Community Edition (2026)",
+      "url": "https://www.communityedition.ca/the-birth-and-future-of-restorative-justice-in-waterloo-region/"
+    },
+    {
+      "title": "CTV News Kitchener, ‘50 years later: Reckless rampage in Elmira, Ont., leads to restorative justice movement’ (2024)",
+      "url": "https://kitchener.ctvnews.ca/50-years-later-reckless-rampage-in-elmira-ont-leads-to-restorative-justice-movement-1.6786251"
+    },
+    {
+      "title": "Correctional Service Canada, Satisfying Justice, section two",
+      "url": "https://www.canada.ca/en/correctional-service/corporate/library/satisfying-justice/section-two.html"
+    },
+    {
+      "title": "H. Strang, L. Sherman, E. Mayo-Wilson, D. Woods and B. Ariel, ‘Restorative Justice Conferencing (RJC) Using Face-to-Face Meetings of Offenders and Victims’, Campbell Systematic Reviews 9(1) (2013)",
+      "url": "https://econpapers.repec.org/RePEc:wly:camsys:v:9:y:2013:i:1:p:1-59"
+    },
+    {
+      "title": "Randi B. Hagi, ‘Howard Zehr: pioneer of restorative justice’, Crossroads, Eastern Mennonite University (2015)",
+      "url": "https://emu.edu/now/crossroads/2015/07/20/howard-zehr-pioneer-of-restorative-justice/"
+    },
+    {
+      "title": "NCJRS abstract of Howard Zehr, Changing Lenses: A New Focus for Crime and Justice (1990)",
+      "url": "https://ojp.gov/ncjrs/virtual-library/abstracts/changing-lenses"
+    },
+    {
+      "title": "Judge Andrew Becroft and Sacha Norrie, ‘Playing to Win: Youth Offenders Out of Court (And Sometimes In)’, Queensland Youth Justice Forum (2015)",
+      "url": "https://www.justice.govt.nz/assets/Youth-Court-playing-to-win-youth-offenders-out-of-court.pdf"
+    },
+    {
+      "title": "Judge Andrew Becroft and Sacha Norrie, ‘Signed, Sealed – (but not yet fully) Delivered’, Courts of New Zealand",
+      "url": "https://www.courtsofnz.govt.nz/assets/speechpapers/2hjh.pdf"
+    },
+    {
+      "title": "Kathleen Daly, ‘Restorative versus retributive justice’, Criminal Justice Matters 60 (2005), extracted from ‘Restorative justice: the real story’, Punishment & Society 4(1) (2002)",
+      "url": "https://www.crimeandjustice.org.uk//sites/default/files/09627250508553613.pdf"
+    }
+  ]
+}

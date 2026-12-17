@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T05:49:00.878Z",
+  "updated": "2026-12-17T05:51:03.943Z",
   "issues": [
+    {
+      "id": 47,
+      "date": "2026-12-17",
+      "topic": "Society",
+      "title": "Twenty-Two Doors in Elmira",
+      "concept": "Restorative justice",
+      "teaser": "In 1974 two young vandals in a small Ontario town were sentenced to knock on their victims’ doors. A probation officer’s half-serious idea became a worldwide movement.",
+      "readingMinutes": 4
+    },
     {
       "id": 46,
       "date": "2026-12-16",
