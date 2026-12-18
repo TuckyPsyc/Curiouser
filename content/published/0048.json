@@ -1,0 +1,154 @@
+{
+  "id": 48,
+  "date": "2026-12-18",
+  "topic": "Technology",
+  "title": "The Flute That Played Itself",
+  "concept": "The programmable machine",
+  "teaser": "In ninth-century Baghdad three brothers described a water-powered flute that played whatever tune was set on a pinned cylinder. It is often called the first programmable machine.",
+  "readingMinutes": 4,
+  "story": [
+    "Musa ibn Shakir was, by several accounts, a robber in his youth. He turned to the stars instead, became an astronomer, and in Merv, in Khurasan, became a close friend of al-Ma’mun, then a governor and later caliph in Baghdad. When Musa died, al-Ma’mun saw to the education of his three sons, Muhammad, Ahmad and al-Hasan, and sent them to the House of Wisdom, Baghdad’s great centre of learning. Known together as the Banu Musa, the sons of Musa, they grew up to be wealthy and powerful scholars.",
+    "Each had a speciality. Muhammad worked mainly on geometry and astronomy, al-Hasan on geometry, and Ahmad on mechanics. Around 850 Ahmad’s Book of Ingenious Devices described 100 inventions, most of them worked by water. Many drew on the Greek engineers Philo of Byzantium and Heron of Alexandria, but the brothers went further than their predecessors.",
+    "A separate treatise, The Instrument Which Plays by Itself, described something stranger. Water from a tank turned a wheel and worked a pump that pushed air into a chamber feeding a flute with nine holes. Eight levers opened and closed eight of the holes. What moved the levers was a large cylinder, turned by a second water wheel, with pins on its surface whose lengths matched the notes of the melody. A tap set the cylinder’s speed. The treatise opens by promising an instrument that can play ‘any melody of our choice’, ‘sometimes with a slow rhythm and sometimes with a fast rhythm’, and ‘change from one melody to another’. It even explains how to capture a tune: a flautist’s fingers are tied by fine string to levers resting on a wax-coated cylinder, and the marks they leave are measured to make the pins.",
+    "That separation is the idea of the programmable machine. The flute, the pump and the levers stay the same; what the machine does is set by instructions held apart from it, on the pinned cylinder. Change the instructions and you change the behaviour without rebuilding the machine. For that reason the Banu Musa’s flute player is often described as the earliest known programmable machine.",
+    "The trick travelled. Pinned cylinders turned up in European clocks and organs from the fourteenth century, and later in carillons. In Lyon in the 1720s weavers began to store patterns as holes in paper and card, and Joseph-Marie Jacquard’s punched-card loom was first shown in 1801. Charles Babbage proposed punched cards for his calculating engines, and Herman Hollerith’s cards counted the American census of 1890. The phone in your pocket works on the same principle as a flute in ninth-century Baghdad: one machine, endlessly many tunes."
+  ],
+  "takeaway": "A programmable machine keeps its instructions separate from its mechanism, so changing the instructions changes what it does without rebuilding it. Around 850 the Banu Musa brothers of Baghdad described a water-powered flute whose tune was set by pins on a cylinder.",
+  "recall": {
+    "question": "In the 1880s a Japanese naval doctor stopped beriberi among sailors by changing their food, decades before vitamins were understood. What kind of illness had he tackled?",
+    "answer": "A deficiency disease: one caused by something missing from the diet, in this case what was later identified as vitamin B1.",
+    "fromIssue": 41
+  },
+  "rabbitHole": {
+    "title": "Wax, pins and punched cards",
+    "intro": "A short treatise known only from photographs has been read, argued over and rebuilt, and it sits at the start of a long line that runs to the computer.",
+    "levels": [
+      {
+        "heading": "Reading a text without its picture",
+        "body": [
+          "The Instrument Which Plays by Itself survives in a manuscript known to modern scholars from photographs, held at the Oriental Library of the Université Saint-Joseph and the library of the American University of Beirut. Its original diagram is lost. The historian Mona Sanjakdar Chaarani reconstructed one from the text and published a simplified description, admitting that the Arabic is difficult to translate.",
+          "Her reading gives the machine two water-driven systems: one that pumps air for the flute, and one that turns the pinned cylinder. It also gives what she calls a method of graphic recording, the wax-coated cylinder marked by a flautist’s fingers. She argues that the brothers were authors of three ground-breaking inventions: mechanical music, graphic recording and musical humanoid automata.",
+          "Readers disagree on one detail that matters for the word ‘programmable’. Chaarani describes the pins as fixed to the cylinder; a later reconstruction team reads the text as choosing pins that can be inserted into its surface."
+        ]
+      },
+      {
+        "heading": "From carillon to census",
+        "body": [
+          "The linguist Jan Koster has traced the European side of the story. Pegged cylinders appeared in Europe in the fourteenth century, driving the musical trains of clocks and automatic organs. Carillons in the Low Countries used iron, later brass, cylinders that could be re-pinned for new tunes, a tradition that reached its height in the seventeenth century.",
+          "In Lyon, Basile Bouchon used a perforated paper roll to control a loom around 1725, and Jean-Baptiste Falcon chained cards together in 1728. Jacquard’s loom, first presented in 1801, made the idea industrial: by 1812 there were 11,000 Jacquard looms in France. Babbage acknowledged the weaving origin of the punched cards he proposed, and Hollerith used them for the 1890 census.",
+          "Koster’s conclusion is that ‘modern information technology has its origin not in arithmetic and calculations, but in the late-medieval breakthrough’ of the pinned cylinder."
+        ]
+      },
+      {
+        "heading": "Building it again",
+        "body": [
+          "In 2015 the ZKM Center for Art and Media in Karlsruhe staged an exhibition called Allah’s Automata, and showed a reconstruction of the self-playing instrument. It was built with a team from the Berlin University of the Arts, with Liang Zhipeng on programming and mechatronics and Siegfried Zielinski behind the idea and concept.",
+          "It comes in two parts, as the treatise implies. A ‘programmer’ records the finger movements of a player of the sornay, a conical oboe, as grooves in a roller. A ‘player’ then reads the grooves and plays the tune back.",
+          "The rebuild is not a museum replica. It runs on a motor and a compressor rather than water wheels, and uses milled grooves rather than pins. What it tests is the principle: that a performance can be recorded as marks on a cylinder and then played back by a machine."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "The Book of Ingenious Devices (Kitab al-Hiyal)",
+        "author": "The Banu Musa, translated by Donald R. Hill (1979)",
+        "note": "The brothers’ hundred devices in English, with commentary."
+      },
+      {
+        "title": "On the prehistory of programmable machines: musical automata, looms, calculators",
+        "author": "Teun Koetsier (2001)",
+        "note": "Mechanism and Machine Theory 36(5). A scholarly history of the idea."
+      },
+      {
+        "title": "The Automatic Mechanical Hydraulic Organ of the Banu Musa ibn Shakir",
+        "author": "Mona Sanjakdar Chaarani (2021)",
+        "note": "A reconstruction of how the self-playing instrument worked.",
+        "url": "https://muslimheritage.com/hydraulic-organ-of-banu-musa/"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "First depends on what you count",
+    "body": [
+      "The idea of a programmable machine is not in doubt; the claim to be first is. In 2007 Noel Sharkey, a professor of artificial intelligence and robotics at the University of Sheffield, argued that Heron of Alexandria had built a programmable robot in the first century AD, some 800 years before the Banu Musa. Heron’s cart for the stage was driven by a falling weight; a string wound around pegs on its axle, and how it was wound decided when the cart went forward or back. Sharkey’s test of programmability is that instructions can be changed without taking the machine apart.",
+      "Others set the bar higher. Jan Koster keeps ‘programmable in the true sense’ for cylinders that can be re-pinned and for punched cards; a musical box’s fixed cylinder, he notes, is rigid. By that standard the Banu Musa’s claim depends on whether their pins could be moved, which readers of the text dispute."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: the Banu Musa’s flute player is a genuine and early programmable machine, but treat ‘the first’ as a matter of definition, with Heron’s cart a serious rival."
+  },
+  "quiz": [
+    {
+      "question": "In the Banu Musa’s self-playing flute, what decided which holes were opened and when?",
+      "options": [
+        "Pins on a cylinder turned by a water wheel",
+        "A musician hidden inside the machine",
+        "Weights dropped one by one into a tank",
+        "A clock that struck on the hour"
+      ],
+      "answer": 0,
+      "explain": "A large cylinder, turned by a second water wheel, carried pins whose lengths matched the notes. They moved eight levers that opened and closed eight of the flute’s nine holes."
+    },
+    {
+      "question": "Which of these is a programmable machine in the sense of the story?",
+      "options": [
+        "A loom whose pattern is set by a chain of punched cards that can be swapped",
+        "A water wheel that always turns a millstone at the same speed",
+        "A flute played by a musician’s fingers",
+        "A bell that rings when struck by hand"
+      ],
+      "answer": 0,
+      "explain": "A programmable machine keeps its instructions separate from its mechanism. Swap the cards on a Jacquard-style loom and it weaves a new pattern without being rebuilt, just as new pins gave the flute a new tune."
+    }
+  ],
+  "sources": [
+    {
+      "title": "J. J. O’Connor and E. F. Robertson, ‘Banu Musa brothers’, MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Banu_Musa/"
+    },
+    {
+      "title": "‘Banū Mūsā’, Biographical Encyclopedia of Astronomers (Springer), via McGill University",
+      "url": "https://islamsci.mcgill.ca/RASI/BEA/Banu_Musa_BEA.htm"
+    },
+    {
+      "title": "Wikipedia, ‘Banū Mūsā brothers’",
+      "url": "https://en.wikipedia.org/wiki/Ban%C5%AB_M%C5%ABs%C4%81_brothers"
+    },
+    {
+      "title": "Mona Sanjakdar Chaarani, ‘The Automatic Mechanical Hydraulic Organ of the Banu Musa ibn Shakir’, Muslim Heritage (2021)",
+      "url": "https://muslimheritage.com/hydraulic-organ-of-banu-musa/"
+    },
+    {
+      "title": "ZKM Center for Art and Media, ‘Das Instrument, das selbständig spielen kann’ (reconstruction for Allah’s Automata, 2015)",
+      "url": "https://zkm.de/en/node/62543"
+    },
+    {
+      "title": "ZKM Center for Art and Media, ‘Automatische hydraulische Orgel der Banū Mūsā ibn Shākir’",
+      "url": "https://zkm.de/index%2Ephp/en/node/62659"
+    },
+    {
+      "title": "‘The Musa Brothers Build the First Programmable Machine’, HistoryofInformation.com",
+      "url": "https://historyofinformation.com/detail.php?entryid=699"
+    },
+    {
+      "title": "Wikipedia, ‘Program (machine)’",
+      "url": "https://en.wikipedia.org/wiki/Program_(machine)"
+    },
+    {
+      "title": "Jan Koster, ‘From Carillon to IBM’ (2003)",
+      "url": "https://www.let.rug.nl/koster/musicbox/musicbox1.htm"
+    },
+    {
+      "title": "Jan Koster, ‘From Carillon to IBM’, part 2",
+      "url": "https://www.let.rug.nl/koster/musicbox/musicbox2"
+    },
+    {
+      "title": "Wilson Rothman, ‘World’s First Programmable Robot Dates Back to 60 AD’, Gizmodo (2007)",
+      "url": "https://gizmodo.com/worlds-first-programmable-robot-dates-back-to-60-ad-vi-275647"
+    },
+    {
+      "title": "Heather McDougal, ‘Automata in the Ancient World’, Cabinet of Wonders (2007), quoting Noel Sharkey in New Scientist (archived copy)",
+      "url": "https://git.captnemo.in/nemo/hn-classics/src/branch/master/_stories/2007/13546695.md"
+    }
+  ]
+}

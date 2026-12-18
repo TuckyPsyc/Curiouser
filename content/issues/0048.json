@@ -42,7 +42,7 @@
       {
         "heading": "Building it again",
         "body": [
-          "In 2015 the ZKM Center for Art and Media in Karlsruhe staged an exhibition called Allah's Automata, and commissioned a reconstruction of the self-playing instrument. It was built with a team from the Berlin University of the Arts, with Liang Zhipeng on programming and mechatronics and Siegfried Zielinski behind the idea and concept.",
+          "In 2015 the ZKM Center for Art and Media in Karlsruhe staged an exhibition called Allah's Automata, and showed a reconstruction of the self-playing instrument. It was built with a team from the Berlin University of the Arts, with Liang Zhipeng on programming and mechatronics and Siegfried Zielinski behind the idea and concept.",
           "It comes in two parts, as the treatise implies. A 'programmer' records the finger movements of a player of the sornay, a conical oboe, as grooves in a roller. A 'player' then reads the grooves and plays the tune back.",
           "The rebuild is not a museum replica. It runs on a motor and a compressor rather than water wheels, and uses milled grooves rather than pins. What it tests is the principle: that a performance can be recorded as marks on a cylinder and then played back by a machine."
         ]

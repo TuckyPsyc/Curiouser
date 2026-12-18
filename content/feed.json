@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T05:51:03.943Z",
+  "updated": "2026-12-18T05:49:43.433Z",
   "issues": [
+    {
+      "id": 48,
+      "date": "2026-12-18",
+      "topic": "Technology",
+      "title": "The Flute That Played Itself",
+      "concept": "The programmable machine",
+      "teaser": "In ninth-century Baghdad three brothers described a water-powered flute that played whatever tune was set on a pinned cylinder. It is often called the first programmable machine.",
+      "readingMinutes": 4
+    },
     {
       "id": 47,
       "date": "2026-12-17",

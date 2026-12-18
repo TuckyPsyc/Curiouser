@@ -1,0 +1,27 @@
+{
+  "issue": 48,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-18T05:49:33Z",
+  "summary": "One small change: I cut the claim that ZKM 'commissioned' the 2015 reconstruction, which no source I could open says. Everything else checked out, including the three quotations from the treatise, which ZKM's page gives word for word.",
+  "claims": { "checked": 87, "confirmed": 86, "corrected": 0, "removed": 1 },
+  "links": { "checked": 13, "working": 13, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "rabbit hole, level 3, paragraph 1",
+      "before": "staged an exhibition called Allah's Automata, and commissioned a reconstruction of the self-playing instrument.",
+      "after": "staged an exhibition called Allah's Automata, and showed a reconstruction of the self-playing instrument.",
+      "why": "The exhibition (ZKM, October 2015 to February 2016) and the Berlin University of the Arts reconstruction are confirmed, but neither ZKM's pages nor the exhibition review say ZKM commissioned it. Cut the unverified word.",
+      "source": "https://muslimheritage.com/allahs-automata/"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Sources differ on who wrote the Book of Ingenious Devices: Wikipedia's Banu Musa article calls it Ahmad's work, while the Book of Ingenious Devices article and the ISMI database credit the three brothers jointly. MacTutor confirms Ahmad was the brothers' mechanic, so 'Ahmad's' is defensible and was left alone.",
+    "Wikipedia's 'Banū Mūsā brothers' page would not open directly; I checked the same article through the Wikiwand mirror and it supports what the story uses it for.",
+    "Koetsier's paper is cited as Mechanism and Machine Theory 36(5), 2001, pp. 589-603; one database dates it July 2002, probably the online date. The year 2001 was left as it is.",
+    "Chaarani's article was first printed in the 2015 Allah's Automata catalogue; the 2021 date is when Muslim Heritage published it online."
+  ]
+}
