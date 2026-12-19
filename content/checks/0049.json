@@ -1,0 +1,28 @@
+{
+  "issue": 49,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-19T05:48:00Z",
+  "summary": "One small change: the link to Charlotte Ward's article on Cook at Waalumbaal Birri would not open, so I swapped it for the PDF of the same article and gave it its proper title. Every claim, date and quotation in the story checked out.",
+  "claims": { "checked": 62, "confirmed": 62, "corrected": 0, "removed": 0 },
+  "links": { "checked": 10, "working": 9, "replaced": 1, "removed": 0 },
+  "lookingGlass": { "rating": "Contested", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "sources, item 3",
+      "before": "Ward, chapter on Cook at Waalumbaal Birri, ANU Press — https://press-files.anu.edu.au/downloads/press/n8444/html/01_ward.xhtml",
+      "after": "Charlotte Ward, 'Reconciling his history: How revisiting the memory of Cook's visit facilitated a process of reconciliation within the Cooktown community', Aboriginal History 44 (2020), ANU Press — https://press-files.anu.edu.au/downloads/press/n8444/pdf/01_ward.pdf",
+      "why": "The HTML link could not be opened. The PDF of the same article loads and supports what the story uses it for ('On 11 June 1770, close to midnight', Waalumbaal Birri, 48 days of repairs). The old title also didn't name the article.",
+      "source": "https://press-files.anu.edu.au/downloads/press/n8444/pdf/01_ward.pdf"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Hope Vale is about 46 km north-west of Cooktown by road (Wikipedia); the story's 'north of Cooktown' is loose but fair, so it was left alone.",
+    "Cook's 'so called by the Natives' line is from his 23 August 1770 entry (Wordorigins), which fits 'later that month'.",
+    "Levinson's 13.9-degree mean error is for 120 bush trials; across all 160 trials it was 13.6 degrees, with 45 errors (28 per cent) of five degrees or less. The story uses each figure correctly.",
+    "Levinson says the Western Desert figures (Lewis 1976, mean error 13.71 degrees) are 'interestingly comparable'; the story's 'about as well' is a fair paraphrase.",
+    "In Li and Gleitman's study the blinds-up and outdoor groups fell between the Dutch and Tzeltal (absolute) patterns rather than becoming fully absolute; 'shifted towards absolute ones' says exactly that."
+  ]
+}

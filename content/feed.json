@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T05:49:43.433Z",
+  "updated": "2026-12-19T05:48:10.193Z",
   "issues": [
+    {
+      "id": 49,
+      "date": "2026-12-19",
+      "topic": "Language",
+      "title": "The Lagoon West of the Airport",
+      "concept": "The absolute frame of reference",
+      "teaser": "The people who gave English the word kangaroo speak a language with no spatial left or right. Everything is north, south, east or west.",
+      "readingMinutes": 4
+    },
     {
       "id": 48,
       "date": "2026-12-18",

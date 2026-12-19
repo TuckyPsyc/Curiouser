@@ -1,0 +1,141 @@
+{
+  "id": 49,
+  "date": "2026-12-19",
+  "topic": "Language",
+  "title": "The Lagoon West of the Airport",
+  "concept": "The absolute frame of reference",
+  "teaser": "The people who gave English the word kangaroo speak a language with no spatial left or right. Everything is north, south, east or west.",
+  "readingMinutes": 4,
+  "story": [
+    "On 11 June 1770, close to midnight, the Endeavour struck what is now called the Great Barrier Reef. James Cook limped her into a river mouth on the coast of what is now Queensland, and from 17 June to 4 August the crew beached and repaired her there. The river was Waalumbaal Birri, in the lands of the Guugu Yimithirr people; Cook called it the Endeavour River. It was the longest stop of the voyage on the Australian coast, and the crew took away a word. On 4 August Cook wrote of the ‘Kangooroo, or Kanguru’, and later that month added ‘so called by the Natives’. In Guugu Yimithirr, gangurru names the male of a large black or grey kangaroo.",
+    "The language had something stranger in it than a new animal. Its speakers do not describe where things are by left and right. They use four roots, gungga-, jiba-, naga- and guwa-, which the linguist John Haviland says mean roughly the same as north, south, east and west. Each labels a quadrant rather than an exact point, and dozens of words are built from them. According to Haviland, Tulo Gordon once described a lagoon as lying west of the Cooktown airport, where an English speaker would say to the right as you drive to the airport. ‘But white fellows wouldn’t understand that,’ Gordon added.",
+    "The directions go deeper than words. In 1980 Haviland filmed a man at Hopevale, the community north of Cooktown, telling how he and a companion had been shipwrecked in a ketch. In 1982 the linguist Stephen Levinson filmed him telling the story again. The two tellings matched in their compass orientation, according to Levinson, ‘down to the details of which way the ketch rolled over’. When Levinson asked ten men to point to unseen places, some of them hundreds of kilometres away, their average error was 13.9 degrees, which he put at less than four per cent.",
+    "Linguists call this the absolute frame of reference. There are broadly three ways to say where something is. A relative frame uses the speaker’s own body: the cup is to my left. An intrinsic frame uses the object: the cat is in front of the car. An absolute frame uses fixed bearings that do not turn when you turn: the cup is to the north. English leans on the first two. Guugu Yimithirr, in Levinson’s words, is ‘more or less completely absolute in spatial description’, so its speakers have to keep track of direction at all times just to talk.",
+    "That makes it a test case for an old question, whether the language you speak shapes how you think. Levinson’s experiments led him to conclude that ‘Whorfian effects may in fact be demonstrable in the spatial domain’, after Benjamin Lee Whorf, who argued that language shapes thought. Left and right feel like the natural way to carve up space, but they are one choice among several, and a whole people manage perfectly well without them when describing space."
+  ],
+  "takeaway": "An absolute frame of reference describes where things are by fixed bearings such as north and south, rather than by left, right or front. Guugu Yimithirr, the Australian language that gave English ‘kangaroo’, uses it for almost all spatial description.",
+  "recall": {
+    "question": "When a 1954 prophecy of a world-ending flood failed, some believers reportedly clung harder to their faith. What name did psychologists give to the discomfort of holding beliefs or actions that clash?",
+    "answer": "Cognitive dissonance: the pressure to make clashing beliefs and actions fit, often by changing a belief rather than admitting a mistake.",
+    "fromIssue": 45
+  },
+  "rabbitHole": {
+    "title": "Kangaroos, compasses and a word that travelled",
+    "intro": "A myth about a word, a mental map that covers hundreds of kilometres, and a borrowing that went the wrong way round.",
+    "levels": [
+      {
+        "heading": "No, it doesn’t mean ‘I don’t know’",
+        "body": [
+          "The popular story says that when Cook’s men pointed at a kangaroo and asked its name, a local man answered ‘I don’t know’, and that this is what ‘kangaroo’ means. It still turns up in popular culture, including in the 2016 film Arrival. The Macquarie Dictionary says the story was debunked in the 1970s: gangurru is a real Guugu Yimithirr word for a kind of kangaroo, one of at least eight varieties named in the language.",
+          "The confusion has a history. Cook’s crew wrote the word down on the Endeavour River, but when the First Fleet reached Sydney in 1788 the local people did not know it. Watkin Tench wrote in 1793 that it was ‘a name unknown to them for any animal, until we introduced it’. In 1820 Phillip Parker King recorded a different word, menuah, and the Macquarie Dictionary traces the myth back to him. It suggests King was given minha, a general word for an edible animal."
+        ]
+      },
+      {
+        "heading": "A map carried in the head",
+        "body": [
+          "Levinson’s pointing test is worth looking at closely. He asked ten Guugu Yimithirr men, aged from 35 to over 70, to point to named places they could not see, some of them several hundred kilometres away as the crow flies. Over 120 trials in the bush the mean error was 13.9 degrees. Across 160 trials, more than a quarter of the errors were five degrees or less. Levinson’s summary was that ‘GY speakers maintain a mental map of a large terrain’.",
+          "That is the skill an absolute language demands. If you must say that the knife is to the south of the plate, you have to know where south is, indoors and out, at all times. Levinson compared his results with an earlier study of men in the Western Desert, who did about as well.",
+          "Haviland adds a caution. Guugu Yimithirr also has words for front, back and between, and its lexicon distinguishes left from right hands. Calling the whole system ‘absolute’, he wrote, is ‘misleading’. The compass words dominate, but they are not the only tools speakers have."
+        ]
+      },
+      {
+        "heading": "The word that came home as an English one",
+        "body": [
+          "The word gangurru went on a strange journey. Cook’s crew took it from the Endeavour River to England, and the First Fleet brought it back to Australia, to Sydney, far to the south, where a quite different language was spoken.",
+          "According to the Macquarie Dictionary, the Dharug people around Sydney adopted ‘kangaroo’ from the settlers, apparently taking it for an English word meaning an animal to eat, and asked whether the newcomers’ cattle were kangaroo. Tench recorded the local names for the grey and red kangaroos as Pat-ag-a-ràn and Bàg-a-ray. Elsewhere, Baagandji speakers later used gaangurru for the horse.",
+          "So a Guugu Yimithirr word for one kind of kangaroo became the English name for the whole family, and then spread back across Australia as a foreign word. Borrowing between languages rarely goes in a straight line."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Space in Language and Cognition: Explorations in Cognitive Diversity",
+        "author": "Stephen C. Levinson (2003)",
+        "note": "The full case for frames of reference and their effect on thinking, with Guugu Yimithirr at its heart."
+      },
+      {
+        "title": "Through the Language Glass: Why the World Looks Different in Other Languages",
+        "author": "Guy Deutscher (2010)",
+        "note": "A lively popular account, with a long section on Guugu Yimithirr and the kangaroo."
+      },
+      {
+        "title": "Guugu Yimithirr cardinal directions",
+        "author": "John B. Haviland (1998)",
+        "note": "Ethos 26(1). How the compass words are actually used in speech and gesture.",
+        "url": "https://pages.ucsd.edu/%7Ejhaviland/Publications/ETHOSw.Diags.pdf"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "Maybe the landscape, not the language",
+    "body": [
+      "Nobody disputes that Guugu Yimithirr describes space in compass terms. The argument is over whether the language changes how its speakers think. In 2002 the psychologists Peggy Li and Lila Gleitman gave English-speaking students at the University of Pennsylvania a rotation task used in Levinson’s studies: remember a row of toy animals, turn round, and make it the same. In a bare room with the blinds down they answered like Dutch speakers. With the blinds up, or outdoors among buildings, their answers shifted towards absolute ones. They argued that the causation may run the other way: cultures that reason about space differently come to use different words.",
+      "Levinson and colleagues replied that Li and Gleitman had not distinguished the relevant frames of reference and had ‘misinterpreted the results of their own experiments’. The debate has not been settled."
+    ],
+    "confidence": "Contested",
+    "verdict": "Where that leaves you: the way Guugu Yimithirr speakers talk about space is well documented, but treat the claim that the language itself reshapes their thinking as a live scientific argument rather than a finding."
+  },
+  "quiz": [
+    {
+      "question": "What did Stephen Levinson notice when he filmed a Hopevale man retelling his shipwreck story in 1982?",
+      "options": [
+        "The compass orientation of his telling matched one filmed in 1980, down to which way the ketch rolled over",
+        "He now told the story using left and right instead of compass directions",
+        "He could no longer remember where the shipwreck had happened",
+        "He told it in English because the old words had been forgotten"
+      ],
+      "answer": 0,
+      "explain": "Haviland had filmed the same story in 1980. The two tellings matched in their compass orientation, according to Levinson, ‘down to the details of which way the ketch rolled over’."
+    },
+    {
+      "question": "Which sentence uses an absolute frame of reference?",
+      "options": [
+        "The cup is to the north of the plate",
+        "The cup is to my left",
+        "The cat is in front of the car",
+        "The book is behind you"
+      ],
+      "answer": 0,
+      "explain": "An absolute frame uses fixed bearings that don’t turn when you turn, like north. ‘To my left’ depends on the speaker’s body, and ‘in front of the car’ on the object."
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Museum of Australia, ‘Waalumbaal Birri (Endeavour River)’, Endeavour voyage: the untold stories of Cook and the First Australians",
+      "url": "https://nma.gov.au/exhibitions/endeavour-voyage/waalumbaal-birri-endeavour-river"
+    },
+    {
+      "title": "National Museum of Australia, ‘Kangaroo’, Defining Symbols of Australia",
+      "url": "https://www.nma.gov.au/exhibitions/defining-symbols-australia/kangaroo"
+    },
+    {
+      "title": "Charlotte Ward, ‘Reconciling his history: How revisiting the memory of Cook’s visit facilitated a process of reconciliation within the Cooktown community’, Aboriginal History 44 (2020), ANU Press",
+      "url": "https://press-files.anu.edu.au/downloads/press/n8444/pdf/01_ward.pdf"
+    },
+    {
+      "title": "Macquarie Dictionary, ‘The origin of kangaroo: getting to the bottom of an Australian furphy’ (2019)",
+      "url": "https://www.macquariedictionary.com.au/the-origin-of-kangaroo-getting-to-the-bottom-of-an-australian-furphy/"
+    },
+    {
+      "title": "David Wilton, ‘kangaroo’, Wordorigins.org (2021)",
+      "url": "https://www.wordorigins.org/big-list-entries/kangaroo"
+    },
+    {
+      "title": "Stephen C. Levinson, ‘Language and cognition: the cognitive consequences of spatial description in Guugu Yimithirr’, Journal of Linguistic Anthropology 7(1) (1997)",
+      "url": "https://pure.mpg.de/pubman/item/item_66622_3/component/file_66623/1997_Spatial_description_in_Guugu_Yimithirr.pdf"
+    },
+    {
+      "title": "John B. Haviland, ‘Guugu Yimithirr cardinal directions’, Ethos 26(1) (1998)",
+      "url": "https://pages.ucsd.edu/%7Ejhaviland/Publications/ETHOSw.Diags.pdf"
+    },
+    {
+      "title": "Peggy Li and Lila Gleitman, ‘Turning the tables: language and spatial reasoning’, Cognition 83 (2002) 265–294",
+      "url": "https://www.sas.upenn.edu/~gleitman/papers/Li%20&%20Gleitman%202002_Turning%20the%20tables.pdf"
+    },
+    {
+      "title": "Stephen C. Levinson, Sotaro Kita, Daniel Haun and Björn Rasch, ‘Returning the tables: language affects spatial reasoning’, Cognition 84(2) (2002) 155–188",
+      "url": "https://forms.mpi.nl/node/48066"
+    }
+  ]
+}
