@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-19T05:48:10.193Z",
+  "updated": "2026-12-20T05:50:36.558Z",
   "issues": [
+    {
+      "id": 50,
+      "date": "2026-12-20",
+      "topic": "Health & Medicine",
+      "title": "The Gene That Should Have Vanished",
+      "concept": "Heterozygote advantage",
+      "teaser": "Sickle-cell disease killed children, yet the gene behind it was common across East Africa. In 1953 Anthony Allison showed why: one copy protects against malaria.",
+      "readingMinutes": 4
+    },
     {
       "id": 49,
       "date": "2026-12-19",

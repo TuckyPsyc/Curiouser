@@ -1,0 +1,34 @@
+{
+  "issue": 50,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-20T05:50:30Z",
+  "summary": "Two small changes: I cut one quotation from a 2014 commentary that I couldn't open to confirm, and swapped that commentary's link for the 2014 laboratory paper the story actually describes. Everything else checked out.",
+  "claims": { "checked": 56, "confirmed": 55, "corrected": 0, "removed": 1 },
+  "links": { "checked": 16, "working": 15, "replaced": 1, "removed": 0 },
+  "lookingGlass": { "rating": "Settled", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "rabbit hole, level 3 ('When two protections cancel out'), paragraph 2",
+      "before": "in children who inherited both, the protection largely disappeared. As a 2014 commentary by Chanaki Amaratunga and Rick Fairhurst summed it up, 'HbAS children who co-inherit α+thalassemia are not protected from malaria.'",
+      "after": "in children who inherited both, the protection largely disappeared.",
+      "why": "The quotation could not be confirmed word for word: the commentary would not open from here and no other copy was found. The point it made is already in the paragraph and is confirmed by the 2005 Nature Genetics abstract (Williams and others), so the sentence was cut cleanly.",
+      "source": "https://rdm.ox.ac.uk/publications/39700"
+    },
+    {
+      "where": "sources, item 11",
+      "before": "Chanaki Amaratunga and Rick M. Fairhurst, 'α+Thalassemia antagonizes the malaria-protective effects of sickle-cell trait', EBioMedicine (2014) — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4457403/",
+      "after": "D. Herbert Opi and others, 'Mechanistic studies of the negative epistatic malaria-protective interaction between sickle cell trait and α+thalassemia', EBioMedicine 1 (2014) — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4397954/",
+      "why": "The commentary's link could not be opened or confirmed. The 2014 laboratory work in the story (sickle-cell trait reduces cytoadhesion and rosetting; alpha-plus thalassaemia 'consistently reversed these effects') comes from Opi and others, which loads and says exactly that.",
+      "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4397954/"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Allison's quotation ('persons with the sickle-cell trait have a considerable natural resistance...') is confirmed in Ricki Lewis's PLOS DNA Science post, which attributes it to his 1954 paper in Transactions of the Royal Society of Tropical Medicine and Hygiene. I couldn't read the 1954 paper itself, so this rests on one good secondary source.",
+    "The Kampala details (government dispenser, markets, heel-prick samples, ages 5 months to 5 years) come from HHMI's educator materials, citing Allison's own 2002 account. Wikipedia gives the ages as six months to four years. I kept the HHMI version, which rests on Allison's own words.",
+    "The Kilifi paper says it involved 'a total of >3000 children'; its two analysed cohorts add up to just under 3,000 (323 and 2,655). The story repeats the paper's own figure. 'Almost 90 per cent' against severe malaria is also the paper's own abstract wording; its table gives about 83 per cent for all severe malaria.",
+    "The link to Wikipedia's 'Genetic_resistance_to_malaria' could not be opened directly, but search shows it as the same page as 'Human genetic resistance to malaria', which loaded, so it counts as checked."
+  ]
+}

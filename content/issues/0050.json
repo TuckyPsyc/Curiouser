@@ -43,7 +43,7 @@
         "heading": "When two protections cancel out",
         "body": [
           "Malaria has left more than one mark on human genes. Alpha-plus thalassaemia, a mild inherited change in haemoglobin, also protects children against severe malaria, and some children inherit both it and the sickle-cell trait.",
-          "You might expect the two protections to add up. In 2005 Williams and his colleagues in Kenya reported the opposite, a case of what geneticists call negative epistasis: in children who inherited both, the protection largely disappeared. As a 2014 commentary by Chanaki Amaratunga and Rick Fairhurst summed it up, 'HbAS children who co-inherit α+thalassemia are not protected from malaria.'",
+          "You might expect the two protections to add up. In 2005 Williams and his colleagues in Kenya reported the opposite, a case of what geneticists call negative epistasis: in children who inherited both, the protection largely disappeared.",
           "Laboratory work published in 2014 offered a reason. The sickle-cell trait reduces the parasite's ability to make infected cells stick to blood vessel walls and to each other, and alpha-plus thalassaemia consistently reversed those reductions. Genes, like medicines, can interact."
         ]
       }
@@ -145,8 +145,8 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3545189/"
     },
     {
-      "title": "Chanaki Amaratunga and Rick M. Fairhurst, 'α+Thalassemia antagonizes the malaria-protective effects of sickle-cell trait', EBioMedicine (2014)",
-      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4457403/"
+      "title": "D. Herbert Opi and others, 'Mechanistic studies of the negative epistatic malaria-protective interaction between sickle cell trait and α+thalassemia', EBioMedicine 1 (2014)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4397954/"
     },
     {
       "title": "Gianfranco Modiano, Bianca Maria Ciminelli and Pier Franco Pignatti, 'Cystic fibrosis and lactase persistence: a possible correlation', European Journal of Human Genetics 15 (2007) 255–259",

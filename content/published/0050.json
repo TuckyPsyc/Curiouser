@@ -1,0 +1,160 @@
+{
+  "id": 50,
+  "date": "2026-12-20",
+  "topic": "Health & Medicine",
+  "title": "The Gene That Should Have Vanished",
+  "concept": "Heterozygote advantage",
+  "teaser": "Sickle-cell disease killed children, yet the gene behind it was common across East Africa. In 1953 Anthony Allison showed why: one copy protects against malaria.",
+  "readingMinutes": 4,
+  "story": [
+    "Anthony Allison was born in South Africa in 1925 and spent most of his childhood on his father’s farm at Gilgil, in Kenya’s Rift Valley. In 1949, by then studying at Oxford, he went back to Kenya with an Oxford University expedition to Mount Kenya. He took blood samples from Kenyans to study blood groups and other inherited markers. One of the tests was for the sickle-cell trait.",
+    "What he found made no sense. A person who inherits the sickle-cell gene from both parents has sickle-cell disease, and in East Africa at the time the disease usually killed children before they grew up. A gene like that ought to grow rarer with every generation. Yet in some coastal areas more than 20 per cent of people carried one copy, far above the 7 to 8 per cent recorded among African Americans. The trait was commoner in the humid lowlands than in the drier highlands, and across East Africa it reached up to 40 per cent in places where malaria was rife.",
+    "Allison suspected malaria and went back to test it in 1953. Around Kampala, in Uganda, he went with a government dispenser to markets and took heel-prick blood from children aged five months to five years. Children with the trait had fewer malaria parasites in their blood. Then he tried a blunter experiment on 30 adult men: 15 with the trait and 15 without, given Plasmodium falciparum through infected blood or the bites of infected mosquitoes. The parasite took hold in 14 of the 15 men without the trait, and in only 2 of the 15 with it. Whether the men gave informed consent is unclear from the papers. Allison concluded that ‘persons with the sickle-cell trait have a considerable natural resistance to infection with Plasmodium falciparum’.",
+    "The idea he had found is called heterozygote advantage. A heterozygote carries two different versions of a gene, one from each parent. Here, two copies of the sickle-cell version cause a deadly disease, no copies leave a child exposed to malaria, and one copy gives the best odds of all. Where malaria kills many young children, carriers survive more often and pass the gene on, so it stays common despite the children it kills. Geneticists call such a balance a balanced polymorphism. Allison’s claim was met with scepticism at first, but in 2005 a study of over 3,000 children in Kilifi, on the Kenyan coast, found the trait almost 90 per cent protective against severe or complicated malaria.",
+    "So the map of one disease can be the shadow of another. Sickle-cell disease is common in Africa, and in parts of India and Greece that were once heavily malarious, because in those places malaria was the deadlier threat."
+  ],
+  "takeaway": "Heterozygote advantage is when carrying one copy of a gene variant helps you survive better than carrying none or two. One copy of the sickle-cell gene protects against malaria, which is why a gene that causes a deadly disease stays common where malaria is rife.",
+  "recall": {
+    "question": "Around the Tibetan Plateau, neighbouring greenish warblers interbreed, but where the two ends of the chain meet in Siberia the birds ignore each other. What is such a chain of populations called?",
+    "answer": "A ring species: a chain of populations around a barrier in which neighbours interbreed but the two ends, where they meet, do not.",
+    "fromIssue": 43
+  },
+  "rabbitHole": {
+    "title": "Carriers, survivors and a gene that cancels another",
+    "intro": "Protection that isn’t immunity, a theory that was waiting for its proof, and a second gene that undoes the first.",
+    "levels": [
+      {
+        "heading": "Protected, not immune",
+        "body": [
+          "The popular version says that sickle-cell carriers can’t get malaria. They can. The haematologist Lucio Luzzatto puts it simply: ‘AS heterozygotes do get malaria’, but ‘very rarely do AS heterozygotes die of malaria’.",
+          "The clearest numbers come from the Kilifi study, led by Thomas Williams and published in 2005. It followed more than 3,000 children on the Kenyan coast. Carrying the trait was 50 per cent protective against mild malaria, 75 per cent protective against being admitted to hospital with malaria, and almost 90 per cent protective against severe or complicated malaria. It made no difference to how often children carried parasites without symptoms, and it had no significant effect on any other childhood disease.",
+          "So the trait does not keep the parasite out. It stops an infection turning into the kind that kills, which is exactly what natural selection would reward."
+        ]
+      },
+      {
+        "heading": "An idea waiting for its proof",
+        "body": [
+          "Allison was not the first to wonder. In 1946 E. A. Beet, writing about the Balovale District of what was then Northern Rhodesia, suggested that sickling might protect against malaria. In 1949 the geneticist J. B. S. Haldane proposed that thalassaemia, another inherited blood disorder, might be common because it protected against malaria. Luzzatto calls Allison’s work ‘the first test of Haldane’s hypothesis’.",
+          "The theory behind it had been worked out on fruit flies. A balanced polymorphism, a term associated with Allison’s Oxford mentor E. B. Ford, is a state in which two versions of a gene both persist because selection keeps pushing their frequencies back towards a middle point. Sickle cell showed that it happened in humans too.",
+          "How the protection works is still being argued over. One leading idea is that red cells infected with the parasite sickle more readily and are cleared from the blood. Luzzatto notes that the parasite grows normally in carrier cells in the laboratory, so the protection is not simply a matter of the parasite failing to get in."
+        ]
+      },
+      {
+        "heading": "When two protections cancel out",
+        "body": [
+          "Malaria has left more than one mark on human genes. Alpha-plus thalassaemia, a mild inherited change in haemoglobin, also protects children against severe malaria, and some children inherit both it and the sickle-cell trait.",
+          "You might expect the two protections to add up. In 2005 Williams and his colleagues in Kenya reported the opposite, a case of what geneticists call negative epistasis: in children who inherited both, the protection largely disappeared.",
+          "Laboratory work published in 2014 offered a reason. The sickle-cell trait reduces the parasite’s ability to make infected cells stick to blood vessel walls and to each other, and alpha-plus thalassaemia consistently reversed those reductions. Genes, like medicines, can interact."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Protection afforded by sickle-cell trait against subtertian malarial infection",
+        "author": "A. C. Allison (1954)",
+        "note": "British Medical Journal 1(4857): 290–294. The original paper, with the experiment on 30 men.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/13115700/"
+      },
+      {
+        "title": "Sickle cell anaemia and malaria",
+        "author": "Lucio Luzzatto (2012)",
+        "note": "Mediterranean Journal of Hematology and Infectious Diseases. A clear review of the history and the biology.",
+        "url": "https://www.mjhid.org/mjhid/article/download/2012.065/478/2103?inline=1"
+      },
+      {
+        "title": "Sickle cell trait and the risk of Plasmodium falciparum malaria and other childhood diseases",
+        "author": "Thomas N. Williams and colleagues (2005)",
+        "note": "Journal of Infectious Diseases 192(1). The Kilifi study that measured the protection.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3545189/"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "none",
+    "heading": "Solid ground, but don’t stretch it",
+    "body": [
+      "There is no serious case against heterozygote advantage in sickle cell and malaria. Luzzatto calls it ‘one of the best documented examples in the human species of balanced polymorphism’. The geography of the gene, Allison’s experiments and large modern studies all point the same way. What is still debated is how the protection works, not whether it exists.",
+      "The danger is stretching it. Once the sickle-cell story became famous, heterozygote advantage was proposed for other common inherited diseases. The best known is cystic fibrosis, whose carriers were said to resist cholera. That remains unproven. A 2007 paper by Gianfranco Modiano and colleagues, which argued that carriers do have some advantage, found ‘no stringent indication’ that Europeans had been especially exposed to cholera. A 2017 review by Michael Lucas concluded there was ‘no evidence for a selective advantage stemming from refractoriness to cholera’."
+    ],
+    "confidence": "Settled",
+    "verdict": "Where that leaves you: treat sickle cell and malaria as a firmly established case, but be wary when the same explanation is offered for other inherited diseases without the same weight of evidence."
+  },
+  "quiz": [
+    {
+      "question": "What happened in Anthony Allison’s experiment on 30 men given falciparum malaria?",
+      "options": [
+        "The parasite took hold in 14 of the 15 men without the sickle-cell trait, but in only 2 of the 15 with it",
+        "All 30 men became infected equally, whatever their blood",
+        "The men with the trait became more seriously ill than the others",
+        "None of the men became infected, so the test was abandoned"
+      ],
+      "answer": 0,
+      "explain": "Of 15 men without the trait, 14 became infected; of 15 with it, only 2 did. Allison concluded that carriers have ‘a considerable natural resistance’ to the parasite."
+    },
+    {
+      "question": "Why does the sickle-cell gene stay common where malaria is rife, even though two copies cause a deadly disease?",
+      "options": [
+        "Carriers of one copy survive malaria more often and pass the gene on",
+        "The gene mutates afresh in every generation",
+        "People with two copies are protected from all infections",
+        "Malaria parasites spread the gene from person to person"
+      ],
+      "answer": 0,
+      "explain": "That is heterozygote advantage. One copy gives the best odds against malaria, so carriers survive more often and the gene stays common despite the children with two copies who die."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A. C. Allison, ‘Protection afforded by sickle-cell trait against subtertian malarial infection’, British Medical Journal 1(4857) (1954) 290–294, PubMed record",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/13115700/"
+    },
+    {
+      "title": "A. C. Allison, ‘The distribution of the sickle-cell trait in East Africa and elsewhere, and its apparent relationship to the incidence of subtertian malaria’, Transactions of the Royal Society of Tropical Medicine and Hygiene 48(4) (1954), PubMed record",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/13187561/"
+    },
+    {
+      "title": "HHMI BioInteractive, ‘Sickle Cell: Natural Selection in Humans’, film activity educator materials (2025)",
+      "url": "https://www.biointeractive.org/sites/default/files/media/file/2025-04/SickleCellFilm-Educator-act.pdf"
+    },
+    {
+      "title": "Elizabeth Kibwana, Melissa Kapulu and Philip Bejon, ‘Controlled Human Malaria Infection Studies in Africa: Past, Present, and Future’, Current Topics in Microbiology and Immunology 445 (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616462/"
+    },
+    {
+      "title": "Wikipedia, ‘Anthony Clifford Allison’",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Clifford_Allison"
+    },
+    {
+      "title": "Ricki Lewis, ‘DNA Day and World Malaria Day: The Sickle Cell/Malaria Link Revisited’, PLOS DNA Science (2013)",
+      "url": "https://dnascience.plos.org/2013/04/25/dna-day-and-world-malaria-day-the-sickle-cell-malaria-link-revisited/"
+    },
+    {
+      "title": "Hal White, ‘Background for the Article by A. C. Allison (1954)’, University of Delaware",
+      "url": "https://www1.udel.edu/chem/white/teaching/CHEM342/AllisonBkgd99.html"
+    },
+    {
+      "title": "Wikipedia, ‘Human genetic resistance to malaria’",
+      "url": "https://en.wikipedia.org/wiki/Genetic_resistance_to_malaria"
+    },
+    {
+      "title": "Lucio Luzzatto, ‘Sickle cell anaemia and malaria’, Mediterranean Journal of Hematology and Infectious Diseases 4(1) (2012) e2012065",
+      "url": "https://www.mjhid.org/mjhid/article/download/2012.065/478/2103?inline=1"
+    },
+    {
+      "title": "Thomas N. Williams and others, ‘Sickle cell trait and the risk of Plasmodium falciparum malaria and other childhood diseases’, Journal of Infectious Diseases 192(1) (2005) 178–186",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3545189/"
+    },
+    {
+      "title": "D. Herbert Opi and others, ‘Mechanistic studies of the negative epistatic malaria-protective interaction between sickle cell trait and α+thalassemia’, EBioMedicine 1 (2014)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4397954/"
+    },
+    {
+      "title": "Gianfranco Modiano, Bianca Maria Ciminelli and Pier Franco Pignatti, ‘Cystic fibrosis and lactase persistence: a possible correlation’, European Journal of Human Genetics 15 (2007) 255–259",
+      "url": "https://www.nature.com/articles/5201749"
+    },
+    {
+      "title": "Michael L. Lucas, ‘Lack of applicability of the enterocyte chloride ion secretion paradigm to the pathology of cystic fibrosis’, Archives of Asthma, Allergy and Immunology 1 (2017) 61–85",
+      "url": "https://eprints.gla.ac.uk/158081/7/158081.pdf"
+    }
+  ]
+}
