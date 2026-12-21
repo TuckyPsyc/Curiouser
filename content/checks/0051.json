@@ -1,0 +1,28 @@
+{
+  "issue": 51,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-21T05:46:27Z",
+  "summary": "One small change: the recall question stated as fact that some of the 1954 believers held on more firmly afterwards, which No. 45 itself says archival research has challenged, so it now says the psychologists claimed it. Everything else checked out.",
+  "claims": { "checked": 62, "confirmed": 61, "corrected": 1, "removed": 0 },
+  "links": { "checked": 11, "working": 11, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Settled", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "recall, question",
+      "before": "a spaceship that never came, and some believed more firmly afterwards.",
+      "after": "a spaceship that never came, and the watching psychologists claimed some believed more firmly afterwards.",
+      "why": "No. 45 presents the firmer belief as the claim of When Prophecy Fails, and reports Thomas Kelly's archival finding that the group quickly abandoned their beliefs. The recall question stated the disputed claim as fact; it now matches what No. 45 said.",
+      "source": "content/issues/0045.json"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Eddington's 'almost a reductio ad absurdum' is confirmed by PBS NOVA (quoting 'almost a reduction [sic] ad absurdum of the relativistic degeneracy formula') and paraphrased by Virginia Trimble from The Observatory 58 (1935); I could not read the 1935 Observatory report itself.",
+    "The 11 January 1935 date for the RAS meeting comes from Wikipedia and Universe Today; the NAS memoir, MacTutor and Bonolis give only 'January 1935'.",
+    "The Looking-Glass names Pauli, Rosenfeld and Dirac as regarding Eddington's arguments as nonsense. Rosenfeld called them 'the wildest nonsense' and Pauli said Eddington 'did not understand physics' (both in Bonolis); Dirac disagreed with Eddington and, with Peierls and Pryce, later published that his objection rested on a misunderstanding. Fair as a summary, though 'nonsense' is Rosenfeld's word, not Dirac's.",
+    "Wali's biography is catalogued as University of Chicago Press, 1991 (Open Library also lists a December 1990 hardcover date); 1991 kept.",
+    "Sources differ on Chandrasekhar's birth date (13 October in the NAS memoir, 19 October on the Nobel site); the story gives only the year, which both agree on."
+  ]
+}

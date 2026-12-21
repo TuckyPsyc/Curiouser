@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-20T05:50:36.558Z",
+  "updated": "2026-12-21T05:46:37.522Z",
   "issues": [
+    {
+      "id": 51,
+      "date": "2026-12-21",
+      "topic": "Science",
+      "title": "The Sum Done Between Bombay and Venice",
+      "concept": "The Chandrasekhar limit",
+      "teaser": "At nineteen, on a ship to England, Subrahmanyan Chandrasekhar worked out that a dying star can be too heavy to settle down quietly.",
+      "readingMinutes": 4
+    },
     {
       "id": 50,
       "date": "2026-12-20",
