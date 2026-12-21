@@ -1,0 +1,147 @@
+{
+  "id": 51,
+  "date": "2026-12-21",
+  "topic": "Science",
+  "title": "The Sum Done Between Bombay and Venice",
+  "concept": "The Chandrasekhar limit",
+  "teaser": "At nineteen, on a ship to England, Subrahmanyan Chandrasekhar worked out that a dying star can be too heavy to settle down quietly.",
+  "readingMinutes": 4,
+  "story": [
+    "On 31 July 1930 a 19-year-old physics graduate named Subrahmanyan Chandrasekhar left Bombay on a ship bound for Venice. Born in Lahore in 1910, he was going to Cambridge to work with the physicist R. H. Fowler, and he spent part of the voyage working on a problem from Fowler's own research: white dwarfs.",
+    "A white dwarf is what is left when a star like the Sun has used up its fuel: roughly a Sun's worth of matter squeezed into something about the size of a planet. In 1926 Fowler had explained what holds one up. Packed that tightly, electrons resist being squeezed any further, an effect of quantum physics called degeneracy pressure. It seemed that any dead star could rest on it for ever.",
+    "On board, Chandrasekhar saw that Fowler had left something out. In a white dwarf the fastest electrons move at close to the speed of light, so Einstein's special relativity applies. When he included it, the pressure grew more slowly as the star was squeezed. In the shorthand of the subject, it rose with density to the power 4/3 rather than 5/3. That small change meant there was a largest mass a white dwarf could have. Beyond it, squeezing harder no longer produced enough pressure to hold the star up. His first estimate was 0.91 times the mass of the Sun. With a better estimate of what white dwarfs are made of, it became about 1.44.",
+    "This is the Chandrasekhar limit. Below about 1.4 solar masses, a dying star's core can settle into a white dwarf. Above it, nothing known at the time could stop it collapsing, and stars above the limit are now understood to end as neutron stars or black holes. Chandrasekhar was not the only one on the trail: Wilhelm Anderson and Edmund Stoner had already studied relativistic effects in white dwarfs in 1929 and 1930, and Stoner had found a limiting mass, though according to his biographer Chandrasekhar did not know of their work until he reached Cambridge. His treatment of the star's structure gave the precise number.",
+    "The most famous astronomer in Britain did not like it. At a meeting of the Royal Astronomical Society on 11 January 1935, Arthur Eddington arranged to speak straight after Chandrasekhar, without telling him what he would say. He called the result 'almost a reductio ad absurdum' of the physics and wrote: 'I think there should be a law of Nature to prevent a star from behaving in this absurd way!' Privately, leading physicists sided with Chandrasekhar. Léon Rosenfeld reported that he and Niels Bohr were 'absolutely unable to see any meaning in Eddington's statements.' Chandrasekhar set out the theory in a book in 1939 and moved on to other subjects. In 1983 he shared the Nobel Prize in Physics for his work on the structure and evolution of the stars.",
+    "The sum done at sea still decides how stars die. A number worked out by a student can be right even when the most eminent person in the room says it is absurd."
+  ],
+  "takeaway": "The Chandrasekhar limit is the largest mass, about 1.4 times the Sun's, that a white dwarf can have. Above it, the pressure of its electrons can't hold the star up, so it must end some other way.",
+  "recall": {
+    "question": "In December 1954 a group near Chicago waited for a flood and a spaceship that never came, and some believed more firmly afterwards. What is the discomfort of holding beliefs that clash with the facts called?",
+    "answer": "Cognitive dissonance: the discomfort of holding beliefs or actions that conflict, which people often ease by changing their story rather than their belief.",
+    "fromIssue": 45
+  },
+  "rabbitHole": {
+    "title": "Third to the line, a missing floor and a star the size of the Moon",
+    "intro": "Who really got there first, why the number 4/3 leaves a star with nothing to stand on, and the heaviest white dwarf yet found.",
+    "levels": [
+      {
+        "heading": "Not first, but exact",
+        "body": [
+          "The popular version has a lone student discovering the limit at sea. The record is more crowded. Wilhelm Anderson published on the subject in 1929, and Edmund Stoner published papers in the Philosophical Magazine in 1929 and 1930. Stoner arrived at a limiting mass for a star of uniform density. The astrophysicist Eric Blackman has argued that Chandrasekhar was 'the third person, not the first' to publish a mass limit of this kind, and that Stoner's figure was about 20 per cent higher.",
+          "Chandrasekhar's biographer Kameshwar Wali writes that, as far as he knew, Chandra 'was not aware of either Anderson's or Edmund Stoner's work' before reaching Cambridge, where Fowler pointed him to Stoner's papers.",
+          "What Chandrasekhar added was a realistic star. A real white dwarf is denser at the centre than at the edge, and his model allowed for that. It gave a single, definite number, which is why the limit carries his name."
+        ]
+      },
+      {
+        "heading": "Why 4/3 means no floor",
+        "body": [
+          "Fowler's 1926 paper, 'On Dense Matter', introduced electron degeneracy to astronomy. In his picture, squeezing a white dwarf raised its pressure in proportion to density to the power 5/3. That is fast enough that a star of any mass can find a size at which pressure and gravity balance.",
+          "As the historian Luisa Bonolis puts it, 'the effect of special relativity is to reduce the power of the pressure dependence on density from 5/3 to 4/3'. At 4/3, pressure and gravity strengthen at the same rate as a star shrinks. For a heavy enough star, the pressure rises, in the physicist Friedrich Hund's words, 'but not fast enough' to carry the weight above it. In the calculation the radius shrinks to zero as the limiting mass is reached.",
+          "The limit also depends on what the star is made of. Chandrasekhar's first estimate assumed a mean molecular weight per electron of 2.5. The modern figure of 1.44 solar masses uses 2, the value for helium, carbon or oxygen. In 1934 he wrote that 'a star of large mass cannot pass into the white-dwarf stage'."
+        ]
+      },
+      {
+        "heading": "A white dwarf living on the edge",
+        "body": [
+          "In 2021 a team led by Ilaria Caiazzo at Caltech reported in Nature the discovery of ZTF J1901+1458, about 130 light-years away in the constellation Aquila. It has about 1.35 times the mass of the Sun, close to the limit, yet it is about 4,300 kilometres across, only somewhat larger than the Moon.",
+          "That small size is exactly what Chandrasekhar's theory predicts: the heavier a white dwarf, the smaller it is. It spins once every seven minutes, has a magnetic field almost a billion times stronger than the Sun's, and probably formed when two lighter white dwarfs merged.",
+          "Caiazzo speculated that it might be heavy enough to collapse further. 'This is highly speculative,' she said, 'but it's possible that the white dwarf is massive enough to further collapse into a neutron star.'"
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "An Introduction to the Study of Stellar Structure",
+        "author": "S. Chandrasekhar (1939)",
+        "note": "His own full account of the theory, including the limiting mass."
+      },
+      {
+        "title": "Chandra: A Biography of S. Chandrasekhar",
+        "author": "Kameshwar C. Wali (1991)",
+        "note": "The standard biography, by a physicist who knew him."
+      },
+      {
+        "title": "Stellar structure and compact objects before 1940: Towards relativistic astrophysics",
+        "author": "Luisa Bonolis (2017)",
+        "note": "A detailed history of Fowler, Stoner, Anderson, Chandrasekhar and Landau.",
+        "url": "https://arxiv.org/abs/1703.09991"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "none",
+    "heading": "Eddington lost, but the number isn't magic",
+    "body": [
+      "There is no serious case against the Chandrasekhar limit. Eddington's objection rested largely on his own unorthodox ideas about quantum physics, and the physicists of the day, including Pauli, Rosenfeld and Dirac, regarded his arguments as nonsense. The limit is now a basic part of the theory of how stars die.",
+      "The caution is not to treat 1.4 as a law for every white dwarf in every circumstance. It applies to a cold, non-rotating star of a given make-up. In 2006 D. Andrew Howell and colleagues reported in Nature a supernova, SNLS-03D3bb, so bright that it seemed to come from a white dwarf of about 2.1 solar masses. That does not overturn the physics. It suggests that some stars, perhaps fast-spinning ones, can carry more mass than the simple calculation allows."
+    ],
+    "confidence": "Settled",
+    "verdict": "Where that leaves you: treat the Chandrasekhar limit as established physics, but remember that the familiar figure of 1.4 solar masses describes an idealised star, and real ones can bend it."
+  },
+  "quiz": [
+    {
+      "question": "What did Arthur Eddington do at the Royal Astronomical Society meeting in January 1935?",
+      "options": [
+        "He spoke straight after Chandrasekhar and called his result absurd",
+        "He presented Chandrasekhar's result for him and praised it",
+        "He announced that he had found the limit first",
+        "He stayed away so as not to embarrass his student"
+      ],
+      "answer": 0,
+      "explain": "Eddington arranged to speak right after Chandrasekhar without saying what he would say, then wrote that there 'should be a law of Nature to prevent a star from behaving in this absurd way'."
+    },
+    {
+      "question": "What does the Chandrasekhar limit describe?",
+      "options": [
+        "The largest mass a white dwarf can have before its electrons can no longer hold it up",
+        "The smallest mass a star needs to start burning hydrogen",
+        "The fastest speed at which a star can spin",
+        "The distance at which a star's light can still be seen"
+      ],
+      "answer": 0,
+      "explain": "Once relativity is included, electron pressure can't keep pace with gravity above about 1.4 solar masses, so a heavier dying star can't settle into a white dwarf."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eugene N. Parker, 'Subrahmanyan Chandrasekhar, 1910–1995', Biographical Memoirs 72, National Academy of Sciences (1997)",
+      "url": "https://www.nationalacademies.org/read/5859/chapter/4"
+    },
+    {
+      "title": "MacTutor History of Mathematics, 'The Chandrasekhar-Eddington dispute', University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Chandrasekhar_Eddington/"
+    },
+    {
+      "title": "The Nobel Prize, 'Subrahmanyan Chandrasekhar: Facts', Nobel Prize in Physics 1983",
+      "url": "https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/facts/"
+    },
+    {
+      "title": "Kameshwar C. Wali, 'Placing Chandra's work in historical context', letter, Physics Today (2011)",
+      "url": "https://physicstoday.aip.org/letters/placing-chandras-work-in-historical-context-unabridged"
+    },
+    {
+      "title": "Eric G. Blackman, letter on the history of the white dwarf mass limit, arXiv:1103.1342 (2011)",
+      "url": "https://arxiv.org/abs/1103.1342"
+    },
+    {
+      "title": "Luisa Bonolis, 'Stellar structure and compact objects before 1940: Towards relativistic astrophysics', arXiv:1703.09991 (2017)",
+      "url": "https://arxiv.org/abs/1703.09991"
+    },
+    {
+      "title": "Wikipedia, 'Chandrasekhar–Eddington dispute'",
+      "url": "https://en.wikipedia.org/wiki/Chandrasekhar%E2%80%93Eddington_dispute"
+    },
+    {
+      "title": "Wikipedia, 'Chandrasekhar limit'",
+      "url": "https://en.wikipedia.org/wiki/Chandrasekhar_limit"
+    },
+    {
+      "title": "Caltech, 'A White Dwarf Living on the Edge' (30 June 2021)",
+      "url": "https://pma.caltech.edu/news/a-white-dwarf-living-on-the-edge"
+    },
+    {
+      "title": "D. Andrew Howell and others, 'The type Ia supernova SNLS-03D3bb from a super-Chandrasekhar-mass white dwarf star', Nature (2006), arXiv:astro-ph/0609616",
+      "url": "https://arxiv.org/abs/astro-ph/0609616"
+    }
+  ]
+}
