@@ -1,0 +1,33 @@
+{
+  "issue": 52,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-22T05:48:05Z",
+  "summary": "Two small corrections: the teaser now says the shoguns who made the rules never used the word, which the sources support, and one rabbit-hole line now reflects that the Nagasaki governors only nominally oversaw the Chinese and Dutch trade. Everything else checked out.",
+  "claims": { "checked": 56, "confirmed": 54, "corrected": 2, "removed": 0 },
+  "links": { "checked": 10, "working": 10, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "teaser",
+      "before": "The shoguns themselves never called it that.",
+      "after": "The shoguns who made the rules never called it that.",
+      "why": "The word was coined in 1801, so the shoguns who issued the 1630s rules cannot have used it; no source confirms that no later shogunate ever used the word, by which time it was in wide circulation.",
+      "source": "https://www.rct.uk/collection/exhibitions/japan-courts-and-culture/the-queens-gallery-buckingham-palace/the-history-of-japan-giving-an-account-of-the-ancient-and-present-state-and-government-of-that"
+    },
+    {
+      "where": "rabbit hole, level 1, paragraph 2",
+      "before": "At Nagasaki, the shogunate's own governors handled Chinese and Dutch traders.",
+      "after": "At Nagasaki, under the nominal oversight of the shogunate's governors, local merchants dealt with Chinese and Dutch traders.",
+      "why": "Arano says the Nagasaki bugyō 'had nominal oversight' of the Chinese and Dutch trade, which was run by the traders and Nagasaki's privileged merchants 'without direct government involvement'.",
+      "source": "https://www.nippon.com/en/articles/-/13190"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "The National Diet Library's page dates the English History of Japan 1728 (a later issue); the first edition's title page, held by the Royal Collection, is dated 1727, as the story says.",
+    "The NDL says Shizuki 'summarily' translated the appendix; the 1801 date and the claim that he coined the word come from the Royal Collection Trust and Wikipedia, not the NDL page.",
+    "Arano reads the old 'seclusion edicts' more narrowly than the story's summary of what sakoku conventionally names (for example, he says the travel ban applied mainly to Nagasaki's jurisdiction). The story presents that as the standard label, which is fair."
+  ]
+}

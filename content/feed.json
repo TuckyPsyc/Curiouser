@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T05:46:37.522Z",
+  "updated": "2026-12-22T05:48:21.234Z",
   "issues": [
+    {
+      "id": 52,
+      "date": "2026-12-22",
+      "topic": "History",
+      "title": "The Word a Translator Made Up",
+      "concept": "Sakoku",
+      "teaser": "Japan’s famous ‘closed country’ got its name in 1801, when a Nagasaki interpreter translated a German doctor’s essay. The shoguns who made the rules never called it that.",
+      "readingMinutes": 4
+    },
     {
       "id": 51,
       "date": "2026-12-21",
