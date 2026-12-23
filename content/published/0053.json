@@ -1,0 +1,143 @@
+{
+  "id": 53,
+  "date": "2026-12-23",
+  "topic": "Philosophy",
+  "title": "The Donkey Buridan Never Mentioned",
+  "concept": "Buridan’s ass",
+  "teaser": "A Paris philosopher is remembered for a starving donkey he never wrote about. The puzzle is older than him, and computer chips still face it.",
+  "readingMinutes": 4,
+  "story": [
+    "Jean Buridan was born around 1300 in or near Béthune, in Picardy, and spent his whole working life as a teacher in the arts faculty of the University of Paris. He was twice its rector, in 1328 and 1340, and wrote long commentaries on Aristotle. The last record of him alive dates from 1358. Today most people who know his name know it for one thing: a donkey he never wrote about.",
+    "The donkey stands exactly halfway between two equally tempting piles of hay. It has no reason to prefer one pile to the other, so it never chooses, and it starves. According to the Stanford Encyclopedia of Philosophy, this example appears nowhere in Buridan’s writings, and it seems to have started as a parody of his account of free choice by later critics. Buridan had argued that when two courses are judged equal, the will cannot break the deadlock, though it can put off choosing.",
+    "The puzzle itself was far older than Buridan. In On the Heavens, Aristotle took on the argument that the earth stays where it is because, sitting at the centre, it has no more reason to move one way than another. He compared it to a man as hungry as he is thirsty, set between food and drink, who on that logic would have to stay where he was and starve. Some fourteen centuries later the theologian al-Ghazali, from Tus in what is now north-east Iran, used a version in The Incoherence of the Philosophers: ‘Suppose two similar dates in front of a man, who has a strong desire for them but who is unable to take them both.’ He will surely take one, al-Ghazali argued, so a will can choose where reasons are perfectly balanced. Ibn Rushd, known in Europe as Averroes, took the opposite view.",
+    "This is Buridan’s ass: the puzzle of a choice between two options with nothing to tell them apart. If every choice needs a reason, perfect balance should mean paralysis. So either the chooser can pick without a reason, which is what al-Ghazali argued for, or the starving donkey is a real possibility. Philosophers have used it for centuries to argue about free will, and about whether everything that happens must have a sufficient reason.",
+    "In December 1984 the computer scientist Leslie Lamport gave the donkey a mathematical form. His ‘Buridan’s principle’ states: ‘A discrete decision based upon an input having a continuous range of values cannot be made within a bounded length of time.’ Electronic circuits that must decide whether a signal is a 0 or a 1 face exactly this: a signal arriving in between can leave them undecided for an unpredictable time. A donkey invented, it seems, to mock a Paris teacher turned out to describe a real problem in the machines that make decisions for us."
+  ],
+  "takeaway": "Buridan’s ass is the puzzle of choosing between two options with no reason to prefer either: if every choice needs a reason, perfect balance should mean paralysis. It is named after Jean Buridan, though the donkey appears nowhere in his writings.",
+  "recall": {
+    "question": "Speakers of Guugu Yimithirr, the Australian language that gave English ‘kangaroo’, say where things are using north, south, east and west rather than left and right. What is this way of describing space called?",
+    "answer": "An absolute frame of reference: describing locations by fixed bearings such as the compass points, rather than relative to your own body.",
+    "fromIssue": 49
+  },
+  "rabbitHole": {
+    "title": "Dates, a deferred will and a paper called a joke",
+    "intro": "How a donkey got pinned on the wrong philosopher, what Buridan actually thought the will could do, and why two leading journals turned the donkey down.",
+    "levels": [
+      {
+        "heading": "Named for the man it mocked",
+        "body": [
+          "The popular version says Buridan used the donkey to illustrate his views. The evidence says otherwise. The Stanford Encyclopedia of Philosophy states plainly that the example is nowhere to be found in his writings, and the mathematical reference ProofWiki, citing Borowski and Borwein’s Dictionary of Mathematics, says it does not appear in any of his surviving works.",
+          "What the donkey seems to have mocked is a real position. Buridan held that if the intellect judges two courses equally good, the will has nothing to tip it either way. Later writers, as the Wikipedia account of the puzzle puts it, satirised this view in terms of an ass.",
+          "The older versions served different arguments. Aristotle’s starving man was part of a discussion of why the earth stays at the centre. Al-Ghazali’s dates belonged to a dispute with the philosophers about whether God’s will could freely choose, for example, when to create the world. Averroes, commenting on al-Ghazali’s book, rejected his conclusion."
+        ]
+      },
+      {
+        "heading": "A will that can wait",
+        "body": [
+          "Buridan’s own escape route was not a coin toss but delay. According to the Stanford Encyclopedia, he held that when the goodness of the options is unclear, the will can defer its choice and do nothing, provided the intellect judges that it would be good to think further. Waiting, in other words, is itself a choice that needs a reason.",
+          "That makes his account more about the intellect than the will. The will does not leap into the dark: it either follows what the intellect judges best or holds off until the picture is clearer.",
+          "Later philosophers kept returning to the ass. In the scholium to proposition 49 of Part II of his Ethics, Baruch Spinoza was ‘quite ready to admit’ that a man placed in such an equilibrium would die of hunger and thirst. In a 1959 paper in Kant-Studien, ‘Choice Without Preference’, the philosopher Nicholas Rescher traced the problem’s long history."
+        ]
+      },
+      {
+        "heading": "‘This may be an elaborate joke’",
+        "body": [
+          "Leslie Lamport wrote ‘Buridan’s Principle’ in December 1984. He submitted it first to Science. On his own account, the reviews ranged from ‘This well-written paper is of major philosophical importance’ to ‘This may be an elaborate joke.’ It was rejected. He then tried Nature, where an editor and then a second editor sent objections, and he gave up.",
+          "The engineering problem behind it was well known. Russ Cox, writing in 2008, describes arbiters: circuits that decide whether a voltage counts as a 0 or a 1. Voltages in the middle, he writes, ‘can force arbitrarily long decision times.’ Lamport noticed that the same mathematics applies to people, such as a driver deciding whether to stop when a traffic light turns yellow.",
+          "In 2011 a reader, Thomas Ray, suggested Foundations of Physics. Lamport submitted the paper there and it was accepted, appearing in volume 42, more than a quarter of a century after he wrote it."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Buridan’s Principle",
+        "author": "Leslie Lamport, Foundations of Physics 42 (2012), written 1984",
+        "note": "The donkey turned into a theorem about decisions in bounded time.",
+        "url": "https://www.microsoft.com/en-us/research/publication/buridans-principle/"
+      },
+      {
+        "title": "Choice Without Preference: A Study of the History and of the Logic of the Problem of ‘Buridan’s Ass’",
+        "author": "Nicholas Rescher, Kant-Studien 51 (1959)",
+        "note": "The classic history of the puzzle, from Aristotle onwards."
+      },
+      {
+        "title": "The Incoherence of the Philosophers",
+        "author": "al-Ghazali, translated by Michael E. Marmura (2nd edition, 2000)",
+        "note": "Parallel Arabic and English text of the book with the two dates.",
+        "url": "https://mi.byu.edu/the-incoherence-of-the-philosophers"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "No real donkey has ever starved this way",
+    "body": [
+      "The strongest objection is that the puzzle describes something that never happens. Gottfried Leibniz, in his Theodicy (1710), called the case ‘a fiction that cannot occur in the universe, in the order of Nature’. Perfect balance is impossible, he argued, ‘For the universe cannot be halved by a plane drawn through the middle of the ass’, and some small difference inside or outside the animal will always send it one way. The philosopher Michael Hauskeller made a related point in Philosophy Now in 2010: since ‘donkeys live in time’, no real donkey will ever starve for lack of free will.",
+      "That defeats the starving donkey as a literal prediction. It does not defeat the puzzle. Leibniz himself granted that if the case were possible, the ass would starve, so the dispute is about whether perfect balance can exist, not about what it would do."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: no animal or person really freezes for ever between equal choices, but near-balanced decisions genuinely take longer, and anyone designing a system that must decide quickly has to allow for it."
+  },
+  "quiz": [
+    {
+      "question": "What does the Stanford Encyclopedia of Philosophy say about the donkey named after Jean Buridan?",
+      "options": [
+        "It appears nowhere in his writings and seems to have begun as a parody by later critics",
+        "He used it in a lecture during his first term as rector in 1328",
+        "He copied it word for word from al-Ghazali’s example of the two dates",
+        "It is the main example in his commentary on Aristotle’s On the Heavens"
+      ],
+      "answer": 0,
+      "explain": "The example is nowhere to be found in Buridan’s writings. It seems to have started as later critics’ parody of his view that the will cannot break a deadlock between equal options."
+    },
+    {
+      "question": "Which situation best fits the puzzle of Buridan’s ass?",
+      "options": [
+        "Facing two options with nothing to tell them apart, so there is no reason to pick either",
+        "Choosing the worse of two options because it was offered first",
+        "Refusing both options because neither is good enough",
+        "Picking whichever option other people seem to be choosing"
+      ],
+      "answer": 0,
+      "explain": "The donkey stands halfway between two equally tempting piles of hay. If every choice needs a reason, perfect balance should mean it never chooses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jack Zupko, ‘John Buridan’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/buridan/"
+    },
+    {
+      "title": "Frank Griffel, ‘al-Ghazali’, Stanford Encyclopedia of Philosophy (Summer 2025 edition)",
+      "url": "https://plato.stanford.edu/archives/sum2025/entries/al-ghazali/"
+    },
+    {
+      "title": "Wikipedia, ‘Buridan’s ass’",
+      "url": "https://en.wikipedia.org/wiki/Buridan%27s_ass"
+    },
+    {
+      "title": "ProofWiki, ‘Buridan’s Ass/Historical Note’",
+      "url": "https://www.proofwiki.org/wiki/Buridan%27s_Ass/Historical_Note"
+    },
+    {
+      "title": "Leslie Lamport, ‘Buridan’s Principle’, Microsoft Research publication page with the author’s note",
+      "url": "https://www.microsoft.com/en-us/research/publication/buridans-principle/"
+    },
+    {
+      "title": "Russ Cox, ‘Traffic Lights and Buridan’s Ass’ (2008)",
+      "url": "https://research.swtch.com/buridan"
+    },
+    {
+      "title": "G. W. Leibniz, Theodicy, translated by E. M. Huggard, Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/17147/17147-h/17147-h.htm"
+    },
+    {
+      "title": "Michael Hauskeller, ‘Why Buridan’s Ass Doesn’t Starve’, Philosophy Now, Issue 81",
+      "url": "https://philosophynow.org/issues/81/Why_Buridans_Ass_Doesnt_Starve"
+    },
+    {
+      "title": "BYU Press, al-Ghazali, ‘The Incoherence of the Philosophers’, translated by Michael E. Marmura",
+      "url": "https://mi.byu.edu/the-incoherence-of-the-philosophers"
+    }
+  ]
+}

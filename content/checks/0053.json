@@ -1,0 +1,27 @@
+{
+  "issue": 53,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-23T05:50:28Z",
+  "summary": "One small correction: Aristotle describes the argument about the earth as one of indifference (it has no more reason to move one way than another), not of being pushed equally in every direction. Everything else checked out.",
+  "claims": { "checked": 62, "confirmed": 61, "corrected": 1, "removed": 0 },
+  "links": { "checked": 11, "working": 11, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 3",
+      "before": "the earth stays where it is because it is pushed equally in every direction.",
+      "after": "the earth stays where it is because, sitting at the centre, it has no more reason to move one way than another.",
+      "why": "In On the Heavens II.13 (295b) the argument, attributed to Anaximander, is that the earth keeps its place 'because of its indifference': it is set at the centre and equally related to every extreme, so has no more reason to move one way than another. It is not framed as pushes or forces.",
+      "source": "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "The al-Ghazali dates quotation matches the wording printed in Robert Kane (2005) and Nicholas Rescher (2013), the sources Wikipedia cites; it appears to be Simon Van den Bergh's 1954 translation, as quoted in Averroes' reply. I could not open that translation itself to confirm the translator or page. Marmura's translation, listed in further reading, words the passage differently; the story does not name a translator, so nothing needed changing.",
+    "Lamport's own note says he wrote the paper in December 1984; the PDF itself is dated 31 October 1984. The story follows Lamport's account.",
+    "The Stanford Encyclopedia calls the parody origin of the donkey 'the best explanation', not a settled fact; the story's 'seems to have started' reflects that.",
+    "Rescher's 'Choice Without Preference' is in Kant-Studien volume 51, usually cited as 1959; the DOI carries a 1960 date."
+  ]
+}

@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T05:48:21.234Z",
+  "updated": "2026-12-23T05:50:42.318Z",
   "issues": [
+    {
+      "id": 53,
+      "date": "2026-12-23",
+      "topic": "Philosophy",
+      "title": "The Donkey Buridan Never Mentioned",
+      "concept": "Buridan’s ass",
+      "teaser": "A Paris philosopher is remembered for a starving donkey he never wrote about. The puzzle is older than him, and computer chips still face it.",
+      "readingMinutes": 4
+    },
     {
       "id": 52,
       "date": "2026-12-22",
