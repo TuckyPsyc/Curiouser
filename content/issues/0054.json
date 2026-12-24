@@ -1,0 +1,135 @@
+{
+  "id": 54,
+  "date": "2026-12-24",
+  "topic": "Psychology",
+  "title": "The Arrows on Murray Island",
+  "concept": "The carpentered-world hypothesis",
+  "teaser": "Do square rooms teach our eyes to be fooled? A famous answer came from Murray Island, the Kalahari and Evanston, Illinois, and it is now under attack.",
+  "readingMinutes": 4,
+  "story": [
+    "In 1889 the German sociologist Franz Carl Müller-Lyer noticed something odd about two lines of the same length. A line ending in arrowheads turned outwards, like fins, looks longer than one ending in arrowheads turned in. The question that followed was whether everyone everywhere is fooled in the same way.",
+    "One of the first people to find out was W. H. R. Rivers, a member of a Cambridge expedition to the Torres Strait, the scatter of islands between Australia and New Guinea. Its report, published in 1901, records his tests of the illusion on Murray Islanders, using a sliding apparatus over ten trials. Every islander was susceptible, but Rivers found the effect 'distinctly less marked' than in Europeans, and thought they might focus differently on the task. In 1905, working in India, he found the Todas less affected than the English, while the Urális and Sholagas, who lived in jungle country, were affected more strongly than any other group he tested.",
+    "Half a century later Marshall Segall, Donald Campbell and Melville Herskovits ran a six-year worldwide investigation with nearly 2,000 participants from 16 cultures, from the Philippines, Senegal, Nigeria, the Congo Basin and the Kalahari Desert to the United States. People looked at 12 drawings of the illusion and said which line was longer. Ethnographers filled in inventories of each place, noting, for example, whether homes were 'roughly circular' or 'perfectly rectangular'. College students in Evanston, Illinois, showed a large effect. The San peoples of southern Africa seemed not to see the illusion at all.",
+    "The explanation they favoured is the carpentered-world hypothesis: people who grow up among straight walls and right angles learn to read the fins as corners, so the illusion is partly a habit taught by the buildings around us. The Cambridge psychologist R. L. Gregory wrote in Nature in 1963 that 'the outward-going Müller-Lyer arrow figure is a typical projection of, say, the corner of a room'. Segall's team wrote in Science the same year that 'highly carpentered, urban European environments … could enhance, or even produce, the Müller-Lyer'.",
+    "In 2010 the hypothesis became the leading example in a famous paper, 'The weirdest people in the world?', by Joseph Henrich, Steven Heine and Ara Norenzayan. Their point was that psychology mostly studies Western students, who may be the unusual ones. The lesson outlives the illusion: before calling something human nature, ask who was tested. Whether the illusion itself proves it is a fair question, and the Looking-Glass gives the other side."
+  ],
+  "takeaway": "The carpentered-world hypothesis says people raised among straight walls and right angles learn to see the Müller-Lyer arrows as corners, so they are fooled more by the illusion. It was backed by a 1960s study in 16 cultures, and is now strongly disputed.",
+  "recall": {
+    "question": "In 1974 a judge in Elmira, Ontario, sent two young vandals to knock on the doors of the people whose property they had damaged. What is this approach to crime called?",
+    "answer": "Restorative justice: treating a crime as harm done to people, and bringing offender and victims together to agree how it will be repaired.",
+    "fromIssue": 47
+  },
+  "rabbitHole": {
+    "title": "Islanders, round huts and the weirdest people in the world",
+    "intro": "What Rivers really reported, how a theory about room corners took hold, and why one chart of an illusion came to stand for a problem with all of psychology.",
+    "levels": [
+      {
+        "heading": "Did the islanders see it?",
+        "body": [
+          "The popular version says the Murray Islanders were simply immune. Some teaching texts still say so: one open psychology textbook from the City University of New York states that Rivers found no evidence of the illusion among them.",
+          "The record is more modest. According to the account of Rivers's 1901 report given by Dorsa Amir and Chaz Firestone, every islander he tested was susceptible; the illusion was only 'distinctly less marked' than in Europeans. And his later work in India pointed the other way for some groups, since the Urális and Sholagas were affected more strongly than the English.",
+          "The Australian perception scientist Ross Day, interviewed by The Psychologist in 2008, summed up the Torres Strait work bluntly. The expedition had expected the islanders to see differently because they were not used to straight lines or Western buildings, but 'they really didn't find their perception was very different.'"
+        ]
+      },
+      {
+        "heading": "Corners of rooms",
+        "body": [
+          "The theory behind the hypothesis came from R. L. Gregory of the Psychological Laboratory at Cambridge. His 1963 Nature paper was titled 'Distortion of Visual Space as Inappropriate Constancy Scaling'. Size constancy is the brain's habit of correcting for distance, so that a person walking away does not seem to shrink.",
+          "Gregory's idea, as Amir and Firestone describe it, was that the visual system reads the flat fins as the concave and convex corners of the right-angled walls and edges typical of carpentered spaces, or as they also put it, as '3D corners of a room or box'.",
+          "If that is right, people raised without such corners should be less fooled. Gregory described the Zulus, who lived in round huts, as a 'circular culture'. A later study by Pederson and Wheeler in 1983, summarised in the CUNY textbook, reported that Navajo people raised in traditional round hogans showed no illusion, while those raised in rectangular houses were more susceptible."
+        ]
+      },
+      {
+        "heading": "A chart that stood for a discipline",
+        "body": [
+          "Henrich, Heine and Norenzayan replotted the Segall data for 16 societies. Their measure was the point of subjective equality: how much longer one segment had to be before the two looked equal.",
+          "On average, they wrote, American undergraduates needed one segment to be 'about a fifth longer' than the other. For the San foragers of the Kalahari the value 'cannot be distinguished from zero', and they wrote that 'it's not an illusion for them'. The American students' value was significantly different from every other society studied.",
+          "Amir and Firestone call this 'Henrich et al.'s leading example—and most reprinted figure'. The wider worry has since met its own test. In 2022 Cao and colleagues reran 12 well-known tasks said to show differences between Americans and Chinese, this time registering their plans in advance. According to Amir and Firestone, they failed to find the differences in most of the tasks, and in two found the reverse."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "The Influence of Culture on Visual Perception",
+        "author": "Marshall H. Segall, Donald T. Campbell and Melville J. Herskovits (Bobbs-Merrill, 1966)",
+        "note": "The full report of the sixteen-culture study."
+      },
+      {
+        "title": "The weirdest people in the world?",
+        "author": "Joseph Henrich, Steven J. Heine and Ara Norenzayan, Behavioral and Brain Sciences (2010)",
+        "note": "The paper that made the illusion a warning about who psychology studies.",
+        "url": "https://www2.psych.ubc.ca/~henrich/pdfs/Weird_People_BBS_final02.pdf"
+      },
+      {
+        "title": "Is Visual Perception WEIRD? The Müller-Lyer Illusion and the Cultural Byproduct Hypothesis",
+        "author": "Dorsa Amir and Chaz Firestone, Psychological Review (2025)",
+        "note": "The case against the carpentered-world hypothesis, with a careful history of the evidence.",
+        "url": "https://perception.jhu.edu/files/PDFs/25_MullerLyer/AmirFirestone_MullerLyer_2025_PsychReview.pdf"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "Fish and newly sighted people are fooled too",
+    "body": [
+      "In 2025 the cognitive scientists Dorsa Amir and Chaz Firestone argued in Psychological Review that the hypothesis is 'almost certainly false'. The illusion, they point out, fools birds, fish, reptiles, insects and other mammals. People born blind who gained sight through surgery were susceptible shortly afterwards. The effect also survives when the lines are curved or made of dots, so it does not need straight edges at all.",
+      "They also say the old cross-cultural data were weaker than they looked, likely shaped by practices now seen as problematic, 'including discarding inconvenient data points, and failing to conduct appropriate statistical tests'. Segall's own team had worried about inadequate translations and biased experimenters. This does not prove culture has no effect on how strongly people see the illusion, but it removes the famous evidence that it does."
+    ],
+    "confidence": "Shaky",
+    "verdict": "Where that leaves you: treat the carpentered-world hypothesis as a striking idea with weak support, and keep its sound lesson, that a finding from one kind of person needs testing on others, without leaning on the illusion to prove it."
+  },
+  "quiz": [
+    {
+      "question": "What did W. H. R. Rivers report about the Murray Islanders he tested with the Müller-Lyer illusion?",
+      "options": [
+        "All were susceptible, but the effect was distinctly less marked than in Europeans",
+        "None of them could see the illusion at all",
+        "They were fooled more strongly than any group he ever tested",
+        "They refused to take part in the tests"
+      ],
+      "answer": 0,
+      "explain": "Rivers's 1901 report found every islander susceptible, with the effect 'distinctly less marked' than in Europeans. The group most strongly affected was the Urális and Sholagas in India."
+    },
+    {
+      "question": "According to the carpentered-world hypothesis, who should be fooled most by the Müller-Lyer illusion?",
+      "options": [
+        "People raised among straight walls and right-angled buildings",
+        "People who have spent the most time looking at drawings of the illusion",
+        "People who live in open countryside with distant horizons",
+        "People raised in round huts"
+      ],
+      "answer": 0,
+      "explain": "The idea is that people used to right angles learn to read the fins as corners, which is why the Evanston students were expected to be fooled more than the San."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dorsa Amir and Chaz Firestone, 'Is Visual Perception WEIRD? The Müller-Lyer Illusion and the Cultural Byproduct Hypothesis', Psychological Review (2025)",
+      "url": "https://perception.jhu.edu/files/PDFs/25_MullerLyer/AmirFirestone_MullerLyer_2025_PsychReview.pdf"
+    },
+    {
+      "title": "Segall, Campbell and Herskovits, 'Cultural differences in the perception of geometric illusions', Science 139 (1963), 769–771, record at Yale HRAF",
+      "url": "https://hraf.yale.edu/documents/792"
+    },
+    {
+      "title": "R. L. Gregory, 'Distortion of Visual Space as Inappropriate Constancy Scaling', Nature 199 (1963), 678–680",
+      "url": "https://www.nature.com/articles/199678a0.pdf"
+    },
+    {
+      "title": "Joseph Henrich, Steven J. Heine and Ara Norenzayan, 'The weirdest people in the world?' (author manuscript)",
+      "url": "https://www2.psych.ubc.ca/~henrich/pdfs/Weird_People_BBS_final02.pdf"
+    },
+    {
+      "title": "Scientific American, 'Why a Classic Psychology Theory about Vision Has Fallen Apart'",
+      "url": "https://www.scientificamerican.com/article/does-culture-change-visual-perception-debunking-the-carpentered-world/"
+    },
+    {
+      "title": "Lance Workman, 'Experiments in space and time', interview with Ross Day, The Psychologist (British Psychological Society, 2008)",
+      "url": "https://www.bps.org.uk/psychologist/experiments-space-and-time"
+    },
+    {
+      "title": "Sensation and Perception (CUNY open textbook), 'Industrialization and Susceptibility to Optical Illusions'",
+      "url": "https://pressbooks.cuny.edu/sensationandperception/chapter/8-2-industrialization-and-susceptibility-to-optical-illusions"
+    }
+  ]
+}
