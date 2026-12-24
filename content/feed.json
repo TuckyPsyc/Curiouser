@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T05:50:42.318Z",
+  "updated": "2026-12-24T05:44:32.828Z",
   "issues": [
+    {
+      "id": 54,
+      "date": "2026-12-24",
+      "topic": "Psychology",
+      "title": "The Arrows on Murray Island",
+      "concept": "The carpentered-world hypothesis",
+      "teaser": "Do square rooms teach our eyes to be fooled? A famous answer came from Murray Island, the Kalahari and Evanston, Illinois, and it is now under attack.",
+      "readingMinutes": 4
+    },
     {
       "id": 53,
       "date": "2026-12-23",

@@ -1,0 +1,27 @@
+{
+  "issue": 54,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-24T05:44:16Z",
+  "summary": "One small correction: Rivers's Indian results were published in 1903 and 1905, not gathered in 1905. Everything else, including every quotation, checked out.",
+  "claims": { "checked": 56, "confirmed": 55, "corrected": 1, "removed": 0 },
+  "links": { "checked": 7, "working": 7, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Shaky", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 2",
+      "before": "In 1905, working in India, he found the Todas",
+      "after": "In work in India published in 1903 and 1905, he found the Todas",
+      "why": "1905 is the date of Rivers's paper on the Todas; the Urális and Sholagas results appeared in Thurston and Rivers (1903), and Amir and Firestone date the studies 'near the turn of the 20th century'.",
+      "source": "https://perception.jhu.edu/files/PDFs/25_MullerLyer/AmirFirestone_MullerLyer_2025_PsychReview.pdf"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "The Segall team's 1963 Science quotation ('highly carpentered, urban European environments … could enhance, or even produce, the Müller-Lyer') was confirmed word for word as quoted in Amir and Firestone (2025); the full Science text itself was not reachable, and the Yale HRAF record carries only the abstract.",
+    "The 1963 Science paper reported 15 societies; the 16 cultures in the story are from the full six-year study (1966 book), as Amir and Firestone describe it.",
+    "The Nature link opens the paywalled article page, which confirms the title, volume, pages and Gregory's Cambridge affiliation; the quotation was checked against a scanned copy of the article.",
+    "Ross Day's 2008 interview attributes the expectation that islanders would see differently to the expedition's psychologists, and he adds that he doesn't think 'the book is closed' on the question."
+  ]
+}
