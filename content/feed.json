@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T05:44:32.828Z",
+  "updated": "2026-12-25T05:49:11.867Z",
   "issues": [
+    {
+      "id": 55,
+      "date": "2026-12-25",
+      "topic": "Nature",
+      "title": "The Night the Lake Breathed Out",
+      "concept": "Limnic eruption",
+      "teaser": "In 1986 a quiet crater lake in Cameroon released a cloud of carbon dioxide that killed about 1,700 people as they slept. No volcano erupted.",
+      "readingMinutes": 4
+    },
     {
       "id": 54,
       "date": "2026-12-24",

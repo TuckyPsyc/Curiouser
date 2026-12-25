@@ -1,0 +1,41 @@
+{
+  "issue": 55,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-25T05:49:11Z",
+  "summary": "Three small corrections: the 29 square kilometres is the area where people died, not a measured cloud; the Kumba station recorded no significant seismic activity rather than nothing; and an unsupported detail about springs was cut. Everything else, including every quotation, checked out.",
+  "claims": { "checked": 58, "confirmed": 55, "corrected": 2, "removed": 1 },
+  "links": { "checked": 7, "working": 7, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 3",
+      "before": "ran downhill into the low ground, covering about 29 square kilometres.",
+      "after": "ran downhill into the low ground, killing people across an area of about 29 square kilometres.",
+      "why": "The USGS report gives about 29 km2 as the total surface area affected, worked out from where deaths were reported, not as a measurement of the cloud.",
+      "source": "https://pubs.usgs.gov/of/1987/0097/report.pdf"
+    },
+    {
+      "where": "story, paragraph 4",
+      "before": "enters the bottom of the lake through springs.",
+      "after": "enters the bottom of the lake.",
+      "why": "The sources describe magmatic CO2 arriving dissolved in groundwater and building up in the bottom water, but none I could read says it enters through springs. The detail was cut.",
+      "source": "https://pubs.usgs.gov/of/1987/0097/report.pdf"
+    },
+    {
+      "where": "rabbit hole, level 2, paragraph 2",
+      "before": "220 kilometres away, recorded nothing.",
+      "after": "220 kilometres away, recorded no significant seismic activity.",
+      "why": "The report says significant seismic activity during or before the event was not observed at the Kumba station, not that it recorded nothing.",
+      "source": "https://pubs.usgs.gov/of/1987/0097/report.pdf"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Death tolls differ by source: the USGS report says about 1,700 (and between 1,500 and 2,000 elsewhere), Eos (2016) gives 1,746 and more than 3,000 livestock, and NASA gives nearly 1,800 people and 3,500 livestock. The story's figures match its cited sources.",
+    "The USGS report says survivors found on waking that their oil lamps had gone out while still holding oil; the story's ordering is a fair reading.",
+    "The Kling 1987 Science paper in the further reading was confirmed by title, authors, year and DOI (10.1126/science.236.4798.169); its body text could not be read, but no claim in the story depends on it alone.",
+    "The 40 and 80 per cent figures are the 'current' levels in the Kusakabe paper published in February 2008; the abstract gives no exact date for them."
+  ]
+}

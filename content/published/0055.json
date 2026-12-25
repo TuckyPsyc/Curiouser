@@ -1,0 +1,127 @@
+{
+  "id": 55,
+  "date": "2026-12-25",
+  "topic": "Nature",
+  "title": "The Night the Lake Breathed Out",
+  "concept": "Limnic eruption",
+  "teaser": "In 1986 a quiet crater lake in Cameroon released a cloud of carbon dioxide that killed about 1,700 people as they slept. No volcano erupted.",
+  "readingMinutes": 4,
+  "story": [
+    "On the evening of Thursday 21 August 1986, the weather around Lake Nyos, a crater lake in the highlands of north-west Cameroon, had turned calm. People in the villages below heard a series of rumbling sounds lasting perhaps 15 to 20 seconds. Then, across the valleys, oil lamps went out while they still held oil, and people fell unconscious where they were.",
+    "Survivors woke anything from six to 36 hours later. Some remembered a warm sensation and a smell of rotten eggs or gunpowder before they blacked out. Those in the valleys saw no cloud at all. About 1,700 people and 3,000 cattle died near the lake and along the valleys up to 10 kilometres to the north. A later count put the toll at 1,746 people.",
+    "A team of American scientists who studied the disaster found the lake itself scarred. A surge of water had washed about 25 metres up its southern shore, and a fountain had splashed over an 80-metre rock promontory. The killer was carbon dioxide. It is heavier than air, so the cloud spilled over the crater rim and ran downhill into the low ground, killing people across an area of about 29 square kilometres. At concentrations of 8 to 10 per cent it kills by suffocation, and the smell the survivors reported was, the team concluded, a hallucination caused by the gas.",
+    "What happened is now called a limnic eruption: a lake suddenly releasing gas that has built up, dissolved, in its deep water. Carbon dioxide from magma far below seeps into the groundwater and enters the bottom of the lake. Lake Nyos is layered, with denser water lying still beneath lighter water, so the gas stays down there under pressure, like the fizz in a sealed bottle. Disturb that water and lift it, and the gas comes out of solution, the bubbles lift more water, and the whole column can erupt. The American team estimated that Nyos could have released about one cubic kilometre of gas.",
+    "Nyos was not the first. In August 1984 Lake Monoun, about 95 kilometres to the south-east, had killed 37 people who walked into a visible cloud. Both lakes have since been fitted with pipes that bring gas-rich bottom water to the surface, starting at Nyos in 2001 and Monoun in 2003. The gas still seeps in from below. A lake that looks perfectly still can be the most dangerous thing in a landscape, and keeping it safe means draining what nature keeps refilling."
+  ],
+  "takeaway": "A limnic eruption is a lake suddenly releasing gas, usually carbon dioxide, that has built up dissolved in its deep water. At Lake Nyos in Cameroon in 1986 one killed about 1,700 people.",
+  "recall": {
+    "question": "Guugu Yimithirr, the Australian language that gave English the word ‘kangaroo’, describes where things are by north, south, east and west rather than left and right. What is that way of describing space called?",
+    "answer": "An absolute frame of reference: describing locations by fixed bearings such as the compass points rather than by left, right or front.",
+    "fromIssue": 49
+  },
+  "rabbitHole": {
+    "title": "Sleep, fizz and pipes that pump themselves",
+    "intro": "What the gas did to the people who breathed it, why a lake can hold so much of it, and how engineers turned the eruption’s own physics against it.",
+    "levels": [
+      {
+        "heading": "What the survivors went through",
+        "body": [
+          "Early reports wondered whether an acidic gas had burned the victims, because many survivors had skin lesions. A medical study published in the BMJ in 1989 by P. J. Baxter and colleagues examined 845 survivors and found their symptoms compatible with exposure to an asphyxiant gas.",
+          "Of those survivors, 161, or 19 per cent, had skin lesions. Baxter’s team linked these to the long comas the carbon dioxide had caused rather than to burns from an acid.",
+          "The American team’s report reaches a similar conclusion from the other direction. It describes the rotten-egg or gunpowder smell many survivors remembered as an ‘olfactory hallucination’ produced by high concentrations of carbon dioxide, and states that carbon dioxide was the toxic agent. Some survivors in Nyos and Subum, about 10 kilometres from the lake, were unconscious for as long as 36 hours."
+        ]
+      },
+      {
+        "heading": "How a lake holds its breath",
+        "body": [
+          "The lake is deep and steep-sided, dropping to a flat floor at a depth of 208 metres. The 1987 United States report estimated that at full saturation it could hold 1.5 cubic kilometres of carbon dioxide. Its bottom water was so charged that water brought up from depth effervesced, and the team noted that bubbles form spontaneously when pressure is reduced on such supersaturated water.",
+          "What set it off is still unknown. The report lists the candidates as an internal wave, a seismic shock, a landslide into the lake, or any other disturbance. An earthquake looked unlikely, since a seismic station at Kumba, 220 kilometres away, recorded no significant seismic activity. The team found a fresh landslide scar on the western cliffs, but could not say whether the slide happened before, during or after the release.",
+          "In 2008 a Japanese, Cameroonian and American team suggested a limnic eruption might even begin spontaneously, without any external trigger at all."
+        ]
+      },
+      {
+        "heading": "Pipes that pump themselves",
+        "body": [
+          "The fix uses the eruption’s own physics. A pipe runs from the deep water to the surface. As George Kling and colleagues explained in the Proceedings of the National Academy of Sciences in 2005, once flow is started mechanically, ‘lift is provided by the buoyant rise of bubbly water and the process becomes spontaneous and self-sustaining’. The gas comes out at the surface in small amounts rather than all at once.",
+          "Before the pipes went in, the gas pressure at the bottom of Nyos had reached 15.6 bar. Pumping began at Nyos in March 2001 and at Monoun in February 2003. By 2008, the gas in Monoun was down to about 40 per cent of its maximum and Nyos to about 80 per cent, and the researchers warned that Nyos needed more pipes.",
+          "The 2005 paper put the gas seeping into Nyos at about 126 million moles a year, which is why the pipes cannot simply be switched off once the lake is safer."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Degassing Lakes Nyos and Monoun: Defusing certain disaster",
+        "author": "George W. Kling and colleagues, Proceedings of the National Academy of Sciences (2005)",
+        "note": "How the self-siphoning pipes work and how much gas they had removed.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1242283"
+      },
+      {
+        "title": "The 1986 Lake Nyos gas disaster in Cameroon, West Africa",
+        "author": "George W. Kling and colleagues, Science (1987)",
+        "note": "An early scientific account of the disaster in a leading journal."
+      },
+      {
+        "title": "Lake Nyos disaster, Cameroon, 1986: the medical effects of large scale emission of carbon dioxide?",
+        "author": "P. J. Baxter, M. Kapila and D. Mfonfu, BMJ (1989)",
+        "note": "What the gas did to the survivors.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1836556"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "none",
+    "heading": "An early argument that has been settled",
+    "body": [
+      "Early on there was a real disagreement over whether a volcanic eruption under the lake, rather than the lake itself, had released the gas. The evidence came down on the side of the lake. The 1987 United States report found no sign of a recent injection of lava or volcanic gas: no enrichment in sulphur or chlorine, and bottom water no warmer than in other tropical lakes. Then the bottom water was found to be recharging naturally with carbon dioxide, which made the limnic explanation the most likely. By 2016 volcanologists writing in Eos said the initial controversy had been ‘replaced by harmony and agreement’.",
+      "What is not settled is what tipped the lake over that night, and that matters less than it sounds: the danger lies in the stored gas, whatever disturbs it."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: treat the limnic explanation of Nyos as established, but be wary of anyone who claims to know exactly what triggered it."
+  },
+  "quiz": [
+    {
+      "question": "What killed about 1,700 people around Lake Nyos in August 1986?",
+      "options": [
+        "A cloud of carbon dioxide released from the lake’s deep water",
+        "Lava from a volcano erupting beneath the villages",
+        "A flood when the lake burst its banks",
+        "Poisoned drinking water from the lake"
+      ],
+      "answer": 0,
+      "explain": "Carbon dioxide, heavier than air, spilled over the crater rim and ran down the valleys, suffocating people and cattle up to 10 kilometres away."
+    },
+    {
+      "question": "What is a limnic eruption?",
+      "options": [
+        "A lake suddenly releasing gas that has built up dissolved in its deep water",
+        "A volcano erupting underneath a lake",
+        "A wave caused by a landslide falling into a lake",
+        "A lake boiling because of heat from magma"
+      ],
+      "answer": 0,
+      "explain": "At Nyos, carbon dioxide seeping in from below was held under pressure in the still bottom layer until the water was disturbed and the gas came out all at once."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tuttle, Clark, Compton, Devine, Evans, Humphrey, Kling, Koenigsberg, Lockwood and Wagner, ‘The 21 August 1986 Lake Nyos Gas Disaster, Cameroon’, US Geological Survey Open-File Report 87-97 (1987)",
+      "url": "https://pubs.usgs.gov/of/1987/0097/report.pdf"
+    },
+    {
+      "title": "George W. Kling and colleagues, ‘Degassing Lakes Nyos and Monoun: Defusing certain disaster’, PNAS 102 (2005), 14185–14190",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1242283"
+    },
+    {
+      "title": "Kusakabe and colleagues, ‘Evolution of CO2 in Lakes Monoun and Nyos, Cameroon, before and during controlled degassing’, Geochemical Journal (2008), US Geological Survey record",
+      "url": "https://www.usgs.gov/publications/evolution-co2-lakes-monoun-and-nyos-cameroon-and-during-controlled-degassing"
+    },
+    {
+      "title": "P. J. Baxter, M. Kapila and D. Mfonfu, ‘Lake Nyos disaster, Cameroon, 1986: the medical effects of large scale emission of carbon dioxide?’, BMJ 298 (1989), 1437–1441",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1836556"
+    },
+    {
+      "title": "D. Rouwet, Gregory Tanyileke and Antonio Costa, ‘Cameroon’s Lake Nyos Gas Burst: 30 Years Later’, Eos (2016)",
+      "url": "https://eos.org/science-updates/cameroons-lake-nyos-gas-burst-30-years-later"
+    }
+  ]
+}
