@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-25T05:49:11.867Z",
+  "updated": "2026-12-26T05:48:19.805Z",
   "issues": [
+    {
+      "id": 56,
+      "date": "2026-12-26",
+      "topic": "Literature",
+      "title": "The Painters’ Word That Crossed the Atlantic",
+      "concept": "Magical realism",
+      "teaser": "A German critic coined ‘magical realism’ for paintings in 1925. A generation later it had become the name for a kind of Latin American fiction.",
+      "readingMinutes": 4
+    },
     {
       "id": 55,
       "date": "2026-12-25",

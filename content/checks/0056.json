@@ -1,0 +1,27 @@
+{
+  "issue": 56,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-26T05:48:03Z",
+  "summary": "One small correction: the 1927 Spanish translation of Roh's book appeared as 'Realismo mágico', not 'El realismo mágico'. Everything else, including every quotation, checked out.",
+  "claims": { "checked": 66, "confirmed": 65, "corrected": 1, "removed": 0 },
+  "links": { "checked": 6, "working": 6, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Contested", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 3",
+      "before": "and it appeared as El realismo mágico.",
+      "after": "and it appeared as Realismo mágico.",
+      "why": "Anderson Imbert's history of the term says Roh's book 'became a title in Spanish: Realismo mágico'; the 1927 Revista de Occidente edition was titled 'Realismo mágico. Post expresionismo'.",
+      "source": "https://journals.lib.unb.ca/index.php/IFR/article/download/13093/14176/17801"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "The Anderson Imbert link appears twice (sources and further reading); counted once among the 6 links.",
+    "The German History in Documents link was confirmed through the same page at germanhistorydocs.org/weimar-germany-1918-1933/..., whose canonical address is the one in the story.",
+    "The story quotes about 38 words in total from Anderson Imbert's translated article, just within the guide's limit of about 40.",
+    "Tate's own page says Flores used the term in 1955 for García Márquez as well as Borges, which can't be right; the story doesn't repeat that, and uses Tate only for the quotations it does contain."
+  ]
+}
