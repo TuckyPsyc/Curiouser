@@ -1,0 +1,27 @@
+{
+  "issue": 57,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-27T05:43:03Z",
+  "summary": "One small correction: Bollard's biography is subtitled 'The Economic Life and Times of Bill Phillips', not 'The Life and Economics of Bill Phillips'. Everything else, including every quotation, checked out.",
+  "claims": { "checked": 62, "confirmed": 61, "corrected": 1, "removed": 0 },
+  "links": { "checked": 11, "working": 11, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Contested", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "rabbit hole, further reading 1",
+      "before": "A Few Hares to Chase: The Life and Economics of Bill Phillips",
+      "after": "A Few Hares to Chase: The Economic Life and Times of Bill Phillips",
+      "why": "The book was published by Oxford University Press in 2016 as 'A Few Hares to Chase: The Economic Life and Times of Bill Phillips'.",
+      "source": "https://blogs.lse.ac.uk/businessreview/?p=8962"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "The NBER link appears twice (sources and further reading); counted once among the 11 links. The doi.org link was confirmed through RePEc, which lists the same DOI for Phillips's 1958 paper.",
+    "Samuelson and Solow's own text speaks of a 4 to 5 per cent price rise at 3 per cent unemployment; the story's 'about 4.5 per cent' follows Kevin Hoover's reading of their chart, which is fair.",
+    "Hoover notes that Samuelson and Solow did not draw a wage curve themselves but translated an implied one into price terms; 'redrew the curve ... in terms of prices' is a fair short description.",
+    "Wikipedia says Phillips reached Britain in 1938; the story gives no arrival year, so nothing needed changing."
+  ]
+}

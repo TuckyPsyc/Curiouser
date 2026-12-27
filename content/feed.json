@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-26T05:48:19.805Z",
+  "updated": "2026-12-27T05:43:17.385Z",
   "issues": [
+    {
+      "id": 57,
+      "date": "2026-12-27",
+      "topic": "Economics",
+      "title": "The Engineer Who Drew a Trade-Off",
+      "concept": "The Phillips curve",
+      "teaser": "A New Zealand engineer who modelled an economy with water plotted almost a century of British wages and unemployment. His curve became a policy menu.",
+      "readingMinutes": 4
+    },
     {
       "id": 56,
       "date": "2026-12-26",

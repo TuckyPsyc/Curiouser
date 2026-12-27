@@ -1,0 +1,148 @@
+{
+  "id": 57,
+  "date": "2026-12-27",
+  "topic": "Economics",
+  "title": "The Engineer Who Drew a Trade-Off",
+  "concept": "The Phillips curve",
+  "teaser": "A New Zealand engineer who modelled an economy with water plotted almost a century of British wages and unemployment. His curve became a policy menu.",
+  "readingMinutes": 4,
+  "story": [
+    "Bill Phillips was born in 1914 and brought up on a dairy farm in New Zealand. He left for Australia young and worked at a variety of jobs, among them crocodile hunter and cinema manager. In 1937 he went to China, got out ahead of the Japanese invasion, and reached Britain on the Trans-Siberian Railway, where he studied electrical engineering. In the Second World War he was posted to Singapore, escaped to Java on a troopship as the island fell, and was captured there by the Japanese. In the prisoner-of-war camp he built a miniature radio and hid it in a clog.",
+    "After the war a New Zealand Forces scholarship took him to the London School of Economics in 1946, to study sociology. He came away with what his biographer Alan Bollard calls a bare pass, having switched his attention to economics. In 1949, still a student, he built a machine that modelled the British economy with flowing water, at a cost of around £400 and partly from parts scavenged from a Lancaster bomber. It became known as the MONIAC, and around 14 were built.",
+    "The paper that made his name was far plainer. In November 1958 Phillips published ‘The Relation between Unemployment and the Rate of Change of Money Wage Rates in the United Kingdom, 1861-1957’ in the journal Economica. He sorted the years by how many people were out of work and fitted a curve to the data for 1861 to 1913. Then he checked whether the later years fell close to it. They mostly did. When unemployment was low, wages rose fast. When it was high, they rose slowly, or fell.",
+    "That relationship is the Phillips curve: the observation that, in the short run, lower unemployment tends to go with faster-rising wages and prices. Phillips drew practical numbers from it. Assuming productivity rose by 2 per cent a year, he estimated that keeping prices stable would mean unemployment of a little under 2½ per cent, and keeping wages stable would mean about 5½ per cent. He added that ‘these conclusions are of course tentative’.",
+    "Others were less cautious. In a paper presented in December 1959 and published in May 1960, the American economists Paul Samuelson and Robert Solow redrew the curve for the United States in terms of prices rather than wages. They described it as a ‘menu’ of combinations of unemployment and inflation that policymakers could choose from. Their rough estimate put zero price inflation at 5½ per cent unemployment, and 3 per cent unemployment at about 4.5 per cent inflation. The message many took from it, as the economist Edward Nelson puts it, was that stimulating demand could buy a permanently lower unemployment rate at the cost of higher average inflation. Phillips himself said: ‘All I did was to set a few hares running for other people to chase.’",
+    "Central banks still argue about how much of one they can trade for the other, and for how long. The engineer’s curve is where that argument starts."
+  ],
+  "takeaway": "The Phillips curve is the observation that, in the short run, lower unemployment tends to go with faster-rising wages and prices. Bill Phillips found it in British data for 1861 to 1957, though whether it is a stable trade-off is another matter.",
+  "recall": {
+    "question": "The sickle-cell gene causes a deadly disease, yet it stayed common in malarial parts of East Africa. What is the name for the idea that explains why?",
+    "answer": "Heterozygote advantage: carrying one copy of the sickle-cell gene protects against malaria, so carriers survive better than people with none or two.",
+    "fromIssue": 50
+  },
+  "rabbitHole": {
+    "title": "A curve, a menu and a slope",
+    "intro": "What Phillips really did with his data, the water machine that came first, and what modern economists think the curve’s slope actually is.",
+    "levels": [
+      {
+        "heading": "What the 1958 paper claimed, and what it didn’t",
+        "body": [
+          "The popular version says Phillips discovered a fixed trade-off. His paper was more careful than that. He grouped the years 1861 to 1913 into six bands of unemployment, averaged each band, and fitted a smooth curve to those averages. He then plotted 1913 to 1948 and 1948 to 1957 against that curve.",
+          "He set out exceptions. His explanation did not cover years in which import prices rose fast enough to start a wage-price spiral, which he said seemed to happen very rarely except as a result of war. He noted disturbances, such as a coal strike in 1912. He called for ‘much more detailed research’.",
+          "Samuelson and Solow also hedged. The historian of economics Kevin Hoover points out that they noted the American relation ‘has shifted upward slightly but noticeably in the forties and fifties’, and asked why it did not seem as invariant as Phillips’ curve for the UK."
+        ]
+      },
+      {
+        "heading": "The machine that came first",
+        "body": [
+          "Before the curve there was the MONIAC. The Reserve Bank of New Zealand says the name was reputedly chosen to echo the ENIAC computer, and that the machine ‘has some claim to be the world’s first macro-economic computer’.",
+          "One survives in working order at the Reserve Bank Museum in Wellington. According to the bank, it is the first production example and was calibrated for the British economy. The LSE gave it to the New Zealand Institute of Economic Research in 1987. It was restored to working order in 1991, refurbished and shown at the Venice Biennale in 2003, and lent to the Reserve Bank Museum in 2006.",
+          "Bollard argues Phillips ‘should really be known for pioneering stabilisation policy’, the use of policy to smooth out booms and slumps. Phillips moved to the Australian National University in 1967, had a stroke in 1969, and returned to Auckland, where he taught on the Chinese economy. He died in March 1975."
+        ]
+      },
+      {
+        "heading": "How steep is it really?",
+        "body": [
+          "If the curve were steep, a small rise in unemployment would bring inflation down a long way. In 2022 the Quarterly Journal of Economics published a study by Jonathon Hazell, Juan Herreño, Emi Nakamura and Jón Steinsson that tested this with state-level price indexes for American non-tradeable goods, going back to 1978.",
+          "Their estimates indicate that the slope ‘is small and was small even during the early 1980s’, with only a modest decline since.",
+          "That changes the story of the early 1980s, when American inflation fell sharply. The authors conclude the fall was mostly due to shifting expectations about long-run monetary policy, not to a steep Phillips curve. They also attribute the steadier inflation since the 1990s mostly to long-run expectations becoming more firmly anchored."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "A Few Hares to Chase: The Economic Life and Times of Bill Phillips",
+        "author": "Alan Bollard (2016)",
+        "note": "The full biography, by the economist Alan Bollard."
+      },
+      {
+        "title": "The Relation between Unemployment and the Rate of Change of Money Wage Rates in the United Kingdom, 1861-1957",
+        "author": "A. W. Phillips, Economica (1958)",
+        "note": "The original paper, short and readable.",
+        "url": "https://doi.org/10.1111/j.1468-0335.1958.tb00003.x"
+      },
+      {
+        "title": "The Slope of the Phillips Curve: Evidence from U.S. States",
+        "author": "Jonathon Hazell, Juan Herreño, Emi Nakamura and Jón Steinsson, Quarterly Journal of Economics (2022)",
+        "note": "A modern attempt to measure the curve’s slope.",
+        "url": "https://www.nber.org/papers/w28005"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "No trade-off in the long run",
+    "body": [
+      "The strongest objection came in the late 1960s from Edmund Phelps and Milton Friedman. Friedman’s presidential address to the American Economic Association in December 1967 introduced the ‘natural rate of unemployment’. Phelps formulated what the Nobel committee calls the expectations-augmented Phillips curve, in which inflation depends on both unemployment and expected inflation. For a given unemployment rate, a one-point rise in expected inflation brings a one-point rise in actual inflation. Because expectations adapt to actual inflation, his conclusion was that there is no long-run trade-off.",
+      "The 1970s seemed to bear this out: inflation and unemployment rose together. Phelps won the Nobel memorial prize in 2006, Friedman in 1976. Their argument did not abolish the curve, but it turned a menu into a short-run relationship that shifts whenever expectations do."
+    ],
+    "confidence": "Contested",
+    "verdict": "Where that leaves you: treat the Phillips curve as a short-run tendency that depends on what people expect inflation to be, not as a fixed price list for buying jobs with inflation."
+  },
+  "quiz": [
+    {
+      "question": "What data did Bill Phillips use in his famous 1958 paper?",
+      "options": [
+        "British unemployment and money wage changes from 1861 to 1957",
+        "American price inflation since the Second World War",
+        "New Zealand dairy prices from his family’s farm",
+        "Readings taken from his water-driven economy machine"
+      ],
+      "answer": 0,
+      "explain": "His paper covered the United Kingdom from 1861 to 1957. He fitted a curve to 1861 to 1913, then checked the later years against it."
+    },
+    {
+      "question": "Which of these best describes the Phillips curve?",
+      "options": [
+        "In the short run, lower unemployment tends to go with faster-rising wages and prices",
+        "Higher wages always cause higher unemployment within a year",
+        "Prices stay stable as long as the money supply is fixed",
+        "Unemployment falls whenever imports rise"
+      ],
+      "answer": 0,
+      "explain": "Phillips found that when unemployment was low, wages rose fast, and when it was high, they rose slowly or fell."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A. W. Phillips, ‘The Relation between Unemployment and the Rate of Change of Money Wage Rates in the United Kingdom, 1861-1957’, Economica 25:100 (1958), 283-299",
+      "url": "https://elearning.unito.it/sme/pluginfile.php/192712/course/section/41483/Phillips_Econ58.pdf"
+    },
+    {
+      "title": "Reserve Bank of New Zealand, ‘Bill Phillips and the MONIAC’, factsheet",
+      "url": "https://www.rbnz.govt.nz/-/media/project/sites/rbnz/files/publications/factsheets-and-guides/factsheet-bill-phillips-and-the-moniac.pdf"
+    },
+    {
+      "title": "Alan Bollard, ‘Who was Bill Phillips?’, OUPblog (2016)",
+      "url": "https://blog.oup.com/2016/04/who-was-bill-philips/"
+    },
+    {
+      "title": "‘Bill Phillips (economist)’, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bill_Phillips_(economist)"
+    },
+    {
+      "title": "Kevin D. Hoover, ‘The Genesis of Samuelson and Solow’s Price-Inflation Phillips Curve’, CHOPE Working Paper 2014-10",
+      "url": "https://hope.econ.duke.edu/sites/hope.econ.duke.edu/files/Samuelson-Solow%20Genesis%207%20July%202014.pdf"
+    },
+    {
+      "title": "Edward Nelson, ‘Paul Samuelson and Monetary Analysis’, Federal Reserve Bank of St. Louis Economic Synopses (2005)",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/frbsl_econosynops/economicsynopses_stls_20050401.pdf"
+    },
+    {
+      "title": "Hazell, Herreño, Nakamura and Steinsson, ‘The Slope of the Phillips Curve: Evidence from U.S. States’, NBER Working Paper 28005 (QJE 2022)",
+      "url": "https://www.nber.org/papers/w28005"
+    },
+    {
+      "title": "The Nobel Prize in Economic Sciences 2006, press release",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2006/press-release/"
+    },
+    {
+      "title": "Royal Swedish Academy of Sciences, ‘Edmund Phelps’s contributions to macroeconomics’, popular information (2006)",
+      "url": "https://www.kva.se/app/uploads/2022/06/globalassets-priser-nobel-2006-popeken06.pdf"
+    },
+    {
+      "title": "Jeffrey Parker, notes on Friedman (1968), ‘The Role of Monetary Policy’, Reed College Economics 314",
+      "url": "https://www.reed.edu/economics/parker/s14/314/Papers/Friedman.html"
+    }
+  ]
+}
