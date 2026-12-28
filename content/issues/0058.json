@@ -1,0 +1,148 @@
+{
+  "id": 58,
+  "date": "2026-12-28",
+  "topic": "Self-Improvement",
+  "title": "The Violinists Who Kept a Diary",
+  "concept": "Deliberate practice",
+  "teaser": "Three psychologists asked Berlin's young violinists how much they had practised alone since childhood. The totals matched their teachers' rankings, and a famous rule was born.",
+  "readingMinutes": 4,
+  "story": [
+    "At the Music Academy of West Berlin, three psychologists asked the teaching staff for names. They wanted violin students who had the potential for careers as international soloists. Fourteen were nominated and ten agreed to take part. The staff also put forward good violinists from the same department, and the researchers recruited ten more students who were training to be music teachers, matched to the others for sex and age. A fourth group, of ten professional violinists, joined them.",
+    "The psychologists were K. Anders Ericsson, born in Stockholm in 1947, and his colleagues Ralf Krampe and Clemens Tesch-Römer. They asked each violinist to keep a diary for a week. They also asked them to look back and estimate how many hours a week they had practised alone at each stage since taking up the violin. Added together, those estimates gave a rough lifetime total.",
+    "The totals followed the rankings. By the age of 18 the best students had practised alone for about 7,400 hours on average. By 20 the figure for the most accomplished violinists was more than 10,000 hours, against about 4,600 for the least accomplished. The professionals had practised about as much as the best students up to the age of 18. When the paper appeared in Psychological Review in 1993, it claimed 'complete correspondence' between the groups' level of skill and their accumulated practice alone.",
+    "The authors' name for the kind of work that mattered was deliberate practice. It meant activities 'specially designed to improve the current level of performance', usually set by a teacher for the student to work on between lessons. It was not the same as playing for pleasure. 'We claim that deliberate practice requires effort and is not inherently enjoyable,' they wrote. Their abstract went further: 'Many characteristics once believed to reflect innate talent are actually the result of intense practice extended for a minimum of 10 years.'",
+    "The number travelled further than the idea. In his 2008 book Outliers, Malcolm Gladwell called it the 10,000-Hour Rule. Ericsson later objected. Ten thousand hours was an average at 20, he and the writer Robert Pool pointed out, and half of the ten best violinists hadn't reached it by then. 'There is nothing special or magical about ten thousand hours,' they wrote. What counted was practice aimed at getting better, not any activity that happened to be called practice.",
+    "Hours are easy to count. The Berlin study's harder question is what each of those hours was designed to improve."
+  ],
+  "takeaway": "Deliberate practice is effortful practice designed to improve your current level of performance, usually set by a teacher. Ericsson's 1993 study of Berlin violinists linked it to skill, though how much of expertise it explains is disputed.",
+  "recall": {
+    "question": "A donkey stands halfway between two equally tempting piles of hay. What is the name of this puzzle about choosing with no reason to prefer either option?",
+    "answer": "Buridan's ass: if every choice needs a reason, perfect balance should mean paralysis. It is named after Jean Buridan, though the donkey appears nowhere in his writings.",
+    "fromIssue": 53
+  },
+  "rabbitHole": {
+    "title": "A rule, a runner and a retest",
+    "intro": "What the 10,000 hours left out, the memory experiment that came before the violinists, and what happened when someone ran the Berlin study again.",
+    "levels": [
+      {
+        "heading": "What the 10,000-hour rule left out",
+        "body": [
+          "The popular version says that 10,000 hours of practice makes anyone an expert. Gladwell, drawing on Ericsson's work, wrote of a 'magic number for true expertise'. The study behind it said something narrower.",
+          "In Peak (2016), Ericsson and Robert Pool set out what they thought had been lost. The 10,000 hours was the average for the best violinists at 20, not a threshold each of them crossed. At 18 the average for the same group was about 7,400 hours. Half of the ten had not reached 10,000 hours by 20. And the claim was about deliberate practice, not about 'any sort of activity that might be labeled practice'.",
+          "They also questioned one of Gladwell's examples, the Beatles. Citing Mark Lewisohn's biography Tune In, they put the band's playing in the years Gladwell described at about 1,100 hours, far short of 10,000. Their own summary of the message was that 'people have a tremendous capacity to improve their performance, as long as they train in the right way'."
+        ]
+      },
+      {
+        "heading": "The runner who remembered 82 digits",
+        "body": [
+          "Before the violinists there was a memory experiment. In May 1978, at Carnegie-Mellon University, Ericsson and the psychologist William Chase began testing a runner known in their papers as SF, later named in the acknowledgements as Steve Faloon. He listened to strings of random digits and tried to repeat them.",
+          "On the first day his span was 7 digits, which Chase and Ericsson called perfectly average. The sessions continued for two years, 264 of them in all, and his best performance reached 82 digits.",
+          "He did it by recoding. As a runner he knew a great many race times, so he heard digits as times: 3492, for example, became a near world-record mile time. He also used ages and years. Chase and Ericsson concluded that 200 to 300 hours of practice could lift memory span to around ten times normal. A capacity that looked fixed turned out to be trainable, given the right kind of practice. That idea led to the Berlin study."
+        ]
+      },
+      {
+        "heading": "Cleveland, a generation later",
+        "body": [
+          "In 2019 Brooke Macnamara, by then at Case Western Reserve University, and her co-author M. Maitra published a replication of the Berlin study in Royal Society Open Science. They recruited violinists from the Cleveland Institute of Music and Case Western Reserve University in Ohio, 13 in each of three groups, between 2014 and 2018.",
+          "They preregistered their plans and ran the study double-blind. The original had not been blinded.",
+          "The result was mixed. 'We did not replicate the core finding that accumulated amounts of deliberate practice corresponded to each skill level,' they wrote. Practice still mattered: 'the size of the effect was substantial, but considerably smaller than the original study's effect size.' They also found that the violinists rated teacher-designed practice as less relevant to improving than practice alone.",
+          "Ericsson, by then a professor at Florida State University, died in Tallahassee in June 2020, the year after the replication appeared."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Peak: Secrets from the New Science of Expertise",
+        "author": "Anders Ericsson and Robert Pool (2016)",
+        "note": "Ericsson's own account for general readers, including the Berlin study and SF."
+      },
+      {
+        "title": "The Role of Deliberate Practice in the Acquisition of Expert Performance",
+        "author": "K. Anders Ericsson, Ralf Th. Krampe and Clemens Tesch-Römer, Psychological Review (1993)",
+        "note": "The original paper. Long, but the first sections are readable."
+      },
+      {
+        "title": "The role of deliberate practice in expert performance: revisiting Ericsson, Krampe & Tesch-Römer (1993)",
+        "author": "Brooke N. Macnamara and Megha Maitra, Royal Society Open Science (2019)",
+        "note": "The preregistered replication.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745/"
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "Practice explains less than claimed",
+    "body": [
+      "The strongest objection is that practice, however deliberate, leaves most of the differences between people unexplained. In 2014 Brooke Macnamara, David Hambrick and Frederick Oswald pooled 88 studies with 11,135 participants. Deliberate practice explained 26 per cent of the variance in performance for games, 21 per cent for music, 18 per cent for sports, 4 per cent for education and less than 1 per cent for professions. 'We conclude that deliberate practice is important, but not as important as has been argued,' they wrote.",
+      "Ericsson replied that they had defined deliberate practice differently from the original. In a 2019 reanalysis with Kyle Harwell he put the figure at 29 per cent, or 61 per cent after a statistical correction for measurement error. The argument is now over how much practice explains, not whether it matters."
+    ],
+    "confidence": "Contested",
+    "verdict": "Where that leaves you: practise in ways designed to improve what you can't yet do, with a teacher's help if you can get it, but don't expect hours alone to close every gap."
+  },
+  "quiz": [
+    {
+      "question": "How did the Berlin researchers work out how much each violinist had practised over a lifetime?",
+      "options": [
+        "The violinists estimated how many hours a week they had practised alone at each stage since starting",
+        "They read the academy's records of practice-room bookings",
+        "They counted hours recorded on practice tapes",
+        "They asked the violinists' parents for logbooks"
+      ],
+      "answer": 0,
+      "explain": "Each violinist kept a week's diary and looked back to estimate weekly hours of practice alone since taking up the violin. Added together, those gave a rough lifetime total."
+    },
+    {
+      "question": "Which of these is closest to deliberate practice as Ericsson and his colleagues defined it?",
+      "options": [
+        "Working alone on exercises a teacher has set to improve your current playing",
+        "Playing favourite pieces for pleasure every evening",
+        "Listening to recordings of great soloists",
+        "Clocking up 10,000 hours of any kind of playing"
+      ],
+      "answer": 0,
+      "explain": "Deliberate practice meant activities specially designed to improve the current level of performance, usually set by a teacher, and effortful rather than enjoyable."
+    }
+  ],
+  "sources": [
+    {
+      "title": "K. A. Ericsson, R. T. Krampe and C. Tesch-Römer, 'The Role of Deliberate Practice in the Acquisition of Expert Performance', Psychological Review 100:3 (1993), 363-406",
+      "url": "https://gwern.net/doc/psychology/writing/1993-ericsson.pdf"
+    },
+    {
+      "title": "KU Leuven Lirias record for Ericsson, Krampe and Tesch-Römer (1993), with abstract",
+      "url": "https://lirias.kuleuven.be/316700"
+    },
+    {
+      "title": "B. N. Macnamara and M. Maitra, 'The role of deliberate practice in expert performance: revisiting Ericsson, Krampe & Tesch-Römer (1993)', Royal Society Open Science 6 (2019), 190327",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745/"
+    },
+    {
+      "title": "B. N. Macnamara, D. Z. Hambrick and F. L. Oswald, 'Deliberate practice and performance in music, games, sports, education, and professions: a meta-analysis', Psychological Science 25:8 (2014), abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24986855/"
+    },
+    {
+      "title": "Princeton University, 'Becoming an expert takes more than practice' (2014)",
+      "url": "https://www.princeton.edu/news/2014/07/03/becoming-expert-takes-more-practice"
+    },
+    {
+      "title": "K. A. Ericsson and K. W. Harwell, 'Deliberate Practice and Proposed Limits on the Effects of Practice on the Acquisition of Expert Performance', Frontiers in Psychology 10 (2019), 2396",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6824411/"
+    },
+    {
+      "title": "W. G. Chase and K. A. Ericsson, 'Skill and Working Memory', Carnegie-Mellon University Technical Report 7 (1982)",
+      "url": "https://apps.dtic.mil/sti/pdfs/ADA114634.pdf"
+    },
+    {
+      "title": "Anders Ericsson and Robert Pool, 'Malcolm Gladwell got us wrong', adapted from Peak (2016)",
+      "url": "https://www.goodreads.com/author_blog_posts/10232155-malcolm-gladwell-got-us-wrong-our-research-was-key-to-the-10-000-hour-r"
+    },
+    {
+      "title": "Scott Barry Kaufman, 'Practice Alone Does Not Make Perfect, Studies Find', Scientific American blogs",
+      "url": "https://www.scientificamerican.com/blog/beautiful-minds/practice-alone-does-not-make-perfect-studies-find/"
+    },
+    {
+      "title": "'K. Anders Ericsson', Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/K._Anders_Ericsson"
+    }
+  ]
+}
