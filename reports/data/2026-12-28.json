@@ -1,0 +1,373 @@
+{
+  "made": "2026-12-28T06:23:48.313Z",
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "stories": {
+    "written": 7,
+    "daysExpected": 7,
+    "daysWithNoStory": [],
+    "released": 7,
+    "held": 0,
+    "stillDrafts": 0,
+    "releasedUnchecked": 0,
+    "list": [
+      {
+        "id": 51,
+        "date": "2026-12-21",
+        "title": "The Sum Done Between Bombay and Venice",
+        "topic": "Science",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 1,
+        "problems": 0,
+        "claimsChecked": 62,
+        "linksChecked": 11
+      },
+      {
+        "id": 52,
+        "date": "2026-12-22",
+        "title": "The Word a Translator Made Up",
+        "topic": "History",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 2,
+        "problems": 0,
+        "claimsChecked": 56,
+        "linksChecked": 10
+      },
+      {
+        "id": 53,
+        "date": "2026-12-23",
+        "title": "The Donkey Buridan Never Mentioned",
+        "topic": "Philosophy",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 1,
+        "problems": 0,
+        "claimsChecked": 62,
+        "linksChecked": 11
+      },
+      {
+        "id": 54,
+        "date": "2026-12-24",
+        "title": "The Arrows on Murray Island",
+        "topic": "Psychology",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 1,
+        "problems": 0,
+        "claimsChecked": 56,
+        "linksChecked": 7
+      },
+      {
+        "id": 55,
+        "date": "2026-12-25",
+        "title": "The Night the Lake Breathed Out",
+        "topic": "Nature",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 58,
+        "linksChecked": 7
+      },
+      {
+        "id": 56,
+        "date": "2026-12-26",
+        "title": "The Painters' Word That Crossed the Atlantic",
+        "topic": "Literature",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 1,
+        "problems": 0,
+        "claimsChecked": 66,
+        "linksChecked": 6
+      },
+      {
+        "id": 57,
+        "date": "2026-12-27",
+        "title": "The Engineer Who Drew a Trade-Off",
+        "topic": "Economics",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 1,
+        "problems": 0,
+        "claimsChecked": 62,
+        "linksChecked": 11
+      }
+    ]
+  },
+  "checks": {
+    "done": 7,
+    "pass": 0,
+    "fixed": 7,
+    "held": 0,
+    "corrections": 10,
+    "claimsChecked": 422,
+    "linksChecked": 63,
+    "openProblems": [],
+    "neverChecked": [],
+    "list": [
+      {
+        "id": 51,
+        "date": "2026-12-21",
+        "title": "The Sum Done Between Bombay and Venice",
+        "topic": "Science",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 1,
+        "problems": 0,
+        "claimsChecked": 62,
+        "linksChecked": 11
+      },
+      {
+        "id": 52,
+        "date": "2026-12-22",
+        "title": "The Word a Translator Made Up",
+        "topic": "History",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 2,
+        "problems": 0,
+        "claimsChecked": 56,
+        "linksChecked": 10
+      },
+      {
+        "id": 53,
+        "date": "2026-12-23",
+        "title": "The Donkey Buridan Never Mentioned",
+        "topic": "Philosophy",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 1,
+        "problems": 0,
+        "claimsChecked": 62,
+        "linksChecked": 11
+      },
+      {
+        "id": 54,
+        "date": "2026-12-24",
+        "title": "The Arrows on Murray Island",
+        "topic": "Psychology",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 1,
+        "problems": 0,
+        "claimsChecked": 56,
+        "linksChecked": 7
+      },
+      {
+        "id": 55,
+        "date": "2026-12-25",
+        "title": "The Night the Lake Breathed Out",
+        "topic": "Nature",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 3,
+        "problems": 0,
+        "claimsChecked": 58,
+        "linksChecked": 7
+      },
+      {
+        "id": 56,
+        "date": "2026-12-26",
+        "title": "The Painters' Word That Crossed the Atlantic",
+        "topic": "Literature",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 1,
+        "problems": 0,
+        "claimsChecked": 66,
+        "linksChecked": 6
+      },
+      {
+        "id": 57,
+        "date": "2026-12-27",
+        "title": "The Engineer Who Drew a Trade-Off",
+        "topic": "Economics",
+        "status": "released",
+        "verdict": "fixed",
+        "by": "fact-checker",
+        "changes": 1,
+        "problems": 0,
+        "claimsChecked": 62,
+        "linksChecked": 11
+      }
+    ]
+  },
+  "videos": {
+    "checkedStoriesThisWeek": 7,
+    "ofThoseWithAScript": 0,
+    "scriptsInAll": 6
+  },
+  "downloads": {
+    "total": 16,
+    "sinceLastReport": 3,
+    "lastReport": "2026-12-21",
+    "perRelease": [
+      {
+        "tag": "v1.0.6",
+        "published": "2026-11-09",
+        "downloads": 7,
+        "sinceLastReport": 3
+      },
+      {
+        "tag": "v1.0.5",
+        "published": "2026-11-08",
+        "downloads": 1,
+        "sinceLastReport": 0
+      },
+      {
+        "tag": "v1.0.4",
+        "published": "2026-11-08",
+        "downloads": 5,
+        "sinceLastReport": 0
+      },
+      {
+        "tag": "v1.0.3",
+        "published": "2026-11-08",
+        "downloads": 3,
+        "sinceLastReport": 0
+      }
+    ]
+  },
+  "automation": {
+    "runs": 88,
+    "failed": [
+      {
+        "workflow": "Checks",
+        "when": "2026-12-27T05:43:22Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/52064364439"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-27T04:55:44Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/52059546821"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-26T05:48:23Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/51905086400"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-26T05:00:34Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/51900081360"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-25T05:49:16Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/51734665542"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-25T04:59:35Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/51728392795"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-24T05:44:37Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/51520307338"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-24T05:00:18Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/51513822210"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-23T05:50:47Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/51259973300"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-23T05:01:27Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/51252234393"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-22T05:48:25Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/50984289435"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-22T04:59:44Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/50976866622"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-21T05:46:42Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/50737809987"
+      },
+      {
+        "workflow": "Checks",
+        "when": "2026-12-21T05:01:47Z",
+        "url": "https://github.com/TuckyPsyc/Curiouser/actions/runs/50732151545"
+      }
+    ],
+    "byWorkflow": {
+      "Editor's desk": {
+        "runs": 74,
+        "failed": 0
+      },
+      "Checks": {
+        "runs": 14,
+        "failed": 14
+      }
+    },
+    "truncated": false
+  },
+  "pulls": {
+    "opened": [],
+    "merged": [],
+    "closedUnmerged": [],
+    "openNow": [
+      {
+        "number": 44,
+        "title": "Fix Checks: the save tests tripped over the real spare's verdict",
+        "openedDaysAgo": 23
+      },
+      {
+        "number": 22,
+        "title": "A 7:00 reminder that's true on every morning",
+        "openedDaysAgo": 43
+      }
+    ]
+  },
+  "tickets": {
+    "unchecked": 0,
+    "held": 0,
+    "noStory": 0,
+    "releasedByCarl": 0,
+    "list": []
+  },
+  "traffic": {
+    "views14Days": 2,
+    "visitors14Days": 1,
+    "clones14Days": 1397,
+    "cloners14Days": 396
+  },
+  "support": {
+    "waiting": 0,
+    "checked": "2026-12-28T06:15:47Z"
+  },
+  "allTime": {
+    "stories": 58,
+    "released": 54,
+    "checkedByFactChecker": 58
+  },
+  "unavailable": []
+}
