@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T05:50:48.939Z",
+  "updated": "2026-12-29T05:43:32.255Z",
   "issues": [
+    {
+      "id": 59,
+      "date": "2026-12-29",
+      "topic": "Art & Music",
+      "title": "Two Halves of One Statue",
+      "concept": "The Egyptian canon of proportions",
+      "teaser": "Two Greek brothers were said to have made one statue in two cities. The trick, the story goes, came from Egypt, where artists drew people on grids.",
+      "readingMinutes": 4
+    },
     {
       "id": 58,
       "date": "2026-12-28",

@@ -9,7 +9,7 @@
   "story": [
     "Theodoros of Samos, an architect and sculptor of the sixth century BC, was the son of Rhoikos of Samos. Telekles is usually thought to have been his brother. A Greek story is told about the two of them. While Theodoros worked in Ephesus and Telekles in Samos, each is said to have made half of the same statue. When the halves were joined, they fitted so well that they seemed to be the work of one person. The brothers, the story goes, had spent time in Egypt and used Egyptian techniques of proportion.",
     "Nobody can inspect that statue now. But the Egyptian method left evidence that anyone can see. In the British Museum's collection is a drawing board of wood, coated with a thin layer of plaster so that it could be cleaned and used again. Half of it is covered in a red squared grid. On the grid is a royal figure, and above him two cartouches hold the throne name of Thutmose III, a king of the Eighteenth Dynasty in the fifteenth century BC. It has been suggested that it was a preliminary drawing, later to be transferred to a tomb or temple wall.",
-    "The squares are the point. Egyptian artists worked to a canon of proportions: a fixed rule for where each part of the body went, measured in units of the grid. Before the Late Period, the British Museum explains, standing figures were generally laid out on a grid of eighteen squares from the soles of the feet to the hairline, and seated figures on fourteen. The lap of a seated figure takes up the missing four.",
+    "The squares are the point. Egyptian artists worked to a canon of proportions: a fixed rule for where each part of the body went, measured in units of the grid. Before the Late Period, the British Museum explains, standing figures were generally laid out on a grid of eighteen squares from the soles of the feet to the hairline, and seated figures on fourteen.",
     "The rule was older than the grid. In the Old Kingdom, artists used a set of guidelines: eight horizontal lines and one vertical line through the ear. Actual grids are first preserved from the Eleventh Dynasty, and they stayed in use for nearly two thousand years, into the Roman period. In the first millennium BC the grid changed. Artists now counted twenty-one lines, the last passing through the root of the nose and the upper eyelid, and each new square was five-sixths of the old one. The Greek historian Diodorus of Sicily later wrote that Egyptian artists divided the body into twenty-one and a quarter parts.",
     "A rule like this is what the Samian story needs. If two sculptors share the same grid and the same canon, each knows where the knee, the small of the back and the shoulders must fall, without ever seeing the other's work. Whether or not the brothers really did it, the method could.",
     "Standards do the same job today, from paper sizes to screw threads. A shared rule lets people who never meet make parts that fit."
@@ -52,7 +52,7 @@
       {
         "title": "Proportion and Style in Ancient Egyptian Art",
         "author": "Gay Robins (1994)",
-        "note": "The standard study of the grids, measured from hundreds of figures."
+        "note": "The standard study of the grids, based on observations of the monuments themselves."
       },
       {
         "title": "Canon and Proportions in Egyptian Art",
@@ -97,7 +97,7 @@
         "With the head always one-tenth of the total height"
       ],
       "answer": 0,
-      "explain": "Before the Late Period, standing figures generally used eighteen squares to the hairline, and seated figures fourteen, the lap taking up the missing four."
+      "explain": "Before the Late Period, standing figures generally used eighteen squares to the hairline, and seated figures fourteen."
     }
   ],
   "sources": [

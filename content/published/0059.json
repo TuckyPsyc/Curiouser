@@ -1,0 +1,129 @@
+{
+  "id": 59,
+  "date": "2026-12-29",
+  "topic": "Art & Music",
+  "title": "Two Halves of One Statue",
+  "concept": "The Egyptian canon of proportions",
+  "teaser": "Two Greek brothers were said to have made one statue in two cities. The trick, the story goes, came from Egypt, where artists drew people on grids.",
+  "readingMinutes": 4,
+  "story": [
+    "Theodoros of Samos, an architect and sculptor of the sixth century BC, was the son of Rhoikos of Samos. Telekles is usually thought to have been his brother. A Greek story is told about the two of them. While Theodoros worked in Ephesus and Telekles in Samos, each is said to have made half of the same statue. When the halves were joined, they fitted so well that they seemed to be the work of one person. The brothers, the story goes, had spent time in Egypt and used Egyptian techniques of proportion.",
+    "Nobody can inspect that statue now. But the Egyptian method left evidence that anyone can see. In the British Museum’s collection is a drawing board of wood, coated with a thin layer of plaster so that it could be cleaned and used again. Half of it is covered in a red squared grid. On the grid is a royal figure, and above him two cartouches hold the throne name of Thutmose III, a king of the Eighteenth Dynasty in the fifteenth century BC. It has been suggested that it was a preliminary drawing, later to be transferred to a tomb or temple wall.",
+    "The squares are the point. Egyptian artists worked to a canon of proportions: a fixed rule for where each part of the body went, measured in units of the grid. Before the Late Period, the British Museum explains, standing figures were generally laid out on a grid of eighteen squares from the soles of the feet to the hairline, and seated figures on fourteen.",
+    "The rule was older than the grid. In the Old Kingdom, artists used a set of guidelines: eight horizontal lines and one vertical line through the ear. Actual grids are first preserved from the Eleventh Dynasty, and they stayed in use for nearly two thousand years, into the Roman period. In the first millennium BC the grid changed. Artists now counted twenty-one lines, the last passing through the root of the nose and the upper eyelid, and each new square was five-sixths of the old one. The Greek historian Diodorus of Sicily later wrote that Egyptian artists divided the body into twenty-one and a quarter parts.",
+    "A rule like this is what the Samian story needs. If two sculptors share the same grid and the same canon, each knows where the knee, the small of the back and the shoulders must fall, without ever seeing the other’s work. Whether or not the brothers really did it, the method could.",
+    "Standards do the same job today, from paper sizes to screw threads. A shared rule lets people who never meet make parts that fit."
+  ],
+  "takeaway": "The Egyptian canon of proportions was a fixed rule for drawing the human body on a grid: for most of Egyptian history, eighteen squares from the soles to the hairline for a standing figure, and fourteen for a seated one.",
+  "recall": {
+    "question": "A young Indian physicist worked out on a voyage to England that a white dwarf star cannot be heavier than a certain mass. What is that upper limit called?",
+    "answer": "The Chandrasekhar limit: about 1.4 times the Sun’s mass. Above it, the pressure of a white dwarf’s electrons can’t hold the star up.",
+    "fromIssue": 51
+  },
+  "rabbitHole": {
+    "title": "Boards, guidelines and a new grid",
+    "intro": "What a practice board tells us that a finished wall can’t, how the system began, and why the squares shrank in the first millennium BC.",
+    "levels": [
+      {
+        "heading": "Why unfinished work matters",
+        "body": [
+          "Finished Egyptian paintings and reliefs rarely show their working. The grid was drawn first, the figure drawn over it, and the lines were then covered by paint or cut away. So the evidence for the system comes mostly from work that was never completed.",
+          "Rectangular drawing and writing boards were teaching tools in ancient Egypt, made of wood and covered with a thin layer of plaster, and used by those wealthy enough to receive a formal education. Because the surface could be cleaned and reused, a board could carry one practice drawing after another.",
+          "The British Museum’s description of one gridded board, catalogued as EA 5601, makes the point directly: unfinished walls and practice sketches where the grid remains intact are ‘of immense value’. They show the stage that finished work hides. They let scholars measure where each part of a figure was placed on the squares, and so test whether artists really followed a rule, and which one."
+        ]
+      },
+      {
+        "heading": "From guidelines to squares",
+        "body": [
+          "The system did not begin as a grid. In the Old Kingdom, from about 2613 BC according to the British Museum, artists laid out figures with guidelines: eight horizontal lines and one vertical line that bisected the figure through the ear.",
+          "By the late Eleventh to early Twelfth Dynasties of the Middle Kingdom, the Open University’s course on Egyptian art explains, these guides had evolved into a grid. Grids are first preserved from the Eleventh Dynasty. The proportions they recorded were older still: when scholars fit a grid to the Narmer Palette, made around 3000 BC, the figure comes out at eighteen equal units from the top of the head to the bottom of the foot, although no grid is drawn on it.",
+          "Within the eighteen squares, the body had set landmarks. In the Middle Kingdom grid the shoulders of men were roughly six squares wide, and women were drawn more slender, with shoulders between four and five squares wide."
+        ]
+      },
+      {
+        "heading": "Twenty-one lines and a palm",
+        "body": [
+          "In the first millennium BC, artists switched to a grid with twenty-one horizontal lines. Artists of the Twenty-fifth Dynasty were evidently using it. Line 21 passed through the root of the nose and the upper eyelid, line 19 through the junction of the neck and shoulders, line 13 through the small of the back, line 7 through the top of the knee, and line 0 through the sole of the foot. Each new square was five-sixths of an old one, and the knees, small of the back and buttocks sit lower on figures drawn this way.",
+          "Why change? The Egyptologist Erik Iversen suggested the grid followed a new measuring system with a shorter unit. Gay Robins argued instead that the measuring system stayed the same and the grid was regularised to make calculations easier. In the earlier grid an arm was five squares long, the hypothetical length of one cubit, which was divided into six palms. In the Late Period grid, each square equalled one palm."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Proportion and Style in Ancient Egyptian Art",
+        "author": "Gay Robins (1994)",
+        "note": "The standard study of the grids, based on observations of the monuments themselves."
+      },
+      {
+        "title": "Canon and Proportions in Egyptian Art",
+        "author": "Erik Iversen (1955; revised edition 1975)",
+        "note": "The earlier theory linking the grid to units of measurement."
+      },
+      {
+        "title": "Egyptian Art",
+        "author": "Jaromír Málek (1999)",
+        "note": "A readable general history of Egyptian art."
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "A tool, not a straitjacket",
+    "body": [
+      "The word ‘canon’ can suggest a law that every artist obeyed and that froze Egyptian art. The evidence is less tidy. The Open University’s course on Egyptian art says plainly that the grid ‘is not responsible for the famous “stasis” of Egyptian art’, and that its use ‘varied not only over time but even within a single tomb’. In the tomb-chapel of Nebamun, only the offering scene was drawn on a grid. By the later Eighteenth Dynasty, only large, formal figures were usually gridded; smaller figures had a few guidelines or were drawn freehand.",
+      "The proportions themselves also moved. In the middle of the Eighteenth Dynasty, figures became more elongated: the small of the back rose by a square and the shoulders narrowed. The canon was real, but it was a working method that changed, not a single fixed rule."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: trust that Egyptian artists used proportion grids, which survive on boards and walls, but treat ‘the canon’ as a family of rules applied with judgement, not one unchanging law."
+  },
+  "quiz": [
+    {
+      "question": "What does the drawing board in the British Museum’s collection show?",
+      "options": [
+        "A royal figure drawn on a red squared grid, with the throne name of Thutmose III",
+        "A plan of a temple drawn to scale in black ink",
+        "A Greek statue split into two halves",
+        "A list of measurements for building a pyramid"
+      ],
+      "answer": 0,
+      "explain": "Half the plastered board is covered in a red grid, and the royal figure on it has two cartouches with the throne name of Thutmose III."
+    },
+    {
+      "question": "For most of Egyptian history, how was a standing figure laid out under the canon of proportions?",
+      "options": [
+        "On a grid of eighteen squares from the soles of the feet to the hairline",
+        "By copying a live model by eye, with no fixed rule",
+        "On a grid of fourteen squares from the head to the waist",
+        "With the head always one-tenth of the total height"
+      ],
+      "answer": 0,
+      "explain": "Before the Late Period, standing figures generally used eighteen squares to the hairline, and seated figures fourteen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "History of Information, ‘A Preliminary Drawing of Thutmose III on a Wooden Drawing Board’, quoting the British Museum’s description of EA 5601",
+      "url": "https://historyofinformation.com/detail.php?entryid=2611"
+    },
+    {
+      "title": "Lisburn Museum, ‘Drawing in ancient Egypt’ (British Museum drawing board on loan)",
+      "url": "https://www.lisburnmuseum.com/virtual-museum-lisburn/drawing-in-ancient-egypt/"
+    },
+    {
+      "title": "The Open University, OpenLearn, ‘Art and life in ancient Egypt’, section 4.1, ‘From plan to wall’",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=51846&section=5.1"
+    },
+    {
+      "title": "‘Grid Systems in Visual Art’, World Eras (drawing on Aldred 1985, Iversen, Robins 1994 and Malek 1999), Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/grid-systems-visual-art"
+    },
+    {
+      "title": "‘Theodoros of Samos’, Science and Its Times, Encyclopedia.com",
+      "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/theodoros-samos"
+    },
+    {
+      "title": "‘Egyptian sculpture’, Methods of the Artist, p. 27, on Diodorus and the twenty-one and a quarter parts",
+      "url": "https://pretraziva.rs/show/egyptian-sculpture/61"
+    }
+  ]
+}

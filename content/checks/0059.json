@@ -1,0 +1,40 @@
+{
+  "issue": 59,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-29T05:43:17Z",
+  "summary": "Checked out well. I cut one line I couldn't support (that the seated figure's lap 'takes up the missing four' squares), in the story and in the quiz explanation, and softened an unsupported 'hundreds of figures' in the further reading.",
+  "claims": { "checked": 55, "confirmed": 53, "corrected": 0, "removed": 2 },
+  "links": { "checked": 6, "working": 6, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": true },
+  "quiz": { "sound": true },
+  "changes": [
+    {
+      "where": "story, paragraph 3",
+      "before": "and seated figures on fourteen. The lap of a seated figure takes up the missing four.",
+      "after": "and seated figures on fourteen.",
+      "why": "The sources give 18 and 14 squares but none explains the difference this way; the sentence is a gloss that could not be verified, so it was cut.",
+      "source": "https://historyofinformation.com/detail.php?entryid=2611"
+    },
+    {
+      "where": "quiz, question 2, explain",
+      "before": "and seated figures fourteen, the lap taking up the missing four.",
+      "after": "and seated figures fourteen.",
+      "why": "Same unverified claim as in the story, cut to match.",
+      "source": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/grid-systems-visual-art"
+    },
+    {
+      "where": "rabbit hole, further reading, Robins",
+      "before": "The standard study of the grids, measured from hundreds of figures.",
+      "after": "The standard study of the grids, based on observations of the monuments themselves.",
+      "why": "No source gives the number of figures measured; the book's preface says it rests on observations of the actual monuments.",
+      "source": "https://www.everand.com/book/560973012/Proportion-and-Style-in-Ancient-Egyptian-Art"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Telekles as Theodoros's brother is the majority view, not certain (some scholars make him Theodoros's father); Diodorus (1.98) calls both sons of Rhoikos, and the story already hedges it.",
+    "Robins's book is dated 1993 by its current publisher listing and 1994 on its own copyright page; 1994 kept.",
+    "The 'about 2613 BC' start for the Old Kingdom is the British Museum's date, as the story says; other chronologies start it earlier, around 2686 BC."
+  ]
+}
