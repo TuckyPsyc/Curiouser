@@ -1,0 +1,131 @@
+{
+  "id": 60,
+  "date": "2026-12-30",
+  "topic": "Mathematics",
+  "title": "The Things Counted by Threes",
+  "concept": "The Chinese remainder theorem",
+  "teaser": "An old Chinese puzzle asked for a number from its remainders. A thirteenth-century official turned the trick into a general method, centuries before Gauss.",
+  "readingMinutes": 4,
+  "story": [
+    "In September 1244 the mother of Qin Jiushao died, and the official, then in his early forties, left his post in Nanjing to mourn her in Huizhou. He had already been a soldier, a sheriff and a provincial administrator. During the mourning he wrote a book. It appeared in 1247 as the Shushu jiuzhang, the Mathematical Treatise in Nine Sections, with chapters on surveying, taxes, grain, buildings and military affairs. Its first chapter dealt with a kind of puzzle that Chinese calendar makers had been solving for centuries.",
+    "The calendar makers counted time from a starting point called the shangyuan, or Grand Cycle: a supposed moment when midnight on the first day of the sixty-day cycle, the winter solstice and the new moon all fell together. To find how far back it lay, they needed a number that left given remainders when divided by several different cycles at once. Qin wrote that he had studied at the Board of Astronomy in the capital in his youth. His book is the earliest surviving text to explain the method in full.",
+    "The simplest version was much older. A book called the Sunzi suanjing, probably from about the fourth century AD, poses it like this. There are things whose number is unknown. Counted in threes, two are left over; counted in fives, three; counted in sevens, two. How many things are there? The answer is 23. The method is given as a recipe. For each remainder of one when counting by threes, put down 70; by fives, 21; by sevens, 15. That gives 140, 63 and 30, which add up to 233. Take away 210, and you have 23. The book does not say where 70, 21 and 15 come from. Each is divisible by the other two counts and leaves a remainder of one by its own: 70 divided by 3 leaves 1, 21 divided by 5 leaves 1, and 15 divided by 7 leaves 1.",
+    "Today this is called the Chinese remainder theorem. If the divisors share no common factor, any set of remainders belongs to exactly one number below their product, here 105, and there is a recipe for finding it. The hard step is finding numbers like 70. Qin called his procedure dayan qiuyi shu, the great extension method of searching for unity. He applied it to divisors running into the hundreds of thousands, and he showed how to proceed when the divisors did share factors. In Europe, Gauss set out the theorem in his Disquisitiones Arithmeticae of 1801. The historian Shen Kangsheng noted that Qin had reached the same results 550 years earlier, without the concept of prime numbers.",
+    "The same idea now runs inside computers. Breaking a calculation on huge numbers into smaller ones and stitching the answers back together makes the private-key step of RSA encryption about four times faster."
+  ],
+  "takeaway": "The Chinese remainder theorem says that if some divisors share no common factor, a set of remainders fixes exactly one number below their product, and there is a recipe to find it. Qin Jiushao gave a general method in 1247.",
+  "recall": {
+    "question": "What name, coined only in 1801, is given to Tokugawa Japan's limits on foreign contact from the 1630s?",
+    "answer": "Sakoku, the 'closed country'. Historians now describe tightly controlled contact rather than a sealed country.",
+    "fromIssue": 52
+  },
+  "rabbitHole": {
+    "title": "Seventy, a Grand Cycle and a faulty signature",
+    "intro": "Where Sunzi's mysterious numbers come from, how far Qin pushed the method, and how the same theorem once let a single mistake give away a secret key.",
+    "levels": [
+      {
+        "heading": "Why 70, 21 and 15",
+        "body": [
+          "The popular version presents Sunzi's puzzle as a clever party trick. The text itself is terser. It gives the answer, 23, and the numbers to put down, but, as the translator Conway notes, it offers 70, 21 and 15 with no explanation, and none for 105 either. It adds only that if the total is 106 or more, you subtract 105.",
+          "The modern explanation is short. Because 3, 5 and 7 share no common factor, the answer is unique below 3 x 5 x 7 = 105. To build it, you want one number for each divisor that is a multiple of the other two and leaves 1 by its own: 35 leaves 2 when divided by 3, so double it to 70; 21 already leaves 1 by 5; 15 already leaves 1 by 7. Multiply each by its remainder, add, and remove 105s.",
+          "Shen Kangsheng, writing on the theorem's history, judged that Sunzi's problem 'had no astronomical content, but it was undoubtedly born out of astronomy'. The calendar was where such remainders mattered."
+        ]
+      },
+      {
+        "heading": "Searching for unity",
+        "body": [
+          "Qin's name for the core step, dayan, came from an obscure phrase in the Book of Changes. Finding 'unity' meant finding a multiplier that leaves a remainder of one, the job Sunzi's 70 does, but for numbers far too large to guess.",
+          "One problem in his first chapter, the historian Ho Peng-yoke explained, deals exactly with the Grand Cycle of the calendar. Qin also gave steps for turning divisors that share factors into ones that do not, without changing the answer.",
+          "European mathematicians came to the general rule late. Gauss published the theorem in 1801, and Qin's full procedure was not rediscovered in Europe until Lebesgue in 1859 and Stieltjes in 1890. After Alexander Wylie brought Qin's work to Western attention, Ludwig Matthiessen pointed out that the Chinese rule matched Gauss's formula.",
+          "Qin's contemporaries admired the man less than later historians admired his mathematics. In a petition to the emperor, Liu Kezhuang called him 'as violent as a tiger or a wolf'. He was dismissed from one governorship within months, on charges of bribery and corruption."
+        ]
+      },
+      {
+        "heading": "One faulty signature",
+        "body": [
+          "RSA, one of the most widely used public-key systems, signs and decrypts by raising huge numbers to huge powers modulo the product of two secret primes. Doing the work separately modulo each prime and then combining the two answers with the Chinese remainder theorem gives what David Wagner called 'a fourfold speedup over straightforward exponentiation'.",
+          "The shortcut has a weakness. In a memo of September 1996, Arjen Lenstra showed that it puts implementations at risk if faults can occur during the computation. Dan Boneh, Richard DeMillo and Richard Lipton, presenting their work at Eurocrypt '97, put it bluntly: 'An implementation of RSA based on the Chinese Remainder Theorem can be broken using a single erroneous signature.'",
+          "The reason is the theorem itself. If a glitch spoils one of the two half-calculations, the faulty signature is still right modulo one secret prime and wrong modulo the other. Comparing it with the message, a greatest-common-divisor calculation then reveals that prime, and the key falls apart. The defence, as the title of their paper suggests, is to check results for faults before releasing them."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Chinese Mathematics in the Thirteenth Century: The Shu-shu chiu-chang of Ch'in Chiu-shao",
+        "author": "Ulrich Libbrecht (1973)",
+        "note": "The standard study of Qin's book in English."
+      },
+      {
+        "title": "Historical Development of the Chinese Remainder Theorem",
+        "author": "Shen Kangsheng (1988), Archive for History of Exact Sciences 38",
+        "note": "From Sunzi and the calendar makers to Qin, India and Europe.",
+        "url": "https://www.ms.uky.edu/~sohum/ma330/files/CRT_history_Kangsheng.pdf"
+      },
+      {
+        "title": "On the Importance of Checking Cryptographic Protocols for Faults",
+        "author": "Dan Boneh, Richard DeMillo and Richard Lipton (2001), Journal of Cryptology 14",
+        "note": "The paper that showed one faulty signature could break CRT-based RSA."
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "none",
+    "heading": "A proof, with conditions and a borrowed name",
+    "body": [
+      "There is no serious case against the theorem itself. It is proved, it appears in standard number theory, and it has been checked by mathematicians from Qin to Gauss and since. The cautions are about using it carelessly. It needs the divisors to share no common factor, or else the remainders must agree where the divisors overlap. Ask for a number that leaves 1 when divided by 4 and 2 when divided by 6, and there is none: the first is always odd, the second always even.",
+      "The name is a Western label, not a claim that only China found it. In India, from around the time of Aryabhata in the late fifth century, mathematicians used the kuttaka, or 'pulverizer', for related problems, and Ibn al-Haytham and Fibonacci posed remainder puzzles of their own."
+    ],
+    "confidence": "Settled",
+    "verdict": "Where that leaves you: rely on the theorem completely, check first that your divisors share no factor or that your remainders are consistent, and treat the 'Chinese' in its name as history, not ownership."
+  },
+  "quiz": [
+    {
+      "question": "Why did Chinese calendar makers need numbers that left given remainders when divided by several cycles?",
+      "options": [
+        "To work out how far back lay the Grand Cycle, when the sixty-day cycle, the winter solstice and the new moon began together",
+        "To divide grain fairly between three, five and seven soldiers",
+        "To count the days left before the emperor's birthday",
+        "To set the price of land in a new province"
+      ],
+      "answer": 0,
+      "explain": "They counted time from the shangyuan, a moment when midnight on the first day of the sixty-day cycle, the winter solstice and the new moon supposedly coincided."
+    },
+    {
+      "question": "Things counted in threes leave 2, in fives leave 3, and in sevens leave 2. What does the Chinese remainder theorem tell you?",
+      "options": [
+        "Exactly one number below 105 fits, and a recipe finds it: 23",
+        "No number can fit all three remainders",
+        "Infinitely many numbers below 105 fit, so the answer can't be found",
+        "Only a number divisible by 3, 5 and 7 can fit"
+      ],
+      "answer": 0,
+      "explain": "Because 3, 5 and 7 share no common factor, the remainders fix one number below 105. Sunzi's recipe gives 140 + 63 + 30 = 233, minus 210 = 23."
+    }
+  ],
+  "sources": [
+    {
+      "title": "J J O'Connor and E F Robertson, 'Qin Jiushao', MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Qin_Jiushao.html"
+    },
+    {
+      "title": "Ho Peng-yoke, 'Ch'in Chiu-shao', Dictionary of Scientific Biography (copy at MacTutor)",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Qin_Jiushao.pdf"
+    },
+    {
+      "title": "Shen Kangsheng, 'Historical Development of the Chinese Remainder Theorem', Archive for History of Exact Sciences 38 (1988)",
+      "url": "https://www.ms.uky.edu/~sohum/ma330/files/CRT_history_Kangsheng.pdf"
+    },
+    {
+      "title": "Conway, 'Sun Tzu's Computational Classic: Volume III, section 26' (Chinese text and translation)",
+      "url": "https://yawnoc.github.io/sun-tzu/iii/26"
+    },
+    {
+      "title": "Dan Boneh, Richard DeMillo and Richard Lipton, 'On the importance of checking cryptographic protocols for faults' (abstract)",
+      "url": "https://crypto.stanford.edu/~dabo/pubs/abstracts/faults.html"
+    },
+    {
+      "title": "David Wagner, 'Cryptanalysis of a Provably Secure CRT-RSA Algorithm', ACM CCS 2004",
+      "url": "https://people.eecs.berkeley.edu/~daw/papers/crtrsa-ccs04.pdf"
+    }
+  ]
+}
