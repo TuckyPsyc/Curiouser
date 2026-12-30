@@ -1,0 +1,40 @@
+{
+  "issue": 60,
+  "verdict": "fixed",
+  "by": "fact-checker",
+  "at": "2026-12-30T05:58:00Z",
+  "summary": "One small correction: the rabbit hole said Ho Peng-yoke placed the Grand Cycle problem in Qin's first chapter, which his entry doesn't say, so it now says 'in his book'. Everything else checked out.",
+  "claims": {
+    "checked": 58,
+    "confirmed": 57,
+    "corrected": 1,
+    "removed": 0
+  },
+  "links": {
+    "checked": 7,
+    "working": 7,
+    "replaced": 0,
+    "removed": 0
+  },
+  "lookingGlass": {
+    "rating": "Settled",
+    "fair": true
+  },
+  "quiz": {
+    "sound": true
+  },
+  "changes": [
+    {
+      "where": "rabbit hole, 'Searching for unity', paragraph 2",
+      "before": "One problem in his first chapter, the historian Ho Peng-yoke explained",
+      "after": "One problem in his book, the historian Ho Peng-yoke explained",
+      "why": "Ho's Dictionary of Scientific Biography entry calls it 'Problem 12' of the book and names no chapter; MacTutor puts the calendar questions in chapter 2, so 'first chapter' is unsupported.",
+      "source": "https://mathshistory.st-andrews.ac.uk/DSB/Qin_Jiushao.pdf"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Sources disagree on where Qin mourned his mother: MacTutor says Hui-chou (Huizhou) in Anhui, as the story has it; Ho's DSB entry says Hu-chou (Huzhou) in Zhejiang. Left as written.",
+    "The Wagner paper link only opened at the address shown in search results (with %7E for the tilde); it is the same page."
+  ]
+}

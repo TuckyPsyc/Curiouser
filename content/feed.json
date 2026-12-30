@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T05:43:32.255Z",
+  "updated": "2026-12-30T05:48:15.317Z",
   "issues": [
+    {
+      "id": 60,
+      "date": "2026-12-30",
+      "topic": "Mathematics",
+      "title": "The Things Counted by Threes",
+      "concept": "The Chinese remainder theorem",
+      "teaser": "An old Chinese puzzle asked for a number from its remainders. A thirteenth-century official turned the trick into a general method, centuries before Gauss.",
+      "readingMinutes": 4
+    },
     {
       "id": 59,
       "date": "2026-12-29",
