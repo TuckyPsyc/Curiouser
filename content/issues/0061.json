@@ -1,0 +1,138 @@
+{
+  "id": 61,
+  "date": "2026-12-31",
+  "topic": "Gentleman's Pursuits",
+  "title": "The Rulebook Found in Babylon",
+  "concept": "The Royal Game of Ur",
+  "teaser": "Archaeologists dug up a 4,500-year-old board game with no instructions. The rules turned up on a clay tablet written more than two thousand years later.",
+  "readingMinutes": 4,
+  "story": [
+    "In the 1920s the English archaeologist Leonard Woolley excavated the royal tombs at Ur, in what is now southern Iraq. Among the finds were five playing boards. They were wood, inlaid with shell and lapis lazuli, and the British Museum dates them to between 2600 and 2400 BC. Each had twenty squares, arranged in a block of twelve and a block of six joined by a bridge of two. Five squares carried a rosette. There were counters and pyramid-shaped dice. There were no instructions.",
+    "The instructions had in fact been found decades earlier, though nobody knew it. Around 1880, people living among the ruins of Babylon turned up a clay tablet, and it reached the British Museum from a dealer. Theophilus Pinches described it in 1886. It gave a date in the reign of Seleucus, corresponding to 177 or 176 BC, and the name of the scribe, Itti-Marduk-balatu, who had copied it from an older tablet. What it was about was another matter. Only in 1960 did the Assyriologist Benno Landsberger show that it concerned a game.",
+    "The man who matched the tablet to the boards was Irving Finkel, a curator in the British Museum's Middle East department. The tablet names five playing pieces after birds, among them the swallow, the raven and the eagle, and uses two knucklebones for dice. It says which throws launch which pieces, and it ties the squares to fortunes. Landing on a rosette is lucky. Missing one brings the opposite, such as starvation or, in one line, a lack of fine beer. Finkel called it 'at once a race game and a betting game'.",
+    "This is the Royal Game of Ur, and its rules are the oldest known for any board game. It was a race: two players moved pieces along a set track, trying to bring them home first. The rosettes were the lucky squares. The game lasted extraordinarily well. Later versions straightened the narrow block into a central run of twelve squares, and boards turned up from Iran to Egypt and Crete. Four boards closely resembling it were found in Tutankhamun's tomb.",
+    "It may not have ended in antiquity. Finkel later found a photograph of a twenty-square board that had belonged to a Jewish family from Cochin, in southern India. Ruby Daniel, a retired schoolteacher from Cochin by then living on a kibbutz in Israel, had played it with her aunts, using cowrie shells for dice.",
+    "A good game outlasts the people who invent it. The rules of this one travelled across two thousand years, and the pleasure of a lucky throw is recognisable still."
+  ],
+  "takeaway": "The Royal Game of Ur is a two-player race game on a board of twenty squares, played in Mesopotamia from about 2600 BC. A Babylonian tablet of 177 BC preserves the oldest known rules for any board game.",
+  "recall": {
+    "question": "In a 1993 study of violinists in Berlin, Anders Ericsson linked skill to a particular kind of effortful, focused practice. What did he call it?",
+    "answer": "Deliberate practice: effortful practice designed to improve your current level, usually set by a teacher. How much of expertise it explains is disputed.",
+    "fromIssue": 58
+  },
+  "rabbitHole": {
+    "title": "Swallows, knucklebones and a kibbutz",
+    "intro": "What the boards do and don't prove, what the Babylonian tablet actually says, and how the game resurfaced in India and is being taught again in Iraq.",
+    "levels": [
+      {
+        "heading": "Oldest playable, not oldest",
+        "body": [
+          "The game is often called the oldest board game in the world. The claims made by careful sources are narrower. The British Museum calls it 'the oldest playable boardgame in the world', and Guinness World Records lists it as the first board game with surviving rules. Other ancient board games are known from boards and pieces alone, and their rules are guessed.",
+          "The boards themselves are dated in different ways. The British Museum gives 2600 to 2400 BC for the Ur boards. Some earlier accounts said 3000 BC.",
+          "What is certain is that the twenty-square layout spread. Finkel writes that early in the second millennium BC the block of six squares was straightened into a run of twelve, and that more than a hundred boards are now known, from sites including a cemetery at Shahr-i Sokhta in eastern Iran and from Egypt and Crete. In Egypt the twenty-square game was often carved on the back of boxes for senet, another race game."
+        ]
+      },
+      {
+        "heading": "What the tablet says",
+        "body": [
+          "The tablet, now British Museum BM 33333B, is dated in its colophon to the third day of the month Arahsamnu in year 135 of the Seleucid era, which Finkel converts to 3 November 177 or 176 BC. Its scribe, Itti-Marduk-balatu, copied it from a tablet belonging to one Iddin-Bel.",
+          "The pieces have bird names: the swallow, the storm-bird, the raven, the rooster and the eagle. Throws of 2, 5, 6, 7 and 10 launch them, one throw for each bird. The dice are two knucklebones, an ox's and a sheep's.",
+          "That last detail is a puzzle. Knucklebones fall on four sides, and Finkel admits that how two of them produce scores from 2 to 10 'is a matter for mathematical speculation, the text providing us with no evidence'. He offered one solution, treating the ox's bone as a kind of double-or-quits die. Another tablet, published at the same time, belongs to the same tradition but gives no direct instructions for play."
+        ]
+      },
+      {
+        "heading": "Cochin and northern Iraq",
+        "body": [
+          "The Cochin link came, Time reported in 2008, from a photograph Finkel spotted in an obscure journal published by a museum in Israel. It showed a twenty-square board that had belonged to a Jewish family from Cochin. Ruby Daniel, then in her seventies, had played it in Cochin. By then, Time reported, each player had twelve pieces, rather than the seven of the Ur sets.",
+          "Not everyone treats this as proof of a continuous tradition. The archaeologist Walter Crist of Leiden University puts it cautiously: the game may have persisted into the twentieth century among the Jewish community of Kochi.",
+          "In Iraq itself, the game has been brought back on purpose. In 2018 the British archaeologist Ashley Barlow asked the Iraqi craftsman Hoshmand Muwafaq to make a wooden board, and set out to spread the game from northern Iraq to cities such as Baghdad and Mosul. 'We want to reintroduce and re-educate people in their Mesopotamian history,' he told AFP."
+        ]
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "On the Rules for the Royal Game of Ur",
+        "author": "Irving Finkel (2007), in Ancient Board Games in Perspective, ed. Irving Finkel",
+        "note": "The edition and translation of the tablet, and the reconstruction of the rules."
+      },
+      {
+        "title": "Ruby of Cochin: An Indian Jewish Woman Remembers",
+        "author": "Ruby Daniel and Barbara C. Johnson (1995)",
+        "note": "The memoir of the woman who recognised the board."
+      },
+      {
+        "title": "Ur Excavations II: The Royal Cemetery",
+        "author": "C. Leonard Woolley (1934)",
+        "note": "Woolley's report on the tombs where the boards were found."
+      }
+    ]
+  },
+  "lookingGlass": {
+    "kind": "counter",
+    "heading": "A reconstruction, not a recording",
+    "body": [
+      "The game is real and so is the tablet, but the rules most people now play are Finkel's reconstruction, and parts of it are argued over. The tablet never draws the board or spells out the route the pieces take. Before Finkel's work, the games historian R. C. Bell had proposed a different way of scoring, and since then H. J. R. Murray's and Jean-Louis Masters' readings have offered different routes, with Masters finding a rosette in the centre of the track 'somewhat inelegant'. Even Finkel's scoring with knucklebones is, by his own account, a proposal.",
+      "So the claim that we know the rules needs care. We know a good deal: the bird-named pieces, the launching throws, the lucky rosettes and the bets. Exactly how a game played out, move by move, is informed guesswork."
+    ],
+    "confidence": "Well supported",
+    "verdict": "Where that leaves you: enjoy the modern game as a faithful, playable reconstruction, but don't mistake any one rulebook for the one the Babylonians used."
+  },
+  "quiz": [
+    {
+      "question": "Where were the rules of the Royal Game of Ur found?",
+      "options": [
+        "On a Babylonian clay tablet from about 177 BC, copied by a scribe called Itti-Marduk-balatu",
+        "Painted on the underside of a board in the royal tombs at Ur",
+        "In a papyrus buried in Tutankhamun's tomb",
+        "In a letter from Leonard Woolley to the British Museum"
+      ],
+      "answer": 0,
+      "explain": "The tablet turned up in the ruins of Babylon around 1880. Its scribe, Itti-Marduk-balatu, copied it from an older tablet."
+    },
+    {
+      "question": "What kind of game is the Royal Game of Ur?",
+      "options": [
+        "A two-player race game on twenty squares, where landing on a rosette is lucky",
+        "A game of capture like chess, played on sixty-four squares",
+        "A word game played with clay letter tiles",
+        "A solitary puzzle of fitting shell pieces into a pattern"
+      ],
+      "answer": 0,
+      "explain": "Players raced their pieces along a track of twenty squares. The tablet ties landing on a rosette to good fortune."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Irving Finkel, 'On the Rules for the Royal Game of Ur', in Ancient Board Games in Perspective (British Museum Press, 2007)",
+      "url": "https://csclub.uwaterloo.ca/~pbarfuss/On_the_Rules_for_the_Royal_Game_of_Ur.pdf"
+    },
+    {
+      "title": "British Museum, 'Top 10 historical board games' (2021)",
+      "url": "https://www.britishmuseum.org/blog/top-10-historical-board-games"
+    },
+    {
+      "title": "British Museum collection, game-piece from the Royal Game of Ur, 1928,1009.379.h",
+      "url": "https://www.britishmuseum.org/collection/object/W_1928-1009-379-h"
+    },
+    {
+      "title": "William Green, 'Big Game Hunter', Time (2008)",
+      "url": "https://content.time.com/time/specials/2007/article/0,28804,1815747_1815707_1815665,00.html"
+    },
+    {
+      "title": "Guinness World Records, 'First board game with surviving rules'",
+      "url": "https://www.guinnessworldrecords.com/world-records/776335-first-board-game-with-surviving-rules"
+    },
+    {
+      "title": "Scientific American, '10 ancient games that are still fun to play' (quoting Walter Crist)",
+      "url": "https://www.scientificamerican.com/article/10-ancient-games-that-are-still-fun-to-play/"
+    },
+    {
+      "title": "Euronews with AFP, 'Royal Game of Ur: the ancient boardgame making a comeback in Iraq' (2018)",
+      "url": "https://www.euronews.com/2018/11/26/royal-game-of-ur-the-ancient-boardgame-making-a-comeback-in-iraq"
+    },
+    {
+      "title": "Wikipedia, 'Royal Game of Ur' (for orientation and the rival rule sets)",
+      "url": "https://en.wikipedia.org/wiki/Royal_Game_of_Ur"
+    }
+  ]
+}
