@@ -173,6 +173,10 @@ mkdirSync(clone);
 git(clone, 'init', '--quiet', '-b', 'main');
 cpSync(join(repo, 'content'), join(clone, 'content'), { recursive: true });
 cpSync(join(repo, 'scripts'), join(clone, 'scripts'), { recursive: true });
+// Start with no spare waiting. The real one (and its verdict, once the fact-checker has checked it)
+// would already be on this "main", so the tests below couldn't tell whether the Editor saved it.
+rmSync(join(clone, 'content/spare/spare.json'), { force: true });
+rmSync(join(clone, 'content/checks/spare.json'), { force: true });
 writeFileSync(join(clone, '.gitignore'), 'src/data/seed.json\n');
 writeFileSync(join(clone, 'README.md'), 'test\n');
 git(clone, 'add', '-A');
