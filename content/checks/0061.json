@@ -1,0 +1,53 @@
+{
+  "issue": 61,
+  "verdict": "held",
+  "by": "fact-checker",
+  "at": "2026-12-31T05:49:36Z",
+  "summary": "Held: the main story stands up, but the Looking-Glass gets three things wrong (a misnamed historian, a quotation that isn't in his own words, and the order the rule-sets came in), and two details in the story are wrong too. The Looking-Glass's first paragraph needs rewriting from James Masters' own page and Finkel's paper, the dice should be called four-sided (tetrahedral), and 'retired schoolteacher' should go.",
+  "claims": { "checked": 64, "confirmed": 56, "corrected": 0, "removed": 0 },
+  "links": { "checked": 8, "working": 8, "replaced": 0, "removed": 0 },
+  "lookingGlass": { "rating": "Well supported", "fair": false },
+  "quiz": { "sound": true },
+  "changes": [],
+  "problems": [
+    {
+      "where": "Looking-Glass, paragraph 1",
+      "problem": "The games historian is James Masters, not 'Jean-Louis Masters' (his own site, tradgames.org.uk, and Wikipedia both say James)."
+    },
+    {
+      "where": "Looking-Glass, paragraph 1",
+      "problem": "The quotation 'somewhat inelegant', attributed to Masters about a rosette in the centre of the track, is not in Masters' words. It is Wikipedia's paraphrase. Masters' own page says the idea that rosettes are safe squares 'seems inelegant', about rosettes in general, and puts that idea down to 'some authors'."
+    },
+    {
+      "where": "Looking-Glass, paragraph 1",
+      "problem": "'Since then H. J. R. Murray's ... readings' gets the order wrong. Masters writes that Murray 'was the first to propose a solution' and calls Bell's proposal 'later'. Murray died in 1955, long before Finkel's work."
+    },
+    {
+      "where": "story, paragraph 1",
+      "problem": "'Pyramid-shaped dice': Finkel says the Ur dice are tetrahedral and are 'often incorrectly described as \"pyramidal\"'."
+    },
+    {
+      "where": "story, paragraph 5",
+      "problem": "'A retired schoolteacher': Time says so, but the Jewish Women's Archive entry (by her co-author Barbara C. Johnson), Wikipedia and Kirkus all describe Ruby Daniel as a government clerk who later worked on the kibbutz. None mentions teaching. Cut it."
+    },
+    {
+      "where": "rabbit hole, 'Oldest playable, not oldest', paragraph 3",
+      "problem": "Not confirmed: Finkel's paper says the six-square block was straightened into a run of twelve and that over a hundred boards are known, but I couldn't find that he dates the change to 'early in the second millennium BC'. The Met says twenty-square boards appear on gaming boxes with senet on the reverse, but not 'often'."
+    },
+    {
+      "where": "rabbit hole, 'What the tablet says', paragraph 3",
+      "problem": "'Another tablet, published at the same time' is unclear: the second tablet was published in 1956 (in the same volume as Weidner's article, says Finkel), not alongside the 1886 description or Finkel's edition."
+    },
+    {
+      "where": "rabbit hole, 'Cochin and northern Iraq', paragraph 3",
+      "problem": "Not confirmed: Euronews (26 November 2018) doesn't say the board was commissioned in 2018."
+    }
+  ],
+  "notes": [
+    "The central story checks out against Finkel's 2007 paper: the 1880 find, Pinches 1886, Landsberger 1960, BM 33333B, the date of 177 or 176 BC, both scribes' names, the five birds and their throws, the ox and sheep knucklebones, and both Finkel quotations word for word.",
+    "Ruby Daniel's aunts, the cowrie shells and the twelve pieces come from Time alone; nothing contradicts them.",
+    "The beer line is partly restored on the tablet ('[there will be a deficiency of] fine beer'), so 'in one line' leans on a restoration.",
+    "The British Museum blog calls the tablet's writer 'a Babylonian astronomer'; Finkel and Guinness say scribe, as the story does.",
+    "The quiz and the recall question (No. 58, deliberate practice) are sound."
+  ]
+}
