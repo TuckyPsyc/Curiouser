@@ -1,5 +1,6 @@
 {
-  "written": "2026-12-16",
+  "id": 62,
+  "date": "2026-12-31",
   "topic": "Literature",
   "title": "Three Confessions to One Killing",
   "concept": "The Rashomon effect",
@@ -132,5 +133,6 @@
       "title": "Ethan Soutar-Rau, notes on Heider's 'The Rashomon Effect: When Ethnographers Disagree' (2016)",
       "url": "https://ethansr.github.io/posts/bibliography/2016-03-04-rashoman.html"
     }
-  ]
+  ],
+  "spare": true
 }

@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T05:48:15.317Z",
+  "updated": "2026-12-31T05:49:50.380Z",
   "issues": [
+    {
+      "id": 62,
+      "date": "2026-12-31",
+      "topic": "Literature",
+      "title": "Three Confessions to One Killing",
+      "concept": "The Rashomon effect",
+      "teaser": "A dead samurai, a bandit, a wife and a medium: Akutagawa’s story gave three confessions to one killing, and Kurosawa’s film gave the world a name for it.",
+      "readingMinutes": 3
+    },
     {
       "id": 60,
       "date": "2026-12-30",

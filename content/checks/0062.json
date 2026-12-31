@@ -1,10 +1,9 @@
 {
-  "issue": "spare",
+  "issue": 62,
   "verdict": "fixed",
   "by": "fact-checker",
   "at": "2026-12-16T05:52:12Z",
-  "sha256": "8d67c20f6764b7275628aff9ac75b68fcec13bc3972bd13bee260c055d2b289d",
-  "summary": "One correction: the definition of the Rashomon effect was quoted as Heider's own words, but it is Wikipedia's summary of how he used the term, so the quotation marks are gone and it now says he used it for that effect. Everything else checked out.",
+  "summary": "One correction: the definition of the Rashomon effect was quoted as Heider's own words, but it is Wikipedia's summary of how he used the term, so the quotation marks are gone and it now says he used it for that effect. Everything else checked out. (Checked as the spare on 2026-12-16; written 2026-12-16; used on 2026-12-31 because today's story (No. 61) was held.)",
   "claims": {
     "checked": 58,
     "confirmed": 57,
@@ -38,5 +37,11 @@
     "Kurosawa's 1992 remark ('people do indeed have immense difficulty...') and Nagata's 'noble photograph' comment are each found in Wikipedia's Rashomon article only; I found no contradicting source.",
     "Several Wikipedia links (Rashomon, Rashomon effect) could not be opened directly on en.wikipedia.org; their content was confirmed through mirrors of the same articles. The JSTOR link could not be opened, but a University of Minnesota reading list confirms stable/678455 is Heider's 1988 paper.",
     "Wikipedia names the studio Italifilm; the BFI says Italiafilm. The story follows the BFI."
-  ]
+  ],
+  "fromSpare": {
+    "written": "2026-12-16",
+    "checked": "2026-12-16T05:52:12Z",
+    "used": "2026-12-31",
+    "why": "today's story (No. 61) was held"
+  }
 }
